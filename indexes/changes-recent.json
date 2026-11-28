@@ -1,8 +1,110 @@
 {
-  "generatedAt": "2026-11-27T17:51:55.315Z",
+  "generatedAt": "2026-11-28T16:39:27.945Z",
   "source": "Readable Congress change tracking",
   "mode": "changes",
   "items": [
+    {
+      "id": "evt_2026-11-28T163927945Z_119-hr-11123_bill.added",
+      "observedAt": "2026-11-28T16:39:27.945Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11123",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11123: Enhancing Oversight to End Discrimination in Policing Act",
+      "after": {
+        "title": "Enhancing Oversight to End Discrimination in Policing Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11123",
+      "syncId": "2026-11-28T16:39:27.945Z"
+    },
+    {
+      "id": "evt_2026-11-28T163927945Z_119-hr-11124_bill.added",
+      "observedAt": "2026-11-28T16:39:27.945Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11124",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11124: PROTECT Act",
+      "after": {
+        "title": "PROTECT Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11124",
+      "syncId": "2026-11-28T16:39:27.945Z"
+    },
+    {
+      "id": "evt_2026-11-28T163927945Z_119-hr-11125_bill.title_changed",
+      "observedAt": "2026-11-28T16:39:27.945Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11125",
+      "changeType": "bill.title_changed",
+      "summary": "Title updated",
+      "before": {
+        "title": "To authorize the Secretary of the Interior to cooperate with the State of California and other appropriate entities in conducting a hydrogeologic characterization, mapping, and modeling program for priority transboundary aquifers, and for other purposes."
+      },
+      "after": {
+        "title": "Transboundary Groundwater Research and Mapping Act"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11125",
+      "syncId": "2026-11-28T16:39:27.945Z"
+    },
+    {
+      "id": "evt_2026-11-28T163927945Z_119-hr-11126_bill.title_changed",
+      "observedAt": "2026-11-28T16:39:27.945Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11126",
+      "changeType": "bill.title_changed",
+      "summary": "Title updated",
+      "before": {
+        "title": "To amend the FAA Reauthorization Act of 2024 to require the Secretary of Transportation to issue a final rule relating to family seating on flights, and for other purposes."
+      },
+      "after": {
+        "title": "Families Fly Together Act of 2026"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11126",
+      "syncId": "2026-11-28T16:39:27.945Z"
+    },
+    {
+      "id": "evt_2026-11-28T163927945Z_119-hr-11127_bill.added",
+      "observedAt": "2026-11-28T16:39:27.945Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11127",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11127: Cyber Resilience for Critical Infrastructure Act",
+      "after": {
+        "title": "Cyber Resilience for Critical Infrastructure Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11127",
+      "syncId": "2026-11-28T16:39:27.945Z"
+    },
+    {
+      "id": "evt_2026-11-28T163927945Z_119-hr-11165_bill.added",
+      "observedAt": "2026-11-28T16:39:27.945Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11165",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11165: To amend the Egg Products Inspection Act to protect the sale by small farms and use of ungraded shell eggs that are clean, sound, and clearly labeled, and for other purposes.",
+      "after": {
+        "title": "To amend the Egg Products Inspection Act to protect the sale by small farms and use of ungraded shell eggs that are clean, sound, and clearly labeled, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11165",
+      "syncId": "2026-11-28T16:39:27.945Z"
+    },
+    {
+      "id": "evt_2026-11-28T163927945Z_119-hres-1675_bill.added",
+      "observedAt": "2026-11-28T16:39:27.945Z",
+      "entityType": "bill",
+      "entityId": "119-hres-1675",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hres-1675: Commending and congratulating the Kansas City Current on winning the 2026 National Women's Soccer League Championship.",
+      "after": {
+        "title": "Commending and congratulating the Kansas City Current on winning the 2026 National Women's Soccer League Championship.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1675",
+      "syncId": "2026-11-28T16:39:27.945Z"
+    },
     {
       "id": "evt_2026-11-26T180907523Z_119-hr-11084_bill.added",
       "observedAt": "2026-11-26T18:09:07.523Z",
@@ -1455,116 +1557,6 @@
         "actionCode": null
       },
       "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
-      "syncId": "2026-11-23T19:53:15.878Z"
-    },
-    {
-      "id": "evt_2026-11-23T195315878Z_119-hr-2347_bill.action_added_9d2a3cb2bfa24dc5",
-      "observedAt": "2026-11-23T19:53:15.878Z",
-      "entityType": "bill",
-      "entityId": "119-hr-2347",
-      "changeType": "bill.action_added",
-      "summary": "New action: Motion to waive all applicable budgetary discipline with respect to H.R. 2347 agreed to in Senate by Yea-Nay Vote. 70 - 26. Record Vote Number: 266. (CR S5735-5736)",
-      "after": {
-        "date": "2026-11-18",
-        "text": "Motion to waive all applicable budgetary discipline with respect to H.R. 2347 agreed to in Senate by Yea-Nay Vote. 70 - 26. Record Vote Number: 266. (CR S5735-5736)",
-        "chamber": "House",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
-      "syncId": "2026-11-23T19:53:15.878Z"
-    },
-    {
-      "id": "evt_2026-11-23T195315878Z_119-hr-2347_bill.action_added_ac12854ac97c1658",
-      "observedAt": "2026-11-23T19:53:15.878Z",
-      "entityType": "bill",
-      "entityId": "119-hr-2347",
-      "changeType": "bill.action_added",
-      "summary": "New action: Considered by Senate. (consideration: CR S5705)",
-      "after": {
-        "date": "2026-11-17",
-        "text": "Considered by Senate. (consideration: CR S5705)",
-        "chamber": "House",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
-      "syncId": "2026-11-23T19:53:15.878Z"
-    },
-    {
-      "id": "evt_2026-11-23T195315878Z_119-hr-2347_bill.action_added_d9939877156b0d01",
-      "observedAt": "2026-11-23T19:53:15.878Z",
-      "entityType": "bill",
-      "entityId": "119-hr-2347",
-      "changeType": "bill.action_added",
-      "summary": "New action: Cloture on the measure invoked in Senate by Yea-Nay Vote. 65 - 31. Record Vote Number: 268. (CR S5736)",
-      "after": {
-        "date": "2026-11-18",
-        "text": "Cloture on the measure invoked in Senate by Yea-Nay Vote. 65 - 31. Record Vote Number: 268. (CR S5736)",
-        "chamber": "House",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
-      "syncId": "2026-11-23T19:53:15.878Z"
-    },
-    {
-      "id": "evt_2026-11-23T195315878Z_119-hr-2347_bill.status_changed",
-      "observedAt": "2026-11-23T19:53:15.878Z",
-      "entityType": "bill",
-      "entityId": "119-hr-2347",
-      "changeType": "bill.status_changed",
-      "summary": "Status changed from introduced to passedSenate",
-      "before": {
-        "status": "introduced"
-      },
-      "after": {
-        "status": "passedSenate"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
-      "syncId": "2026-11-23T19:53:15.878Z"
-    },
-    {
-      "id": "evt_2026-11-23T195315878Z_119-hr-2347_bill.title_changed",
-      "observedAt": "2026-11-23T19:53:15.878Z",
-      "entityType": "bill",
-      "entityId": "119-hr-2347",
-      "changeType": "bill.title_changed",
-      "summary": "Title updated",
-      "before": {
-        "title": "Survivor Justice Tax Prevention Act"
-      },
-      "after": {
-        "title": "Bipartisan American Affordability and Jobs Act of 2026"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
-      "syncId": "2026-11-23T19:53:15.878Z"
-    },
-    {
-      "id": "evt_2026-11-23T195315878Z_119-hr-4464_bill.added",
-      "observedAt": "2026-11-23T19:53:15.878Z",
-      "entityType": "bill",
-      "entityId": "119-hr-4464",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-4464: Preventive Health Savings Act",
-      "after": {
-        "title": "Preventive Health Savings Act",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4464",
-      "syncId": "2026-11-23T19:53:15.878Z"
-    },
-    {
-      "id": "evt_2026-11-23T195315878Z_119-hr-5284_bill.action_added_03b63d43239b6d64",
-      "observedAt": "2026-11-23T19:53:15.878Z",
-      "entityType": "bill",
-      "entityId": "119-hr-5284",
-      "changeType": "bill.action_added",
-      "summary": "New action: Signed by President.",
-      "after": {
-        "date": "2026-11-20",
-        "text": "Signed by President.",
-        "chamber": "House",
-        "actionCode": "36000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5284",
       "syncId": "2026-11-23T19:53:15.878Z"
     }
   ]

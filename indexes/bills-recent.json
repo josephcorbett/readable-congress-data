@@ -1,8 +1,114 @@
 {
-  "generatedAt": "2026-11-27T17:51:55.315Z",
+  "generatedAt": "2026-11-28T16:39:27.945Z",
   "source": "Congress.gov API",
   "mode": "recent",
   "items": [
+    {
+      "id": "119-hr-11165",
+      "billType": "hr",
+      "billNumber": 11165,
+      "congress": 119,
+      "title": "To amend the Egg Products Inspection Act to protect the sale by small farms and use of ungraded shell eggs that are clean, sound, and clearly labeled, and for other purposes.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "C001115",
+        "name": "Rep. Cloud, Michael [R-TX-27]",
+        "party": "R",
+        "state": "TX",
+        "district": "27",
+        "chamber": "House"
+      },
+      "cosponsorCount": 1,
+      "latestAction": {
+        "date": "2026-11-27",
+        "text": "Referred to the House Committee on Agriculture.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "text": "Referred to the House Committee on Agriculture.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-11-27",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-11-27",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [
+        {
+          "type": "Introduced in House",
+          "date": "2026-11-27",
+          "url": "https://www.congress.gov/119/bills/hr11165/BILLS-119hr11165ih.htm"
+        }
+      ],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11165",
+      "updatedAt": "2026-11-28T09:18:43Z",
+      "introducedAt": "2026-11-27"
+    },
+    {
+      "id": "119-hres-1675",
+      "billType": "hres",
+      "billNumber": 1675,
+      "congress": 119,
+      "title": "Commending and congratulating the Kansas City Current on winning the 2026 National Women's Soccer League Championship.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "C001061",
+        "name": "Rep. Cleaver, Emanuel [D-MO-5]",
+        "party": "D",
+        "state": "MO",
+        "district": "5",
+        "chamber": "House"
+      },
+      "cosponsorCount": 2,
+      "latestAction": {
+        "date": "2026-11-27",
+        "text": "Referred to the House Committee on Oversight and Government Reform.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "text": "Referred to the House Committee on Oversight and Government Reform.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-11-27",
+          "text": "Submitted in House",
+          "chamber": "House",
+          "actionCode": "1025"
+        },
+        {
+          "date": "2026-11-27",
+          "text": "Submitted in House",
+          "chamber": "House",
+          "actionCode": "1025"
+        }
+      ],
+      "textVersions": [
+        {
+          "type": "Introduced in House",
+          "date": "2026-11-27",
+          "url": "https://www.congress.gov/119/bills/hres1675/BILLS-119hres1675ih.htm"
+        }
+      ],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1675",
+      "updatedAt": "2026-11-28T09:18:41Z",
+      "introducedAt": "2026-11-27"
+    },
     {
       "id": "119-hr-11148",
       "billType": "hr",
@@ -371,62 +477,76 @@
       "introducedAt": "2025-03-25"
     },
     {
-      "id": "119-hr-11142",
-      "billType": "hr",
-      "billNumber": 11142,
+      "id": "119-s-4802",
+      "billType": "s",
+      "billNumber": 4802,
       "congress": 119,
-      "title": "Stop Insider Trading Act",
-      "status": "inCommittee",
-      "chamber": "House",
-      "policyArea": "Congress",
+      "title": "Hurricane Hunter Aircraft Recapitalization Act",
+      "status": "introduced",
+      "chamber": "Senate",
+      "policyArea": "Public Lands and Natural Resources",
       "sponsor": {
-        "memberId": "S001213",
-        "name": "Rep. Steil, Bryan [R-WI-1]",
-        "party": "R",
-        "state": "WI",
-        "district": "1",
-        "chamber": "House"
+        "memberId": "C000127",
+        "name": "Sen. Cantwell, Maria [D-WA]",
+        "party": "D",
+        "state": "WA",
+        "chamber": "Senate"
       },
-      "cosponsorCount": 0,
+      "cosponsorCount": 5,
       "latestAction": {
-        "date": "2026-11-24",
-        "text": "Referred to the House Committee on House Administration.",
-        "chamber": "House"
+        "date": "2026-11-20",
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
+        "chamber": "Senate"
       },
       "actions": [
         {
-          "date": "2026-11-24",
-          "text": "Referred to the House Committee on House Administration.",
-          "chamber": "House",
-          "actionCode": "H11100"
+          "date": "2026-11-20",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
+          "chamber": "Senate"
         },
         {
-          "date": "2026-11-24",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
+          "date": "2026-11-20",
+          "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-167.",
+          "chamber": "Senate"
         },
         {
-          "date": "2026-11-24",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
+          "date": "2026-11-20",
+          "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-167.",
+          "chamber": "Senate",
+          "actionCode": "14000"
+        },
+        {
+          "date": "2026-07-22",
+          "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "chamber": "Senate"
+        },
+        {
+          "date": "2026-06-17",
+          "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "chamber": "Senate"
+        },
+        {
+          "date": "2026-06-17",
+          "text": "Introduced in Senate",
+          "chamber": "Senate",
+          "actionCode": "10000"
         }
       ],
       "textVersions": [
         {
-          "type": "Introduced in House",
-          "date": "2026-11-24",
-          "url": "https://www.congress.gov/119/bills/hr11142/BILLS-119hr11142ih.htm"
+          "type": "Reported to Senate",
+          "date": "2026-11-20",
+          "url": "https://www.congress.gov/119/bills/s4802/BILLS-119s4802rs.htm"
+        },
+        {
+          "type": "Introduced in Senate",
+          "date": "2026-06-17",
+          "url": "https://www.congress.gov/119/bills/s4802/BILLS-119s4802is.htm"
         }
       ],
-      "summaryHtml": "<p><strong>Stop Insider Trading Act</strong></p><p>This bill generally prohibits Members of Congress and their spouses and dependent children from purchasing stocks and requires public notice before these individuals may sell stocks.</p><p>Specifically, Members of Congress and the spouses and dependent children of Members may not purchase covered investments. Between 7 and 14 days before a Member or a covered spouse or dependent sells a covered investment, the relevant Member must file public notice of the intent to sell with the Clerk of the House of Representatives or the Secretary of the Senate. The Clerk or Secretary must publish this notice online. If the individual decides not to sell the covered investment, the notice must be withdrawn.</p><p>Under the bill, a <em>covered investment</em> is a security issued by a publicly traded company or a comparable economic interest. Some investments are exempt, including interest in a widely held investment fund and certain investments held in a trust.</p><p>Violations of these provisions are subject to a fee and, in the case of a purchase, a requirement to sell the covered investment. The fee must equal the sum of (1) the greater of $2,000 or 10% of the transaction value, and (2) any net gain realized from the transaction during a specified period. The fee may not be paid using campaign donations or Members’ official allowances.</p><p>Certain transactions by covered spouses and dependents are permitted, including&nbsp;trades&nbsp;made as part of employment compensation and the automatic reinvestment of dividends into the same stock or interest.</p>",
-      "summaryFormat": "html",
-      "summary": "Stop Insider Trading Act This bill generally prohibits Members of Congress and their spouses and dependent children from purchasing stocks and requires public notice before these individuals may sell stocks. Specifically, Members of Congress and the spouses and dependent children of Members may not purchase covered investments. Between 7 and 14 days before a Member or a covered spouse or dependent sells a covered investment, the relevant Member must file public notice of the intent to sell with the Clerk of the House of Representatives or the Secretary of the Senate. The Clerk or Secretary must publish this notice online. If the individual decides not to sell the covered investment, the notice must be withdrawn. Under the bill, a covered investment is a security issued by a publicly traded company or a comparable economic interest. Some investments are exempt, including interest in a widely held investment fund and certain investments held in a trust. Violations of these provisions are subject to a fee and, in the case of a purchase, a requirement to sell the covered investment. The fee must equal the sum of (1) the greater of $2,000 or 10% of the transaction value, and (2) any net gain realized from the transaction during a specified period. The fee may not be paid using campaign donations or Members’ official allowances. Certain transactions by covered spouses and dependents are permitted, including trades made as part of employment compensation and the automatic reinvestment of dividends into the same stock or interest.",
-      "summarySource": "official",
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11142",
-      "updatedAt": "2026-11-25T20:24:56Z",
-      "introducedAt": "2026-11-24"
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4802",
+      "updatedAt": "2026-11-28T16:26:40Z",
+      "introducedAt": "2026-06-17"
     },
     {
       "id": "119-s-5814",
@@ -709,146 +829,48 @@
       "introducedAt": "2026-08-27"
     },
     {
-      "id": "119-hr-1520",
+      "id": "119-hr-11127",
       "billType": "hr",
-      "billNumber": 1520,
+      "billNumber": 11127,
       "congress": 119,
-      "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
-      "status": "introduced",
+      "title": "Cyber Resilience for Critical Infrastructure Act",
+      "status": "inCommittee",
       "chamber": "House",
-      "policyArea": "Health",
       "sponsor": {
-        "memberId": "C001039",
-        "name": "Rep. Cammack, Kat [R-FL-3]",
-        "party": "R",
-        "state": "FL",
-        "district": "3",
+        "memberId": "W000830",
+        "name": "Rep. Whitesides, George [D-CA-27]",
+        "party": "D",
+        "state": "CA",
+        "district": "27",
         "chamber": "House"
       },
-      "cosponsorCount": 28,
+      "cosponsorCount": 1,
       "latestAction": {
-        "date": "2026-11-20",
-        "text": "Message on Senate action sent to the House.",
+        "date": "2026-11-19",
+        "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
         "chamber": "House"
       },
       "actions": [
         {
-          "date": "2026-11-20",
-          "text": "Message on Senate action sent to the House.",
-          "chamber": "House"
-        },
-        {
           "date": "2026-11-19",
-          "text": "Passed Senate with an amendment by Unanimous Consent.",
-          "chamber": "House"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
-          "chamber": "House",
-          "actionCode": "17000"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Measure laid before Senate by unanimous consent.",
-          "chamber": "House"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
-          "chamber": "House"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
-          "chamber": "House",
-          "actionCode": "14500"
-        },
-        {
-          "date": "2025-06-24",
-          "text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-          "chamber": "House"
-        },
-        {
-          "date": "2025-06-23",
-          "text": "Motion to reconsider laid on the table Agreed to without objection.",
-          "chamber": "House",
-          "actionCode": "H38310"
-        },
-        {
-          "date": "2025-06-23",
-          "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2858-2859)",
-          "chamber": "House",
-          "actionCode": "H37300"
-        },
-        {
-          "date": "2025-06-23",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2858-2859)",
-          "chamber": "House",
-          "actionCode": "8000"
-        },
-        {
-          "date": "2025-06-23",
-          "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 1520.",
-          "chamber": "House",
-          "actionCode": "H8D000"
-        },
-        {
-          "date": "2025-06-23",
-          "text": "Considered under suspension of the rules. (consideration: CR H2858-2860)",
-          "chamber": "House",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2025-06-23",
-          "text": "Mr. Bilirakis moved to suspend the rules and pass the bill.",
-          "chamber": "House",
-          "actionCode": "H30300"
-        },
-        {
-          "date": "2025-06-12",
-          "text": "Placed on the Union Calendar, Calendar No. 126.",
-          "chamber": "House",
-          "actionCode": "H12410"
-        },
-        {
-          "date": "2025-06-12",
-          "text": "Reported by the Committee on Energy and Commerce. H. Rept. 119-159.",
-          "chamber": "House",
-          "actionCode": "H12200"
-        },
-        {
-          "date": "2025-06-12",
-          "text": "Reported by the Committee on Energy and Commerce. H. Rept. 119-159.",
-          "chamber": "House",
-          "actionCode": "5000"
-        },
-        {
-          "date": "2025-04-29",
-          "text": "Ordered to be Reported by the Yeas and Nays: 46 - 1.",
-          "chamber": "House",
-          "actionCode": "H19000"
-        },
-        {
-          "date": "2025-04-29",
-          "text": "Committee Consideration and Mark-up Session Held",
-          "chamber": "House",
-          "actionCode": "H15001"
-        },
-        {
-          "date": "2025-02-24",
-          "text": "Referred to the House Committee on Energy and Commerce.",
+          "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
           "chamber": "House",
           "actionCode": "H11100"
         },
         {
-          "date": "2025-02-24",
+          "date": "2026-11-19",
+          "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-11-19",
           "text": "Introduced in House",
           "chamber": "House",
           "actionCode": "Intro-H"
         },
         {
-          "date": "2025-02-24",
+          "date": "2026-11-19",
           "text": "Introduced in House",
           "chamber": "House",
           "actionCode": "1000"
@@ -856,38 +878,285 @@
       ],
       "textVersions": [
         {
-          "type": "Engrossed Amendment Senate",
-          "date": "2026-11-19",
-          "url": "https://www.congress.gov/119/bills/hr1520/BILLS-119hr1520eas.htm"
-        },
-        {
-          "type": "Referred in Senate",
-          "date": "2025-06-24",
-          "url": "https://www.congress.gov/119/bills/hr1520/BILLS-119hr1520rfs.htm"
-        },
-        {
-          "type": "Engrossed in House",
-          "date": "2025-06-23",
-          "url": "https://www.congress.gov/119/bills/hr1520/BILLS-119hr1520eh.htm"
-        },
-        {
-          "type": "Reported in House",
-          "date": "2025-06-12",
-          "url": "https://www.congress.gov/119/bills/hr1520/BILLS-119hr1520rh.htm"
-        },
-        {
           "type": "Introduced in House",
-          "date": "2025-02-24",
-          "url": "https://www.congress.gov/119/bills/hr1520/BILLS-119hr1520ih.htm"
+          "date": "2026-11-19",
+          "url": "https://www.congress.gov/119/bills/hr11127/BILLS-119hr11127ih.htm"
         }
       ],
-      "summaryHtml": "<p><strong>Charlotte Woodward Organ Transplant Discrimination Prevention Act</strong></p><p>This bill expressly prohibits health care providers and other entities involved in matching donated organs with recipients from denying or restricting an individual's access to organ transplants solely on the basis of the individual's disability, except in limited circumstances.</p><p>Specifically, these entities may consider an individual's disability when making decisions about transplants only if a physician finds, based on an individualized evaluation, that the individual's physical or mental disability is medically significant to the provision of the transplant. A disability shall not be considered medically significant if the individual has an adequate support system in place to comply with transplant-related medical requirements.</p><p>These entities must also make reasonable changes to their policies to make transplants and related care more available to individuals with disabilities.</p><p>Aggrieved individuals may bring claims of discrimination to the Office of Civil Rights of the Department of Health and Human Services. The bill provides for expedited resolutions of these claims.</p><p>In addition, the board of directors of the Organ Procurement and Transplantation Network may not issue policies that prohibit or hinder access to an organ transplant based solely on the individual's disability. This network is a public-private partnership linking professionals involved in the U.S. organ donation and transplantation system.&nbsp;</p>",
-      "summaryFormat": "html",
-      "summary": "Charlotte Woodward Organ Transplant Discrimination Prevention Act This bill expressly prohibits health care providers and other entities involved in matching donated organs with recipients from denying or restricting an individual's access to organ transplants solely on the basis of the individual's disability, except in limited circumstances. Specifically, these entities may consider an individual's disability when making decisions about transplants only if a physician finds, based on an individualized evaluation, that the individual's physical or mental disability is medically significant to the provision of the transplant. A disability shall not be considered medically significant if the individual has an adequate support system in place to comply with transplant-related medical requirements. These entities must also make reasonable changes to their policies to make transplants and related care more available to individuals with disabilities. Aggrieved individuals may bring claims of discrimination to the Office of Civil Rights of the Department of Health and Human Services. The bill provides for expedited resolutions of these claims. In addition, the board of directors of the Organ Procurement and Transplantation Network may not issue policies that prohibit or hinder access to an organ transplant based solely on the individual's disability. This network is a public-private partnership linking professionals involved in the U.S. organ donation and transplantation system.",
-      "summarySource": "official",
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
-      "updatedAt": "2026-11-25T20:16:19Z",
-      "introducedAt": "2025-02-24"
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11127",
+      "updatedAt": "2026-11-28T04:23:38Z",
+      "introducedAt": "2026-11-19"
+    },
+    {
+      "id": "119-hr-11126",
+      "billType": "hr",
+      "billNumber": 11126,
+      "congress": 119,
+      "title": "Families Fly Together Act of 2026",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "V000138",
+        "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
+        "party": "D",
+        "state": "VA",
+        "district": "7",
+        "chamber": "House"
+      },
+      "cosponsorCount": 0,
+      "latestAction": {
+        "date": "2026-11-19",
+        "text": "Referred to the House Committee on Transportation and Infrastructure.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-11-19",
+          "text": "Referred to the House Committee on Transportation and Infrastructure.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [
+        {
+          "type": "Introduced in House",
+          "date": "2026-11-19",
+          "url": "https://www.congress.gov/119/bills/hr11126/BILLS-119hr11126ih.htm"
+        }
+      ],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11126",
+      "updatedAt": "2026-11-28T04:23:38Z",
+      "introducedAt": "2026-11-19"
+    },
+    {
+      "id": "119-hr-11125",
+      "billType": "hr",
+      "billNumber": 11125,
+      "congress": 119,
+      "title": "Transboundary Groundwater Research and Mapping Act",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "V000130",
+        "name": "Rep. Vargas, Juan [D-CA-52]",
+        "party": "D",
+        "state": "CA",
+        "district": "52",
+        "chamber": "House"
+      },
+      "cosponsorCount": 1,
+      "latestAction": {
+        "date": "2026-11-19",
+        "text": "Referred to the House Committee on Natural Resources.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-11-19",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [
+        {
+          "type": "Introduced in House",
+          "date": "2026-11-19",
+          "url": "https://www.congress.gov/119/bills/hr11125/BILLS-119hr11125ih.htm"
+        }
+      ],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11125",
+      "updatedAt": "2026-11-28T04:23:38Z",
+      "introducedAt": "2026-11-19"
+    },
+    {
+      "id": "119-hr-11124",
+      "billType": "hr",
+      "billNumber": 11124,
+      "congress": 119,
+      "title": "PROTECT Act",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "T000488",
+        "name": "Rep. Thanedar, Shri [D-MI-13]",
+        "party": "D",
+        "state": "MI",
+        "district": "13",
+        "chamber": "House"
+      },
+      "cosponsorCount": 0,
+      "latestAction": {
+        "date": "2026-11-19",
+        "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-11-19",
+          "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [
+        {
+          "type": "Introduced in House",
+          "date": "2026-11-19",
+          "url": "https://www.congress.gov/119/bills/hr11124/BILLS-119hr11124ih.htm"
+        }
+      ],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11124",
+      "updatedAt": "2026-11-28T04:23:38Z",
+      "introducedAt": "2026-11-19"
+    },
+    {
+      "id": "119-hr-11123",
+      "billType": "hr",
+      "billNumber": 11123,
+      "congress": 119,
+      "title": "Enhancing Oversight to End Discrimination in Policing Act",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "S001159",
+        "name": "Rep. Strickland, Marilyn [D-WA-10]",
+        "party": "D",
+        "state": "WA",
+        "district": "10",
+        "chamber": "House"
+      },
+      "cosponsorCount": 1,
+      "latestAction": {
+        "date": "2026-11-19",
+        "text": "Referred to the House Committee on the Judiciary.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-11-19",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [
+        {
+          "type": "Introduced in House",
+          "date": "2026-11-19",
+          "url": "https://www.congress.gov/119/bills/hr11123/BILLS-119hr11123ih.htm"
+        }
+      ],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11123",
+      "updatedAt": "2026-11-28T04:23:38Z",
+      "introducedAt": "2026-11-19"
+    },
+    {
+      "id": "119-hr-11122",
+      "billType": "hr",
+      "billNumber": 11122,
+      "congress": 119,
+      "title": "To direct the Secretary of Energy to develop and maintain a website containing information regarding data centers and LEED certifications, and for other purposes.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "S001200",
+        "name": "Rep. Soto, Darren [D-FL-9]",
+        "party": "D",
+        "state": "FL",
+        "district": "9",
+        "chamber": "House"
+      },
+      "cosponsorCount": 0,
+      "latestAction": {
+        "date": "2026-11-19",
+        "text": "Referred to the House Committee on Energy and Commerce.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-11-19",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [
+        {
+          "type": "Introduced in House",
+          "date": "2026-11-19",
+          "url": "https://www.congress.gov/119/bills/hr11122/BILLS-119hr11122ih.htm"
+        }
+      ],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11122",
+      "updatedAt": "2026-11-28T04:18:46Z",
+      "introducedAt": "2026-11-19"
     },
     {
       "id": "119-hr-11115",
@@ -1045,383 +1314,6 @@
         }
       ],
       "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11109",
-      "updatedAt": "2026-11-26T04:53:43Z",
-      "introducedAt": "2026-11-19"
-    },
-    {
-      "id": "119-hr-11108",
-      "billType": "hr",
-      "billNumber": 11108,
-      "congress": 119,
-      "title": "Gun Theft Prevention Act",
-      "status": "inCommittee",
-      "chamber": "House",
-      "sponsor": {
-        "memberId": "M001206",
-        "name": "Rep. Morelle, Joseph D. [D-NY-25]",
-        "party": "D",
-        "state": "NY",
-        "district": "25",
-        "chamber": "House"
-      },
-      "cosponsorCount": 3,
-      "latestAction": {
-        "date": "2026-11-19",
-        "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-19",
-          "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-19",
-          "url": "https://www.congress.gov/119/bills/hr11108/BILLS-119hr11108ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11108",
-      "updatedAt": "2026-11-26T04:53:43Z",
-      "introducedAt": "2026-11-19"
-    },
-    {
-      "id": "119-hr-11107",
-      "billType": "hr",
-      "billNumber": 11107,
-      "congress": 119,
-      "title": "Investing in American Innovation Act",
-      "status": "inCommittee",
-      "chamber": "House",
-      "sponsor": {
-        "memberId": "M001224",
-        "name": "Rep. Moran, Nathaniel [R-TX-1]",
-        "party": "R",
-        "state": "TX",
-        "district": "1",
-        "chamber": "House"
-      },
-      "cosponsorCount": 1,
-      "latestAction": {
-        "date": "2026-11-19",
-        "text": "Referred to the House Committee on Ways and Means.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-19",
-          "text": "Referred to the House Committee on Ways and Means.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-19",
-          "url": "https://www.congress.gov/119/bills/hr11107/BILLS-119hr11107ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11107",
-      "updatedAt": "2026-11-26T04:53:43Z",
-      "introducedAt": "2026-11-19"
-    },
-    {
-      "id": "119-hr-11105",
-      "billType": "hr",
-      "billNumber": 11105,
-      "congress": 119,
-      "title": "NO DASH Act",
-      "status": "inCommittee",
-      "chamber": "House",
-      "sponsor": {
-        "memberId": "M000194",
-        "name": "Rep. Mace, Nancy [R-SC-1]",
-        "party": "R",
-        "state": "SC",
-        "district": "1",
-        "chamber": "House"
-      },
-      "cosponsorCount": 0,
-      "latestAction": {
-        "date": "2026-11-19",
-        "text": "Referred to the House Committee on Agriculture.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-19",
-          "text": "Referred to the House Committee on Agriculture.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-19",
-          "url": "https://www.congress.gov/119/bills/hr11105/BILLS-119hr11105ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11105",
-      "updatedAt": "2026-11-26T04:53:43Z",
-      "introducedAt": "2026-11-19"
-    },
-    {
-      "id": "119-hr-11104",
-      "billType": "hr",
-      "billNumber": 11104,
-      "congress": 119,
-      "title": "Prohibiting Detention of Youth Status Offenders Act of 2026",
-      "status": "inCommittee",
-      "chamber": "House",
-      "sponsor": {
-        "memberId": "L000602",
-        "name": "Rep. Lee, Summer L. [D-PA-12]",
-        "party": "D",
-        "state": "PA",
-        "district": "12",
-        "chamber": "House"
-      },
-      "cosponsorCount": 0,
-      "latestAction": {
-        "date": "2026-11-19",
-        "text": "Referred to the House Committee on Education and Workforce.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-19",
-          "text": "Referred to the House Committee on Education and Workforce.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-19",
-          "url": "https://www.congress.gov/119/bills/hr11104/BILLS-119hr11104ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11104",
-      "updatedAt": "2026-11-26T04:53:43Z",
-      "introducedAt": "2026-11-19"
-    },
-    {
-      "id": "119-hr-11102",
-      "billType": "hr",
-      "billNumber": 11102,
-      "congress": 119,
-      "title": "Increasing Transparency and Accountability in Federal Spending Act",
-      "status": "inCommittee",
-      "chamber": "House",
-      "sponsor": {
-        "memberId": "K000385",
-        "name": "Rep. Kelly, Robin L. [D-IL-2]",
-        "party": "D",
-        "state": "IL",
-        "district": "2",
-        "chamber": "House"
-      },
-      "cosponsorCount": 0,
-      "latestAction": {
-        "date": "2026-11-19",
-        "text": "Referred to the House Committee on Oversight and Government Reform.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-19",
-          "text": "Referred to the House Committee on Oversight and Government Reform.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-19",
-          "url": "https://www.congress.gov/119/bills/hr11102/BILLS-119hr11102ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11102",
-      "updatedAt": "2026-11-26T04:53:43Z",
-      "introducedAt": "2026-11-19"
-    },
-    {
-      "id": "119-hr-11085",
-      "billType": "hr",
-      "billNumber": 11085,
-      "congress": 119,
-      "title": "Eritrea PILLAR Act",
-      "status": "inCommittee",
-      "chamber": "House",
-      "sponsor": {
-        "memberId": "B001307",
-        "name": "Rep. Baird, James R. [R-IN-4]",
-        "party": "R",
-        "state": "IN",
-        "district": "4",
-        "chamber": "House"
-      },
-      "cosponsorCount": 0,
-      "latestAction": {
-        "date": "2026-11-19",
-        "text": "Referred to the House Committee on Ways and Means.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-19",
-          "text": "Referred to the House Committee on Ways and Means.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-19",
-          "url": "https://www.congress.gov/119/bills/hr11085/BILLS-119hr11085ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11085",
-      "updatedAt": "2026-11-26T04:53:43Z",
-      "introducedAt": "2026-11-19"
-    },
-    {
-      "id": "119-hr-11084",
-      "billType": "hr",
-      "billNumber": 11084,
-      "congress": 119,
-      "title": "Ethiopia SPARK Act",
-      "status": "inCommittee",
-      "chamber": "House",
-      "sponsor": {
-        "memberId": "B001307",
-        "name": "Rep. Baird, James R. [R-IN-4]",
-        "party": "R",
-        "state": "IN",
-        "district": "4",
-        "chamber": "House"
-      },
-      "cosponsorCount": 0,
-      "latestAction": {
-        "date": "2026-11-19",
-        "text": "Referred to the House Committee on Ways and Means.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-19",
-          "text": "Referred to the House Committee on Ways and Means.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-19",
-          "url": "https://www.congress.gov/119/bills/hr11084/BILLS-119hr11084ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11084",
       "updatedAt": "2026-11-26T04:53:43Z",
       "introducedAt": "2026-11-19"
     },
