@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T20:53:15.716Z",
+  "items": [
+    {
+      "id": "evt_2026-11-30T205315716Z_119-house-2-327_vote.corrected",
+      "observedAt": "2026-11-30T20:53:15.716Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-327",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass",
+      "before": {
+        "result": "Passed",
+        "yea": 401,
+        "nay": 0,
+        "present": 0,
+        "notVoting": 32,
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "On Motion to Suspend the Rules and Pass",
+        "date": "2026-11-19",
+        "associatedBillId": "119-hr-4464"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 401,
+        "nay": 0,
+        "present": 0,
+        "notVoting": 32,
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "Preventive Health Savings Act (HR 4464)",
+        "date": "2026-11-19",
+        "associatedBillId": "119-hr-4464"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll327.xml",
+      "syncId": "2026-11-30T20:53:15.716Z"
+    }
+  ]
+}

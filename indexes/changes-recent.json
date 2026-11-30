@@ -1,8 +1,40 @@
 {
-  "generatedAt": "2026-11-29T16:44:54.351Z",
+  "generatedAt": "2026-11-30T20:53:15.716Z",
   "source": "Readable Congress change tracking",
   "mode": "changes",
   "items": [
+    {
+      "id": "evt_2026-11-30T205315716Z_119-house-2-327_vote.corrected",
+      "observedAt": "2026-11-30T20:53:15.716Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-327",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass",
+      "before": {
+        "result": "Passed",
+        "yea": 401,
+        "nay": 0,
+        "present": 0,
+        "notVoting": 32,
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "On Motion to Suspend the Rules and Pass",
+        "date": "2026-11-19",
+        "associatedBillId": "119-hr-4464"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 401,
+        "nay": 0,
+        "present": 0,
+        "notVoting": 32,
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "Preventive Health Savings Act (HR 4464)",
+        "date": "2026-11-19",
+        "associatedBillId": "119-hr-4464"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll327.xml",
+      "syncId": "2026-11-30T20:53:15.716Z"
+    },
     {
       "id": "evt_2026-11-28T163927945Z_119-hr-11123_bill.added",
       "observedAt": "2026-11-28T16:39:27.945Z",
@@ -1537,22 +1569,6 @@
       "after": {
         "date": "2026-11-19",
         "text": "Considered by Senate.",
-        "chamber": "House",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
-      "syncId": "2026-11-23T19:53:15.878Z"
-    },
-    {
-      "id": "evt_2026-11-23T195315878Z_119-hr-2347_bill.action_added_69977c59b749057a",
-      "observedAt": "2026-11-23T19:53:15.878Z",
-      "entityType": "bill",
-      "entityId": "119-hr-2347",
-      "changeType": "bill.action_added",
-      "summary": "New action: Considered by Senate. (consideration: CR S5729-5730, S5735-5736)",
-      "after": {
-        "date": "2026-11-18",
-        "text": "Considered by Senate. (consideration: CR S5729-5730, S5735-5736)",
         "chamber": "House",
         "actionCode": null
       },
