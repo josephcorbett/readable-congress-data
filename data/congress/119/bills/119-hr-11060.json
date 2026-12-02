@@ -3,9 +3,10 @@
   "billType": "hr",
   "billNumber": 11060,
   "congress": 119,
-  "title": "To amend title 18, United States Code, to provide for the effect of a pardon on an order of restitution, and for other purposes.",
-  "status": "inCommittee",
+  "title": "Pardon Accountability and Victim Protection Act",
+  "status": "introduced",
   "chamber": "House",
+  "policyArea": "Crime and Law Enforcement",
   "sponsor": {
     "memberId": "I000058",
     "name": "Rep. Ivey, Glenn [D-MD-4]",
@@ -16,11 +17,17 @@
   },
   "cosponsorCount": 0,
   "latestAction": {
-    "date": "2026-11-18",
-    "text": "Referred to the House Committee on the Judiciary.",
+    "date": "2026-11-30",
+    "text": "Sponsor introductory remarks on measure. (CR H6339-6340)",
     "chamber": "House"
   },
   "actions": [
+    {
+      "date": "2026-11-30",
+      "text": "Sponsor introductory remarks on measure. (CR H6339-6340)",
+      "chamber": "House",
+      "actionCode": "B00100"
+    },
     {
       "date": "2026-11-18",
       "text": "Referred to the House Committee on the Judiciary.",
@@ -40,8 +47,14 @@
       "actionCode": "1000"
     }
   ],
-  "textVersions": [],
+  "textVersions": [
+    {
+      "type": "Introduced in House",
+      "date": "2026-11-18",
+      "url": "https://www.congress.gov/119/bills/hr11060/BILLS-119hr11060ih.htm"
+    }
+  ],
   "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11060",
-  "updatedAt": "2026-11-19T13:28:45Z",
+  "updatedAt": "2026-12-01T18:35:46Z",
   "introducedAt": "2026-11-18"
 }
