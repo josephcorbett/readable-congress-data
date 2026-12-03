@@ -4,7 +4,7 @@
   "billNumber": 4600,
   "congress": 119,
   "title": "South China Sea Strategy Act of 2026",
-  "status": "introduced",
+  "status": "passedSenate",
   "chamber": "Senate",
   "policyArea": "International Affairs",
   "sponsor": {
@@ -16,11 +16,44 @@
   },
   "cosponsorCount": 1,
   "latestAction": {
-    "date": "2026-07-27",
-    "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 512.",
+    "date": "2026-12-01",
+    "text": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S5897)",
     "chamber": "Senate"
   },
   "actions": [
+    {
+      "date": "2026-12-02",
+      "text": "Held at the desk.",
+      "chamber": "Senate",
+      "actionCode": "H15000"
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Received in the House.",
+      "chamber": "Senate",
+      "actionCode": "H14000"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S5897)",
+      "chamber": "Senate"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
+      "chamber": "Senate",
+      "actionCode": "17000"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Measure laid before Senate by unanimous consent. (consideration: CR S5896-5897)",
+      "chamber": "Senate"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "The committee substitute withdrawn by Unanimous Consent.",
+      "chamber": "Senate"
+    },
     {
       "date": "2026-07-27",
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 512.",
@@ -56,6 +89,11 @@
   ],
   "textVersions": [
     {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-01",
+      "url": "https://www.congress.gov/119/bills/s4600/BILLS-119s4600es.htm"
+    },
+    {
       "type": "Reported to Senate",
       "date": "2026-07-27",
       "url": "https://www.congress.gov/119/bills/s4600/BILLS-119s4600rs.htm"
@@ -67,6 +105,6 @@
     }
   ],
   "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4600",
-  "updatedAt": "2026-07-29T03:53:25Z",
+  "updatedAt": "2026-12-03T08:34:07Z",
   "introducedAt": "2026-05-20"
 }

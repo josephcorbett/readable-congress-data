@@ -1,59 +1,156 @@
 {
-  "generatedAt": "2026-12-02T05:25:18.956Z",
+  "generatedAt": "2026-12-03T09:50:54.823Z",
   "source": "Congress.gov API",
   "mode": "recent",
   "items": [
     {
-      "id": "119-s-5508",
-      "billType": "s",
-      "billNumber": 5508,
+      "id": "119-hr-11197",
+      "billType": "hr",
+      "billNumber": 11197,
       "congress": 119,
-      "title": "Telecommunications Cybersecurity and Resilience Act",
+      "title": "To amend the Securities Act of 1933 to add additional investment thresholds for a natural person to qualify as an accredited investor, and for other purposes.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "S001188",
+        "name": "Rep. Stutzman, Marlin A. [R-IN-3]",
+        "party": "R",
+        "state": "IN",
+        "district": "3",
+        "chamber": "House"
+      },
+      "cosponsorCount": 1,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the House Committee on Financial Services.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the House Committee on Financial Services.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11197",
+      "updatedAt": "2026-12-03T09:06:21Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-s-4631",
+      "billType": "s",
+      "billNumber": 4631,
+      "congress": 119,
+      "title": "Expanding Whistleblower Protections for Contractors Act of 2026",
       "status": "introduced",
       "chamber": "Senate",
-      "policyArea": "Science, Technology, Communications",
+      "policyArea": "Government Operations and Politics",
       "sponsor": {
-        "memberId": "W000805",
-        "name": "Sen. Warner, Mark R. [D-VA]",
+        "memberId": "P000595",
+        "name": "Sen. Peters, Gary C. [D-MI]",
         "party": "D",
-        "state": "VA",
+        "state": "MI",
         "chamber": "Senate"
       },
       "cosponsorCount": 1,
       "latestAction": {
-        "date": "2026-11-30",
-        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 738.",
+        "date": "2026-12-02",
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
         "chamber": "Senate"
       },
       "actions": [
         {
-          "date": "2026-11-30",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 738.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. Without written report.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. Without written report.",
+          "date": "2026-12-02",
+          "text": "Motion to reconsider laid on the table Agreed to without objection.",
           "chamber": "Senate",
-          "actionCode": "14000"
+          "actionCode": "H38310"
         },
         {
-          "date": "2026-11-18",
-          "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "date": "2026-12-02",
+          "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+          "chamber": "Senate",
+          "actionCode": "H37300"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+          "chamber": "Senate",
+          "actionCode": "8000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Considered as unfinished business.",
+          "chamber": "Senate",
+          "actionCode": "H30000"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "At the conclusion of debate, the chair put the question on the motion to suspend the rules. Mr. Grothman objected to the vote on the grounds that a quorum was not present. Further proceedings on the motion were postponed. The point of no quorum was considered as withdrawn.",
+          "chamber": "Senate",
+          "actionCode": "H37210"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "DEBATE - The House proceeded with forty minutes of debate on S. 4631.",
+          "chamber": "Senate",
+          "actionCode": "H8D000"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Considered under suspension of the rules. (consideration: CR H6341-6343; text: CR H6341-6342)",
+          "chamber": "Senate",
+          "actionCode": "H30000"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Mr. Grothman moved to suspend the rules and pass the bill, as amended.",
+          "chamber": "Senate",
+          "actionCode": "H30300"
+        },
+        {
+          "date": "2026-05-21",
+          "text": "Held at the desk.",
+          "chamber": "Senate",
+          "actionCode": "H15000"
+        },
+        {
+          "date": "2026-05-21",
+          "text": "Received in the House.",
+          "chamber": "Senate",
+          "actionCode": "H14000"
+        },
+        {
+          "date": "2026-05-21",
+          "text": "Message on Senate action sent to the House.",
           "chamber": "Senate"
         },
         {
-          "date": "2026-09-24",
-          "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2026-05-21",
+          "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S2452-2454; text: CR S2452-2454)",
           "chamber": "Senate"
         },
         {
-          "date": "2026-09-24",
+          "date": "2026-05-21",
+          "text": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S2452-2454; text: CR S2452-2454)",
+          "chamber": "Senate",
+          "actionCode": "17000"
+        },
+        {
+          "date": "2026-05-21",
           "text": "Introduced in Senate",
           "chamber": "Senate",
           "actionCode": "10000"
@@ -61,59 +158,234 @@
       ],
       "textVersions": [
         {
-          "type": "Introduced in Senate",
-          "date": "2026-09-24",
-          "url": "https://www.congress.gov/119/bills/s5508/BILLS-119s5508is.htm"
+          "type": "Considered and Passed Senate",
+          "date": "2026-05-21",
+          "url": "https://www.congress.gov/119/bills/s4631/BILLS-119s4631cps.htm"
+        },
+        {
+          "type": "Engrossed in Senate",
+          "date": "2026-05-21",
+          "url": "https://www.congress.gov/119/bills/s4631/BILLS-119s4631es.htm"
         }
       ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5508",
-      "updatedAt": "2026-12-01T18:50:14Z",
-      "introducedAt": "2026-09-24"
+      "summaryHtml": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261130/S4631_SUS_xml.pdf\">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.</em></p><p><strong>Expanding Whistleblower Protections for Contractors Act of 2026</strong></p><p>This bill expands whistleblower protections for employees of federal contractors and grant recipients to include the act of refusing to obey an unlawful order and to apply these protections to  other governmental employees.</p><p>Current law protects employees of federal contractors or grant recipients from a reprisal (i.e., discharge, demotion, or discrimination) for disclosing evidence to Congress or another&nbsp;appropriate official&nbsp;of certain misconduct involving federal contracts, grants, or funds. The bill expands&nbsp;these protections to include&nbsp;an employee's refusal to obey an order that would require the employee to violate a law, rule, or regulation related to any contract, subcontract, grant, or subgrant.&nbsp;The bill also specifies that these protections apply to employees of federal contractors or grant recipients who are current or former employees of state, local, or tribal governments.&nbsp;</p><p>Further, the bill specifies that these protections may not be waived in a predispute arbitration agreement.</p><p>The&nbsp;bill specifies that an executive branch official may not request a federal contractor or grant recipient to engage in a reprisal against a protected employee, and it authorizes federal agencies to propose disciplinary&nbsp;action against officials that do so.&nbsp;</p>",
+      "summaryFormat": "html",
+      "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate. Expanding Whistleblower Protections for Contractors Act of 2026 This bill expands whistleblower protections for employees of federal contractors and grant recipients to include the act of refusing to obey an unlawful order and to apply these protections to other governmental employees. Current law protects employees of federal contractors or grant recipients from a reprisal (i.e., discharge, demotion, or discrimination) for disclosing evidence to Congress or another appropriate official of certain misconduct involving federal contracts, grants, or funds. The bill expands these protections to include an employee's refusal to obey an order that would require the employee to violate a law, rule, or regulation related to any contract, subcontract, grant, or subgrant. The bill also specifies that these protections apply to employees of federal contractors or grant recipients who are current or former employees of state, local, or tribal governments. Further, the bill specifies that these protections may not be waived in a predispute arbitration agreement. The bill specifies that an executive branch official may not request a federal contractor or grant recipient to engage in a reprisal against a protected employee, and it authorizes federal agencies to propose disciplinary action against officials that do so.",
+      "summarySource": "official",
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4631",
+      "updatedAt": "2026-12-03T09:06:21Z",
+      "introducedAt": "2026-05-21"
     },
     {
-      "id": "119-hr-11060",
+      "id": "119-hr-11196",
       "billType": "hr",
-      "billNumber": 11060,
+      "billNumber": 11196,
       "congress": 119,
-      "title": "Pardon Accountability and Victim Protection Act",
-      "status": "introduced",
+      "title": "To amend the Internal Revenue Code of 1986 to increase protections for churches with respect to inquiries and examinations by the Internal Revenue Service.",
+      "status": "inCommittee",
       "chamber": "House",
-      "policyArea": "Crime and Law Enforcement",
       "sponsor": {
-        "memberId": "I000058",
-        "name": "Rep. Ivey, Glenn [D-MD-4]",
-        "party": "D",
-        "state": "MD",
-        "district": "4",
+        "memberId": "S001228",
+        "name": "Rep. Schmidt, Derek [R-KS-2]",
+        "party": "R",
+        "state": "KS",
+        "district": "2",
         "chamber": "House"
       },
       "cosponsorCount": 0,
       "latestAction": {
-        "date": "2026-11-30",
-        "text": "Sponsor introductory remarks on measure. (CR H6339-6340)",
+        "date": "2026-12-02",
+        "text": "Referred to the House Committee on Ways and Means.",
         "chamber": "House"
       },
       "actions": [
         {
-          "date": "2026-11-30",
-          "text": "Sponsor introductory remarks on measure. (CR H6339-6340)",
-          "chamber": "House",
-          "actionCode": "B00100"
-        },
-        {
-          "date": "2026-11-18",
-          "text": "Referred to the House Committee on the Judiciary.",
+          "date": "2026-12-02",
+          "text": "Referred to the House Committee on Ways and Means.",
           "chamber": "House",
           "actionCode": "H11100"
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-12-02",
           "text": "Introduced in House",
           "chamber": "House",
           "actionCode": "Intro-H"
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11196",
+      "updatedAt": "2026-12-03T09:06:20Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-hr-11188",
+      "billType": "hr",
+      "billNumber": 11188,
+      "congress": 119,
+      "title": "To amend title XI of the Social Security Act, title XXVII of the Public Health Service Act, the Employee Retirement Income Security Act of 1974, and the Internal Revenue Code of 1986 to prohibit certain manufacturer rebate arrangements.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "A000148",
+        "name": "Rep. Auchincloss, Jake [D-MA-4]",
+        "party": "D",
+        "state": "MA",
+        "district": "4",
+        "chamber": "House"
+      },
+      "cosponsorCount": 5,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11188",
+      "updatedAt": "2026-12-03T09:06:19Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-hr-4449",
+      "billType": "hr",
+      "billNumber": 4449,
+      "congress": 119,
+      "title": "Advocating for Small Business Act",
+      "status": "introduced",
+      "chamber": "House",
+      "policyArea": "Finance and Financial Sector",
+      "sponsor": {
+        "memberId": "G000581",
+        "name": "Rep. Gonzalez, Vicente [D-TX-34]",
+        "party": "D",
+        "state": "TX",
+        "district": "34",
+        "chamber": "House"
+      },
+      "cosponsorCount": 2,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Motion to reconsider laid on the table Agreed to without objection.",
+          "chamber": "House",
+          "actionCode": "H38310"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+          "chamber": "House",
+          "actionCode": "H37300"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+          "chamber": "House",
+          "actionCode": "8000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 4449.",
+          "chamber": "House",
+          "actionCode": "H8D000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Considered under suspension of the rules.",
+          "chamber": "House",
+          "actionCode": "H30000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Mr. Lucas moved to suspend the rules and pass the bill, as amended.",
+          "chamber": "House",
+          "actionCode": "H30300"
+        },
+        {
+          "date": "2025-09-08",
+          "text": "Placed on the Union Calendar, Calendar No. 207.",
+          "chamber": "House",
+          "actionCode": "H12410"
+        },
+        {
+          "date": "2025-09-08",
+          "text": "Reported by the Committee on Financial Services. H. Rept. 119-250.",
+          "chamber": "House",
+          "actionCode": "H12200"
+        },
+        {
+          "date": "2025-09-08",
+          "text": "Reported by the Committee on Financial Services. H. Rept. 119-250.",
+          "chamber": "House",
+          "actionCode": "5000"
+        },
+        {
+          "date": "2025-07-22",
+          "text": "Ordered to be Reported by the Yeas and Nays: 50 - 4.",
+          "chamber": "House",
+          "actionCode": "H19000"
+        },
+        {
+          "date": "2025-07-22",
+          "text": "Committee Consideration and Mark-up Session Held",
+          "chamber": "House",
+          "actionCode": "H15001"
+        },
+        {
+          "date": "2025-07-16",
+          "text": "Referred to the House Committee on Financial Services.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2025-07-16",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2025-07-16",
           "text": "Introduced in House",
           "chamber": "House",
           "actionCode": "1000"
@@ -121,14 +393,70 @@
       ],
       "textVersions": [
         {
+          "type": "Reported in House",
+          "date": "2025-09-08",
+          "url": "https://www.congress.gov/119/bills/hr4449/BILLS-119hr4449rh.htm"
+        },
+        {
           "type": "Introduced in House",
-          "date": "2026-11-18",
-          "url": "https://www.congress.gov/119/bills/hr11060/BILLS-119hr11060ih.htm"
+          "date": "2025-07-16",
+          "url": "https://www.congress.gov/119/bills/hr4449/BILLS-119hr4449ih.htm"
         }
       ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11060",
-      "updatedAt": "2026-12-01T18:35:46Z",
-      "introducedAt": "2026-11-18"
+      "summaryHtml": "<p><strong>Advocating for Small Business Act</strong></p><p>This bill requires the Securities and Exchange Commission to establish within each of its rule-issuing divisions an Office of Small Business, which must coordinate with its Office of the Advocate for Small Business Capital Formation on rules and policy priorities related to capital formation.</p>",
+      "summaryFormat": "html",
+      "summary": "Advocating for Small Business Act This bill requires the Securities and Exchange Commission to establish within each of its rule-issuing divisions an Office of Small Business, which must coordinate with its Office of the Advocate for Small Business Capital Formation on rules and policy priorities related to capital formation.",
+      "summarySource": "official",
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4449",
+      "updatedAt": "2026-12-03T09:06:18Z",
+      "introducedAt": "2025-07-16"
+    },
+    {
+      "id": "119-hr-11184",
+      "billType": "hr",
+      "billNumber": 11184,
+      "congress": 119,
+      "title": "To amend title XIX of the Social Security Act to require that State Medicaid programs provide at least one formulation of each type of medication for the treatment of opioid use disorder without prior authorization or limitations on dosage, and for other purposes.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "T000469",
+        "name": "Rep. Tonko, Paul [D-NY-20]",
+        "party": "D",
+        "state": "NY",
+        "district": "20",
+        "chamber": "House"
+      },
+      "cosponsorCount": 1,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the House Committee on Energy and Commerce.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11184",
+      "updatedAt": "2026-12-03T09:06:17Z",
+      "introducedAt": "2026-12-02"
     },
     {
       "id": "119-s-4850",
@@ -148,11 +476,35 @@
       },
       "cosponsorCount": 4,
       "latestAction": {
-        "date": "2026-11-30",
-        "text": "At the conclusion of debate, the chair put the question on the motion to suspend the rules. Ms. Lee (FL) objected to the vote on the grounds that a quorum was not present. Further proceedings on the motion were postponed. The point of no quorum was considered as withdrawn.",
+        "date": "2026-12-02",
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
         "chamber": "Senate"
       },
       "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Motion to reconsider laid on the table Agreed to without objection.",
+          "chamber": "Senate",
+          "actionCode": "H38310"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+          "chamber": "Senate",
+          "actionCode": "H37300"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+          "chamber": "Senate",
+          "actionCode": "8000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Considered as unfinished business.",
+          "chamber": "Senate",
+          "actionCode": "H30000"
+        },
         {
           "date": "2026-11-30",
           "text": "At the conclusion of debate, the chair put the question on the motion to suspend the rules. Ms. Lee (FL) objected to the vote on the grounds that a quorum was not present. Further proceedings on the motion were postponed. The point of no quorum was considered as withdrawn.",
@@ -245,1034 +597,240 @@
       "summary": "Diversity Jurisdiction Inflation Adjustment Act This bill raises the minimum amount in controversy for federal diversity jurisdiction. Under current law, federal courts have jurisdiction over civil cases in which the monetary amount in controversy exceeds $75,000 and there is diversity of citizenship among the parties (e.g., the parties are citizens of different states). This bill raises the minimum amount in controversy from $75,000 to $150,000 and adjusts the amount for inflation every 10 years beginning in 2030.",
       "summarySource": "official",
       "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4850",
-      "updatedAt": "2026-12-01T18:01:05Z",
+      "updatedAt": "2026-12-03T09:06:16Z",
       "introducedAt": "2026-06-22"
     },
     {
-      "id": "119-s-4631",
-      "billType": "s",
-      "billNumber": 4631,
+      "id": "119-hr-11191",
+      "billType": "hr",
+      "billNumber": 11191,
       "congress": 119,
-      "title": "Expanding Whistleblower Protections for Contractors Act of 2026",
-      "status": "introduced",
-      "chamber": "Senate",
-      "policyArea": "Government Operations and Politics",
+      "title": "To reauthorize the Justice and Mental Health Collaboration Program, and for other purposes.",
+      "status": "inCommittee",
+      "chamber": "House",
       "sponsor": {
-        "memberId": "P000595",
-        "name": "Sen. Peters, Gary C. [D-MI]",
-        "party": "D",
-        "state": "MI",
-        "chamber": "Senate"
+        "memberId": "B001298",
+        "name": "Rep. Bacon, Don [R-NE-2]",
+        "party": "R",
+        "state": "NE",
+        "district": "2",
+        "chamber": "House"
       },
       "cosponsorCount": 1,
       "latestAction": {
-        "date": "2026-11-30",
-        "text": "At the conclusion of debate, the chair put the question on the motion to suspend the rules. Mr. Grothman objected to the vote on the grounds that a quorum was not present. Further proceedings on the motion were postponed. The point of no quorum was considered as withdrawn.",
-        "chamber": "Senate"
-      },
-      "actions": [
-        {
-          "date": "2026-11-30",
-          "text": "At the conclusion of debate, the chair put the question on the motion to suspend the rules. Mr. Grothman objected to the vote on the grounds that a quorum was not present. Further proceedings on the motion were postponed. The point of no quorum was considered as withdrawn.",
-          "chamber": "Senate",
-          "actionCode": "H37210"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "DEBATE - The House proceeded with forty minutes of debate on S. 4631.",
-          "chamber": "Senate",
-          "actionCode": "H8D000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Considered under suspension of the rules. (consideration: CR H6341-6343; text: CR H6341-6342)",
-          "chamber": "Senate",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Mr. Grothman moved to suspend the rules and pass the bill, as amended.",
-          "chamber": "Senate",
-          "actionCode": "H30300"
-        },
-        {
-          "date": "2026-05-21",
-          "text": "Held at the desk.",
-          "chamber": "Senate",
-          "actionCode": "H15000"
-        },
-        {
-          "date": "2026-05-21",
-          "text": "Received in the House.",
-          "chamber": "Senate",
-          "actionCode": "H14000"
-        },
-        {
-          "date": "2026-05-21",
-          "text": "Message on Senate action sent to the House.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-05-21",
-          "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S2452-2454; text: CR S2452-2454)",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-05-21",
-          "text": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S2452-2454; text: CR S2452-2454)",
-          "chamber": "Senate",
-          "actionCode": "17000"
-        },
-        {
-          "date": "2026-05-21",
-          "text": "Introduced in Senate",
-          "chamber": "Senate",
-          "actionCode": "10000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Considered and Passed Senate",
-          "date": "2026-05-21",
-          "url": "https://www.congress.gov/119/bills/s4631/BILLS-119s4631cps.htm"
-        },
-        {
-          "type": "Engrossed in Senate",
-          "date": "2026-05-21",
-          "url": "https://www.congress.gov/119/bills/s4631/BILLS-119s4631es.htm"
-        }
-      ],
-      "summaryHtml": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261130/S4631_SUS_xml.pdf\">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.</em></p><p><strong>Expanding Whistleblower Protections for Contractors Act of 2026</strong></p><p>This bill expands whistleblower protections for employees of federal contractors and grant recipients to include the act of refusing to obey an unlawful order and to apply these protections to  other governmental employees.</p><p>Current law protects employees of federal contractors or grant recipients from a reprisal (i.e., discharge, demotion, or discrimination) for disclosing evidence to Congress or another&nbsp;appropriate official&nbsp;of certain misconduct involving federal contracts, grants, or funds. The bill expands&nbsp;these protections to include&nbsp;an employee's refusal to obey an order that would require the employee to violate a law, rule, or regulation related to any contract, subcontract, grant, or subgrant.&nbsp;The bill also specifies that these protections apply to employees of federal contractors or grant recipients who are current or former employees of state, local, or tribal governments.&nbsp;</p><p>Further, the bill specifies that these protections may not be waived in a predispute arbitration agreement.</p><p>The&nbsp;bill specifies that an executive branch official may not request a federal contractor or grant recipient to engage in a reprisal against a protected employee, and it authorizes federal agencies to propose disciplinary&nbsp;action against officials that do so.&nbsp;</p>",
-      "summaryFormat": "html",
-      "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate. Expanding Whistleblower Protections for Contractors Act of 2026 This bill expands whistleblower protections for employees of federal contractors and grant recipients to include the act of refusing to obey an unlawful order and to apply these protections to other governmental employees. Current law protects employees of federal contractors or grant recipients from a reprisal (i.e., discharge, demotion, or discrimination) for disclosing evidence to Congress or another appropriate official of certain misconduct involving federal contracts, grants, or funds. The bill expands these protections to include an employee's refusal to obey an order that would require the employee to violate a law, rule, or regulation related to any contract, subcontract, grant, or subgrant. The bill also specifies that these protections apply to employees of federal contractors or grant recipients who are current or former employees of state, local, or tribal governments. Further, the bill specifies that these protections may not be waived in a predispute arbitration agreement. The bill specifies that an executive branch official may not request a federal contractor or grant recipient to engage in a reprisal against a protected employee, and it authorizes federal agencies to propose disciplinary action against officials that do so.",
-      "summarySource": "official",
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4631",
-      "updatedAt": "2026-12-01T17:57:31Z",
-      "introducedAt": "2026-05-21"
-    },
-    {
-      "id": "119-hr-3100",
-      "billType": "hr",
-      "billNumber": 3100,
-      "congress": 119,
-      "title": "CHILD Act of 2026",
-      "status": "introduced",
-      "chamber": "House",
-      "policyArea": "Crime and Law Enforcement",
-      "sponsor": {
-        "memberId": "F000478",
-        "name": "Rep. Fry, Russell [R-SC-7]",
-        "party": "R",
-        "state": "SC",
-        "district": "7",
-        "chamber": "House"
-      },
-      "cosponsorCount": 4,
-      "latestAction": {
-        "date": "2026-11-30",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "date": "2026-12-02",
+        "text": "Referred to the House Committee on the Judiciary.",
         "chamber": "House"
       },
       "actions": [
         {
-          "date": "2026-11-30",
-          "text": "Motion to reconsider laid on the table Agreed to without objection.",
-          "chamber": "House",
-          "actionCode": "H38310"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329). (text: CR H6361)",
-          "chamber": "House",
-          "actionCode": "H37300"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329).",
-          "chamber": "House",
-          "actionCode": "8000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Considered as unfinished business. (consideration: CR H6365-6366)",
-          "chamber": "House",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
-          "chamber": "House",
-          "actionCode": "H37220"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 3100.",
-          "chamber": "House",
-          "actionCode": "H8D000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Considered under suspension of the rules. (consideration: CR H6361-6362)",
-          "chamber": "House",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Mr. Fry moved to suspend the rules and pass the bill, as amended.",
-          "chamber": "House",
-          "actionCode": "H30300"
-        },
-        {
-          "date": "2026-11-05",
-          "text": "Placed on the Union Calendar, Calendar No. 770.",
-          "chamber": "House",
-          "actionCode": "H12410"
-        },
-        {
-          "date": "2026-11-05",
-          "text": "Reported (Amended) by the Committee on Judiciary. H. Rept. 119-873.",
-          "chamber": "House",
-          "actionCode": "H12200"
-        },
-        {
-          "date": "2026-11-05",
-          "text": "Reported (Amended) by the Committee on Judiciary. H. Rept. 119-873.",
-          "chamber": "House",
-          "actionCode": "5000"
-        },
-        {
-          "date": "2026-07-15",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 23 - 0.",
-          "chamber": "House",
-          "actionCode": "H19000"
-        },
-        {
-          "date": "2026-07-15",
-          "text": "Committee Consideration and Mark-up Session Held",
-          "chamber": "House",
-          "actionCode": "H15001"
-        },
-        {
-          "date": "2025-04-30",
+          "date": "2026-12-02",
           "text": "Referred to the House Committee on the Judiciary.",
           "chamber": "House",
           "actionCode": "H11100"
         },
         {
-          "date": "2025-04-30",
+          "date": "2026-12-02",
           "text": "Introduced in House",
           "chamber": "House",
           "actionCode": "Intro-H"
         },
         {
-          "date": "2025-04-30",
+          "date": "2026-12-02",
           "text": "Introduced in House",
           "chamber": "House",
           "actionCode": "1000"
         }
       ],
-      "textVersions": [
-        {
-          "type": "Reported in House",
-          "date": "2026-11-05",
-          "url": "https://www.congress.gov/119/bills/hr3100/BILLS-119hr3100rh.htm"
-        },
-        {
-          "type": "Introduced in House",
-          "date": "2025-04-30",
-          "url": "https://www.congress.gov/119/bills/hr3100/BILLS-119hr3100ih.htm"
-        }
-      ],
-      "summaryHtml": "<p>This bill restores the authority for businesses and organizations that provide care or care placement services for children, the elderly, or individuals with disabilities (care-providing businesses and organizations) to request national criminal history background checks for contractors and for individuals they certify or license.</p><p>Federal law authorizes care-providing businesses and organizations to request national criminal history background checks for certain <em>covered individuals</em>.</p><p>From 1994 to 2018, <em>covered individuals</em> included three categories of individuals: (1) current or prospective employees or volunteers; (2) current or prospective owners or operators; and (3) anyone who had, may have had, or sought to have access to children, the elderly, or individuals with disabilities (e.g., contractors and licensees).</p><p>In 2018, the Child Protection Improvements Act removed the third category, narrowing the scope of <em>covered individuals</em> to just two categories: (1) current or prospective employees or volunteers, and (2) current or prospective owners or operators. Under the law, an individual in one of the categories who has, may have, or seeks to have access to children, the elderly, or individuals with disabilities is a <em>covered individual</em>.</p><p>This bill expands <em>covered individuals</em> to include additional categories: (1) current or prospective contractors, (2) current or prospective employees or volunteers for a contracted entity, and (3) individuals licensed or certified by a business or organization. Like the 2018 law, an individual in one of the categories who has, may have, or seeks to have access to children, the elderly, or individuals with disabilities is a <em>covered individual</em>.</p>",
-      "summaryFormat": "html",
-      "summary": "This bill restores the authority for businesses and organizations that provide care or care placement services for children, the elderly, or individuals with disabilities (care-providing businesses and organizations) to request national criminal history background checks for contractors and for individuals they certify or license. Federal law authorizes care-providing businesses and organizations to request national criminal history background checks for certain covered individuals . From 1994 to 2018, covered individuals included three categories of individuals: (1) current or prospective employees or volunteers; (2) current or prospective owners or operators; and (3) anyone who had, may have had, or sought to have access to children, the elderly, or individuals with disabilities (e.g., contractors and licensees). In 2018, the Child Protection Improvements Act removed the third category, narrowing the scope of covered individuals to just two categories: (1) current or prospective employees or volunteers, and (2) current or prospective owners or operators. Under the law, an individual in one of the categories who has, may have, or seeks to have access to children, the elderly, or individuals with disabilities is a covered individual . This bill expands covered individuals to include additional categories: (1) current or prospective contractors, (2) current or prospective employees or volunteers for a contracted entity, and (3) individuals licensed or certified by a business or organization. Like the 2018 law, an individual in one of the categories who has, may have, or seeks to have access to children, the elderly, or individuals with disabilities is a covered individual .",
-      "summarySource": "official",
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
-      "updatedAt": "2026-12-01T17:52:46Z",
-      "introducedAt": "2025-04-30"
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11191",
+      "updatedAt": "2026-12-03T09:06:15Z",
+      "introducedAt": "2026-12-02"
     },
     {
-      "id": "119-hr-4624",
+      "id": "119-hr-11187",
       "billType": "hr",
-      "billNumber": 4624,
+      "billNumber": 11187,
       "congress": 119,
-      "title": "Muhammad Ali American Boxing Revival Act of 2026",
-      "status": "introduced",
+      "title": "To amend the Federal Food, Drug, and Cosmetic Act to allow certain domestic generic drug manufacturers to submit abbreviated new drug applications 30 days earlier than foreign manufacturers, and for other purposes.",
+      "status": "inCommittee",
       "chamber": "House",
-      "policyArea": "Sports and Recreation",
       "sponsor": {
-        "memberId": "J000311",
-        "name": "Rep. Jack, Brian [R-GA-3]",
-        "party": "R",
-        "state": "GA",
-        "district": "3",
-        "chamber": "House"
-      },
-      "cosponsorCount": 13,
-      "latestAction": {
-        "date": "2026-11-30",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-30",
-          "text": "Motion to reconsider laid on the table Agreed to without objection.",
-          "chamber": "House",
-          "actionCode": "H41931"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6353-6356)",
-          "chamber": "House",
-          "actionCode": "H41610"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
-          "chamber": "House",
-          "actionCode": "19500"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "DEBATE - The House proceeded with 40 minutes of debate on the motion to suspend the rules and agree to the Senate amendment to H.R. 4624.",
-          "chamber": "House",
-          "actionCode": "H8D000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Mr. Walberg moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H6353-6359)",
-          "chamber": "House",
-          "actionCode": "H40140"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Message on Senate action sent to the House.",
-          "chamber": "House"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Passed Senate with an amendment by Unanimous Consent.",
-          "chamber": "House"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
-          "chamber": "House",
-          "actionCode": "17000"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Measure laid before Senate by unanimous consent.",
-          "chamber": "House"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.",
-          "chamber": "House"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.",
-          "chamber": "House",
-          "actionCode": "14500"
-        },
-        {
-          "date": "2026-03-25",
-          "text": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-          "chamber": "House"
-        },
-        {
-          "date": "2026-03-24",
-          "text": "Motion to reconsider laid on the table Agreed to without objection.",
-          "chamber": "House",
-          "actionCode": "H38310"
-        },
-        {
-          "date": "2026-03-24",
-          "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2641-2643)",
-          "chamber": "House",
-          "actionCode": "H37300"
-        },
-        {
-          "date": "2026-03-24",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2641-2643)",
-          "chamber": "House",
-          "actionCode": "8000"
-        },
-        {
-          "date": "2026-03-24",
-          "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 4624.",
-          "chamber": "House",
-          "actionCode": "H8D000"
-        },
-        {
-          "date": "2026-03-24",
-          "text": "Considered under suspension of the rules. (consideration: CR H2641-2647)",
-          "chamber": "House",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2026-03-24",
-          "text": "Mr. Walberg moved to suspend the rules and pass the bill, as amended.",
-          "chamber": "House",
-          "actionCode": "H30300"
-        },
-        {
-          "date": "2026-02-25",
-          "text": "Placed on the Union Calendar, Calendar No. 449.",
-          "chamber": "House",
-          "actionCode": "H12410"
-        },
-        {
-          "date": "2026-02-25",
-          "text": "Committee on Energy and Commerce discharged.",
-          "chamber": "House",
-          "actionCode": "H12300"
-        },
-        {
-          "date": "2026-02-25",
-          "text": "Committee on Energy and Commerce discharged.",
-          "chamber": "House",
-          "actionCode": "5500"
-        },
-        {
-          "date": "2026-02-25",
-          "text": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-524, Part I.",
-          "chamber": "House",
-          "actionCode": "H12200"
-        },
-        {
-          "date": "2026-02-25",
-          "text": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-524, Part I.",
-          "chamber": "House",
-          "actionCode": "5000"
-        },
-        {
-          "date": "2026-01-21",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 30 - 4.",
-          "chamber": "House",
-          "actionCode": "H19000"
-        },
-        {
-          "date": "2026-01-21",
-          "text": "Committee Consideration and Mark-up Session Held",
-          "chamber": "House",
-          "actionCode": "H15001"
-        },
-        {
-          "date": "2025-07-23",
-          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2025-07-23",
-          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2025-07-23",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2025-07-23",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Engrossed Amendment Senate",
-          "date": "2026-11-19",
-          "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624eas.htm"
-        },
-        {
-          "type": "Referred in Senate",
-          "date": "2026-03-25",
-          "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624rfs.htm"
-        },
-        {
-          "type": "Engrossed in House",
-          "date": "2026-03-24",
-          "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624eh.htm"
-        },
-        {
-          "type": "Reported in House",
-          "date": "2026-02-25",
-          "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624rh.htm"
-        },
-        {
-          "type": "Introduced in House",
-          "date": "2025-07-23",
-          "url": "https://www.congress.gov/119/bills/hr4624/BILLS-119hr4624ih.htm"
-        }
-      ],
-      "summaryHtml": "<p><strong>Muhammad Ali American Boxing Revival Act of 2026</strong></p><p>This bill authorizes the establishment of private-sector Unified Boxing Organizations (UBOs) and otherwise expands the regulatory framework for professional boxing. (See <a href=\"https://www.congress.gov/crs-product/IF12982\">CRS Report IF12982</a>&nbsp;for an overview of the federal regulation of professional boxing in the United States.)</p><p>Under the bill, UBOs&nbsp;may organize matches involving boxers contracted with the UBO and must comply with other regulations with respect to such matches (e.g., conduct matches under the authority of a state boxing commission). UBOs also operate alongside existing professional boxing organizations (e.g., World Boxing Council (WBC)).</p><p>UBOs must meet certain additional requirements, for example</p><ul><li>the UBO must implement an anti-doping program that includes drug testing in advance of matches,</li><li>boxers age 40 or older must receive supplemental physical examinations,</li><li>each match must have at least two ambulances on site, and</li><li>boxers must have access to equipment and facilities that are operated by the UBO for training and rehabilitation.</li></ul><p>The bill also expands the required health insurance coverage and minimum pay for all professional boxers.</p><p>Further, the bill requires state boxing commissions to establish procedures to ensure that drug tests are administered for title matches and at random for all other matches.</p>",
-      "summaryFormat": "html",
-      "summary": "Muhammad Ali American Boxing Revival Act of 2026 This bill authorizes the establishment of private-sector Unified Boxing Organizations (UBOs) and otherwise expands the regulatory framework for professional boxing. (See CRS Report IF12982 for an overview of the federal regulation of professional boxing in the United States.) Under the bill, UBOs may organize matches involving boxers contracted with the UBO and must comply with other regulations with respect to such matches (e.g., conduct matches under the authority of a state boxing commission). UBOs also operate alongside existing professional boxing organizations (e.g., World Boxing Council (WBC)). UBOs must meet certain additional requirements, for example the UBO must implement an anti-doping program that includes drug testing in advance of matches, boxers age 40 or older must receive supplemental physical examinations, each match must have at least two ambulances on site, and boxers must have access to equipment and facilities that are operated by the UBO for training and rehabilitation. The bill also expands the required health insurance coverage and minimum pay for all professional boxers. Further, the bill requires state boxing commissions to establish procedures to ensure that drug tests are administered for title matches and at random for all other matches.",
-      "summarySource": "official",
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4624",
-      "updatedAt": "2026-12-01T17:43:54Z",
-      "introducedAt": "2025-07-23"
-    },
-    {
-      "id": "119-s-4394",
-      "billType": "s",
-      "billNumber": 4394,
-      "congress": 119,
-      "title": "Promoting Police Leadership Act",
-      "status": "introduced",
-      "chamber": "Senate",
-      "policyArea": "Crime and Law Enforcement",
-      "sponsor": {
-        "memberId": "C001056",
-        "name": "Sen. Cornyn, John [R-TX]",
-        "party": "R",
-        "state": "TX",
-        "chamber": "Senate"
-      },
-      "cosponsorCount": 14,
-      "latestAction": {
-        "date": "2026-11-30",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "chamber": "Senate"
-      },
-      "actions": [
-        {
-          "date": "2026-11-30",
-          "text": "Motion to reconsider laid on the table Agreed to without objection.",
-          "chamber": "Senate",
-          "actionCode": "H38310"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 352 - 44 (Roll no. 328). (text: CR H6359-6360)",
-          "chamber": "Senate",
-          "actionCode": "H37300"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 352 - 44 (Roll no. 328).",
-          "chamber": "Senate",
-          "actionCode": "8000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Considered as unfinished business. (consideration: CR H6364-6365)",
-          "chamber": "Senate",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
-          "chamber": "Senate",
-          "actionCode": "H37220"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "DEBATE - The House proceeded with forty minutes of debate on S. 4394.",
-          "chamber": "Senate",
-          "actionCode": "H8D000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Considered under suspension of the rules.",
-          "chamber": "Senate",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Mr. Fry moved to suspend the rules and pass the bill. (consideration: CR H6359-6361)",
-          "chamber": "Senate",
-          "actionCode": "H30300"
-        },
-        {
-          "date": "2026-06-15",
-          "text": "Held at the desk.",
-          "chamber": "Senate",
-          "actionCode": "H15000"
-        },
-        {
-          "date": "2026-06-15",
-          "text": "Received in the House.",
-          "chamber": "Senate",
-          "actionCode": "H14000"
-        },
-        {
-          "date": "2026-06-12",
-          "text": "Message on Senate action sent to the House.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-06-10",
-          "text": "Passed Senate with an amendment by Voice Vote. (consideration: CR S2724, S2727; text of amendment in the nature of a substitute: CR S2724)",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-06-10",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
-          "chamber": "Senate",
-          "actionCode": "17000"
-        },
-        {
-          "date": "2026-05-19",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 414.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-05-19",
-          "text": "Committee on the Judiciary. Reported by Senator Grassley with an amendment in the nature of a substitute. Without written report.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-05-19",
-          "text": "Committee on the Judiciary. Reported by Senator Grassley with an amendment in the nature of a substitute. Without written report.",
-          "chamber": "Senate",
-          "actionCode": "14000"
-        },
-        {
-          "date": "2026-05-14",
-          "text": "Committee on the Judiciary. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-04-27",
-          "text": "Read twice and referred to the Committee on the Judiciary.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-04-27",
-          "text": "Introduced in Senate",
-          "chamber": "Senate",
-          "actionCode": "10000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Engrossed in Senate",
-          "date": "2026-06-10",
-          "url": "https://www.congress.gov/119/bills/s4394/BILLS-119s4394es.htm"
-        },
-        {
-          "type": "Reported to Senate",
-          "date": "2026-05-19",
-          "url": "https://www.congress.gov/119/bills/s4394/BILLS-119s4394rs.htm"
-        },
-        {
-          "type": "Introduced in Senate",
-          "date": "2026-04-27",
-          "url": "https://www.congress.gov/119/bills/s4394/BILLS-119s4394is.htm"
-        }
-      ],
-      "summaryHtml": "<p><strong>Promoting Police Leadership Act</strong></p><p>This bill directs the Department of Justice (DOJ) to develop training curricula or identify existing training curricula for command-level personnel related to leadership and strategic thinking, critical incident response and management, risk management, officer wellness, data analysis and data-driven policing tactics, evidence-based decision-making, and building community trust. The term <em>command-level personnel</em> means state, local, or tribal law enforcement officers whose responsibilities include managing, directing, or overseeing law enforcement operations in a geographic subunit of the jurisdiction.</p><p>In developing and identifying curricula, the bill requires DOJ to consult with relevant state and local law enforcement agencies, organizations and fraternal associations, universities with appropriate enforcement or leadership programs, and other entities. DOJ must also develop a process for certifying&nbsp;training programs that include the curricula.</p><p>Finally, the bill requires the Government Accountability Office to review and report on the process for developing and identifying curricula and the certification of training programs.</p>",
-      "summaryFormat": "html",
-      "summary": "Promoting Police Leadership Act This bill directs the Department of Justice (DOJ) to develop training curricula or identify existing training curricula for command-level personnel related to leadership and strategic thinking, critical incident response and management, risk management, officer wellness, data analysis and data-driven policing tactics, evidence-based decision-making, and building community trust. The term command-level personnel means state, local, or tribal law enforcement officers whose responsibilities include managing, directing, or overseeing law enforcement operations in a geographic subunit of the jurisdiction. In developing and identifying curricula, the bill requires DOJ to consult with relevant state and local law enforcement agencies, organizations and fraternal associations, universities with appropriate enforcement or leadership programs, and other entities. DOJ must also develop a process for certifying training programs that include the curricula. Finally, the bill requires the Government Accountability Office to review and report on the process for developing and identifying curricula and the certification of training programs.",
-      "summarySource": "official",
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4394",
-      "updatedAt": "2026-12-01T17:41:38Z",
-      "introducedAt": "2026-04-27"
-    },
-    {
-      "id": "119-s-3296",
-      "billType": "s",
-      "billNumber": 3296,
-      "congress": 119,
-      "title": "Improving Access to Workers’ Compensation for Injured Federal Workers Act of 2025",
-      "status": "introduced",
-      "chamber": "Senate",
-      "policyArea": "Government Operations and Politics",
-      "sponsor": {
-        "memberId": "C001035",
-        "name": "Sen. Collins, Susan M. [R-ME]",
-        "party": "R",
-        "state": "ME",
-        "chamber": "Senate"
-      },
-      "cosponsorCount": 10,
-      "latestAction": {
-        "date": "2026-11-30",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "chamber": "Senate"
-      },
-      "actions": [
-        {
-          "date": "2026-11-30",
-          "text": "Motion to reconsider laid on the table Agreed to without objection.",
-          "chamber": "Senate",
-          "actionCode": "H38310"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6351)",
-          "chamber": "Senate",
-          "actionCode": "H37300"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
-          "chamber": "Senate",
-          "actionCode": "8000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "DEBATE - The House proceeded with forty minutes of debate on S. 3296.",
-          "chamber": "Senate",
-          "actionCode": "H8D000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Considered under suspension of the rules. (consideration: CR H6351-6353)",
-          "chamber": "Senate",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Mr. Walberg moved to suspend the rules and pass the bill.",
-          "chamber": "Senate",
-          "actionCode": "H30300"
-        },
-        {
-          "date": "2026-11-17",
-          "text": "Held at the desk.",
-          "chamber": "Senate",
-          "actionCode": "H15000"
-        },
-        {
-          "date": "2026-11-17",
-          "text": "Received in the House.",
-          "chamber": "Senate",
-          "actionCode": "H14000"
-        },
-        {
-          "date": "2026-11-17",
-          "text": "Message on Senate action sent to the House.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-11-16",
-          "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5701; text: CR S5701)",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-11-16",
-          "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
-          "chamber": "Senate",
-          "actionCode": "17000"
-        },
-        {
-          "date": "2026-09-14",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 568.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-09-14",
-          "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-09-14",
-          "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
-          "chamber": "Senate",
-          "actionCode": "14000"
-        },
-        {
-          "date": "2026-08-06",
-          "text": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2025-12-02",
-          "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (Sponsor introductory remarks on measure: CR S8450-8451)",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2025-12-02",
-          "text": "Introduced in Senate",
-          "chamber": "Senate",
-          "actionCode": "10000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Engrossed in Senate",
-          "date": "2026-11-16",
-          "url": "https://www.congress.gov/119/bills/s3296/BILLS-119s3296es.htm"
-        },
-        {
-          "type": "Reported to Senate",
-          "date": "2026-09-14",
-          "url": "https://www.congress.gov/119/bills/s3296/BILLS-119s3296rs.htm"
-        },
-        {
-          "type": "Introduced in Senate",
-          "date": "2025-12-02",
-          "url": "https://www.congress.gov/119/bills/s3296/BILLS-119s3296is.htm"
-        }
-      ],
-      "summaryHtml": "<p><strong></strong><strong></strong></p><p><strong>Improving Access to Workers' Compensation for Injured Federal Workers Act of 2025</strong></p><p>This bill expands the role of nurse practitioners and physician assistants in providing services to injured federal workers under the federal workers' compensation program.</p><p>Specifically, under the program, nurse practitioners and physician assistants acting within the scope of their practice may (1) prescribe or recommend treatment for injured federal workers; (2) certify the nature of an injury and probable extent of disability; (3) provide prescribed treatment for injured federal workers; and (4) participate, with a physician designated by the Department of Labor, in a mandatory workers' compensation examination of an injured worker. In general, only physicians may fulfill these roles under current law.</p>",
-      "summaryFormat": "html",
-      "summary": "Improving Access to Workers' Compensation for Injured Federal Workers Act of 2025 This bill expands the role of nurse practitioners and physician assistants in providing services to injured federal workers under the federal workers' compensation program. Specifically, under the program, nurse practitioners and physician assistants acting within the scope of their practice may (1) prescribe or recommend treatment for injured federal workers; (2) certify the nature of an injury and probable extent of disability; (3) provide prescribed treatment for injured federal workers; and (4) participate, with a physician designated by the Department of Labor, in a mandatory workers' compensation examination of an injured worker. In general, only physicians may fulfill these roles under current law.",
-      "summarySource": "official",
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
-      "updatedAt": "2026-12-01T17:31:43Z",
-      "introducedAt": "2025-12-02"
-    },
-    {
-      "id": "119-hr-2332",
-      "billType": "hr",
-      "billNumber": 2332,
-      "congress": 119,
-      "title": "SHARE Act of 2026",
-      "status": "introduced",
-      "chamber": "House",
-      "policyArea": "Government Operations and Politics",
-      "sponsor": {
-        "memberId": "M000871",
-        "name": "Rep. Mann, Tracey [R-KS-1]",
-        "party": "R",
-        "state": "KS",
-        "district": "1",
-        "chamber": "House"
-      },
-      "cosponsorCount": 29,
-      "latestAction": {
-        "date": "2026-11-30",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-30",
-          "text": "Motion to reconsider laid on the table Agreed to without objection.",
-          "chamber": "House",
-          "actionCode": "H38310"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6349-6350)",
-          "chamber": "House",
-          "actionCode": "H37300"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
-          "chamber": "House",
-          "actionCode": "8000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 2332.",
-          "chamber": "House",
-          "actionCode": "H8D000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Considered under suspension of the rules. (consideration: CR H6349-6351)",
-          "chamber": "House",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Mr. Walberg moved to suspend the rules and pass the bill, as amended.",
-          "chamber": "House",
-          "actionCode": "H30300"
-        },
-        {
-          "date": "2026-09-28",
-          "text": "Placed on the Union Calendar, Calendar No. 734.",
-          "chamber": "House",
-          "actionCode": "H12410"
-        },
-        {
-          "date": "2026-09-28",
-          "text": "Committee on the Judiciary discharged.",
-          "chamber": "House",
-          "actionCode": "H12300"
-        },
-        {
-          "date": "2026-09-28",
-          "text": "Committee on the Judiciary discharged.",
-          "chamber": "House",
-          "actionCode": "5500"
-        },
-        {
-          "date": "2026-09-28",
-          "text": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-837, Part I.",
-          "chamber": "House",
-          "actionCode": "H12200"
-        },
-        {
-          "date": "2026-09-28",
-          "text": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-837, Part I.",
-          "chamber": "House",
-          "actionCode": "5000"
-        },
-        {
-          "date": "2026-06-25",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 33 - 0.",
-          "chamber": "House",
-          "actionCode": "H19000"
-        },
-        {
-          "date": "2026-06-25",
-          "text": "Committee Consideration and Mark-up Session Held",
-          "chamber": "House",
-          "actionCode": "H15001"
-        },
-        {
-          "date": "2025-03-25",
-          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2025-03-25",
-          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2025-03-25",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2025-03-25",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Reported in House",
-          "date": "2026-09-28",
-          "url": "https://www.congress.gov/119/bills/hr2332/BILLS-119hr2332rh.htm"
-        },
-        {
-          "type": "Introduced in House",
-          "date": "2025-03-25",
-          "url": "https://www.congress.gov/119/bills/hr2332/BILLS-119hr2332ih.htm"
-        }
-      ],
-      "summaryHtml": "<p><strong>States Handling Access to Reciprocity for Employment Act of 2026 or the SHARE Act of 2026</strong></p><p>This bill requires the Federal Bureau of Investigation to provide criminal history record information to a state occupational or professional licensing authority for the purpose of conducting background checks on individuals seeking a license&nbsp;to practice in an interstate compact member state. (Such interstate compacts are agreements between states that streamline the process for someone with an occupational or professional license in one state to practice within other compact states.)</p><p>A state licensing authority may not share criminal history record information with the compact's commission, any other state entity or licensing authority, or the public. However, the licensing authority&nbsp;may inform the compact's commission of completion of a background check&nbsp;and whether the background check of an applicant was satisfactory.</p>",
-      "summaryFormat": "html",
-      "summary": "States Handling Access to Reciprocity for Employment Act of 2026 or the SHARE Act of 2026 This bill requires the Federal Bureau of Investigation to provide criminal history record information to a state occupational or professional licensing authority for the purpose of conducting background checks on individuals seeking a license to practice in an interstate compact member state. (Such interstate compacts are agreements between states that streamline the process for someone with an occupational or professional license in one state to practice within other compact states.) A state licensing authority may not share criminal history record information with the compact's commission, any other state entity or licensing authority, or the public. However, the licensing authority may inform the compact's commission of completion of a background check and whether the background check of an applicant was satisfactory.",
-      "summarySource": "official",
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2332",
-      "updatedAt": "2026-12-01T17:30:11Z",
-      "introducedAt": "2025-03-25"
-    },
-    {
-      "id": "119-hr-1669",
-      "billType": "hr",
-      "billNumber": 1669,
-      "congress": 119,
-      "title": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.",
-      "status": "introduced",
-      "chamber": "House",
-      "policyArea": "Health",
-      "sponsor": {
-        "memberId": "C001068",
-        "name": "Rep. Cohen, Steve [D-TN-9]",
+        "memberId": "A000148",
+        "name": "Rep. Auchincloss, Jake [D-MA-4]",
         "party": "D",
-        "state": "TN",
-        "district": "9",
+        "state": "MA",
+        "district": "4",
         "chamber": "House"
       },
-      "cosponsorCount": 1,
+      "cosponsorCount": 5,
       "latestAction": {
-        "date": "2026-11-30",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "date": "2026-12-02",
+        "text": "Referred to the House Committee on Energy and Commerce.",
         "chamber": "House"
       },
       "actions": [
         {
-          "date": "2026-11-30",
-          "text": "Motion to reconsider laid on the table Agreed to without objection.",
-          "chamber": "House",
-          "actionCode": "H38310"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6348)",
-          "chamber": "House",
-          "actionCode": "H37300"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
-          "chamber": "House",
-          "actionCode": "8000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 1669.",
-          "chamber": "House",
-          "actionCode": "H8D000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Considered under suspension of the rules. (consideration: CR H6348-6349)",
-          "chamber": "House",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Mr. Griffith moved to suspend the rules and pass the bill, as amended.",
-          "chamber": "House",
-          "actionCode": "H30300"
-        },
-        {
-          "date": "2025-11-18",
-          "text": "Placed on the Union Calendar, Calendar No. 331.",
-          "chamber": "House",
-          "actionCode": "H12410"
-        },
-        {
-          "date": "2025-11-18",
-          "text": "Reported by the Committee on Energy and Commerce. H. Rept. 119-381.",
-          "chamber": "House",
-          "actionCode": "H12200"
-        },
-        {
-          "date": "2025-11-18",
-          "text": "Reported by the Committee on Energy and Commerce. H. Rept. 119-381.",
-          "chamber": "House",
-          "actionCode": "5000"
-        },
-        {
-          "date": "2025-04-29",
-          "text": "Ordered to be Reported by Voice Vote.",
-          "chamber": "House",
-          "actionCode": "H19000"
-        },
-        {
-          "date": "2025-04-29",
-          "text": "Committee Consideration and Mark-up Session Held",
-          "chamber": "House",
-          "actionCode": "H15001"
-        },
-        {
-          "date": "2025-02-27",
+          "date": "2026-12-02",
           "text": "Referred to the House Committee on Energy and Commerce.",
           "chamber": "House",
           "actionCode": "H11100"
         },
         {
-          "date": "2025-02-27",
+          "date": "2026-12-02",
           "text": "Introduced in House",
           "chamber": "House",
           "actionCode": "Intro-H"
         },
         {
-          "date": "2025-02-27",
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11187",
+      "updatedAt": "2026-12-03T09:06:14Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-hr-11190",
+      "billType": "hr",
+      "billNumber": 11190,
+      "congress": 119,
+      "title": "To amend title XI of the Social Security Act with respect to the definition of qualifying single source drug for purposes of the drug price negotiation program and to delay the applicability of the maximum fair price under the program with respect to certain pediatric drugs.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "A000148",
+        "name": "Rep. Auchincloss, Jake [D-MA-4]",
+        "party": "D",
+        "state": "MA",
+        "district": "4",
+        "chamber": "House"
+      },
+      "cosponsorCount": 5,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11190",
+      "updatedAt": "2026-12-03T09:06:13Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-hr-11194",
+      "billType": "hr",
+      "billNumber": 11194,
+      "congress": 119,
+      "title": "To amend title XIX of the Social Security Act to eliminate the community engagement requirement under the Medicaid program, and to direct the Secretary of Health and Human Services to issue guidance on enrolling or reenrolling individuals affected by such requirement.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "R000599",
+        "name": "Rep. Ruiz, Raul [D-CA-25]",
+        "party": "D",
+        "state": "CA",
+        "district": "25",
+        "chamber": "House"
+      },
+      "cosponsorCount": 5,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the House Committee on Energy and Commerce.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11194",
+      "updatedAt": "2026-12-03T09:06:12Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-hr-11185",
+      "billType": "hr",
+      "billNumber": 11185,
+      "congress": 119,
+      "title": "To require Members of Congress to undergo background investigations and national security adjudications for access to classified information, and for other purposes.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "M000317",
+        "name": "Rep. Malliotakis, Nicole [R-NY-11]",
+        "party": "R",
+        "state": "NY",
+        "district": "11",
+        "chamber": "House"
+      },
+      "cosponsorCount": 0,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the House Committee on House Administration.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the House Committee on House Administration.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-12-02",
           "text": "Introduced in House",
           "chamber": "House",
           "actionCode": "1000"
@@ -1280,617 +838,154 @@
       ],
       "textVersions": [
         {
-          "type": "Reported in House",
-          "date": "2025-11-18",
-          "url": "https://www.congress.gov/119/bills/hr1669/BILLS-119hr1669rh.htm"
-        },
-        {
           "type": "Introduced in House",
-          "date": "2025-02-27",
-          "url": "https://www.congress.gov/119/bills/hr1669/BILLS-119hr1669ih.htm"
+          "date": "2026-12-02",
+          "url": "https://www.congress.gov/119/bills/hr11185/BILLS-119hr11185ih.htm"
         }
       ],
-      "summaryHtml": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261130/H1669_SUS_xml.pdf\">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as reported.</em></p><p>This bill reauthorizes through&nbsp;FY2028 the Stop, Observe, Ask, and Respond (SOAR) to Health and Wellness Training Program, which is administered by the National Human Trafficking Training and Technical Assistance Center in the Department of Health and Human Services. The program provides training for health care and social service providers on how to identify and support those who have experienced or are at risk of experiencing human trafficking.</p>",
-      "summaryFormat": "html",
-      "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as reported. This bill reauthorizes through FY2028 the Stop, Observe, Ask, and Respond (SOAR) to Health and Wellness Training Program, which is administered by the National Human Trafficking Training and Technical Assistance Center in the Department of Health and Human Services. The program provides training for health care and social service providers on how to identify and support those who have experienced or are at risk of experiencing human trafficking.",
-      "summarySource": "official",
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1669",
-      "updatedAt": "2026-12-01T17:21:44Z",
-      "introducedAt": "2025-02-27"
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11185",
+      "updatedAt": "2026-12-03T09:06:12Z",
+      "introducedAt": "2026-12-02"
     },
     {
-      "id": "119-s-494",
-      "billType": "s",
-      "billNumber": 494,
+      "id": "119-hr-11198",
+      "billType": "hr",
+      "billNumber": 11198,
       "congress": 119,
-      "title": "National Plan for Epilepsy Act",
-      "status": "introduced",
-      "chamber": "Senate",
-      "policyArea": "Health",
-      "sponsor": {
-        "memberId": "S001227",
-        "name": "Sen. Schmitt, Eric [R-MO]",
-        "party": "R",
-        "state": "MO",
-        "chamber": "Senate"
-      },
-      "cosponsorCount": 27,
-      "latestAction": {
-        "date": "2026-11-30",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "chamber": "Senate"
-      },
-      "actions": [
-        {
-          "date": "2026-11-30",
-          "text": "Motion to reconsider laid on the table Agreed to without objection.",
-          "chamber": "Senate",
-          "actionCode": "H38310"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6345-6346)",
-          "chamber": "Senate",
-          "actionCode": "H37300"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
-          "chamber": "Senate",
-          "actionCode": "8000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "DEBATE - The House proceeded with forty minutes of debate on S. 494.",
-          "chamber": "Senate",
-          "actionCode": "H8D000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Considered under suspension of the rules. (consideration: CR H6345-6348)",
-          "chamber": "Senate",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Mr. Griffith moved to suspend the rules and pass the bill.",
-          "chamber": "Senate",
-          "actionCode": "H30300"
-        },
-        {
-          "date": "2026-08-10",
-          "text": "Held at the desk.",
-          "chamber": "Senate",
-          "actionCode": "H15000"
-        },
-        {
-          "date": "2026-08-10",
-          "text": "Received in the House.",
-          "chamber": "Senate",
-          "actionCode": "H14000"
-        },
-        {
-          "date": "2026-08-10",
-          "text": "Message on Senate action sent to the House.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-08-04",
-          "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S4426-4427; text: CR S4426-4427)",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-08-04",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
-          "chamber": "Senate",
-          "actionCode": "17000"
-        },
-        {
-          "date": "2026-07-28",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 526.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-07-28",
-          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-07-28",
-          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
-          "chamber": "Senate",
-          "actionCode": "14000"
-        },
-        {
-          "date": "2026-07-22",
-          "text": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2025-02-10",
-          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2025-02-10",
-          "text": "Introduced in Senate",
-          "chamber": "Senate",
-          "actionCode": "10000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Engrossed in Senate",
-          "date": "2026-08-04",
-          "url": "https://www.congress.gov/119/bills/s494/BILLS-119s494es.htm"
-        },
-        {
-          "type": "Reported to Senate",
-          "date": "2026-07-28",
-          "url": "https://www.congress.gov/119/bills/s494/BILLS-119s494rs.htm"
-        },
-        {
-          "type": "Introduced in Senate",
-          "date": "2025-02-10",
-          "url": "https://www.congress.gov/119/bills/s494/BILLS-119s494is.htm"
-        }
-      ],
-      "summaryHtml": "<p><strong>National Plan for Epilepsy Act</strong></p><p>This bill requires the Department of Health and Human Services (HHS) to establish a national plan, form an advisory council, and take other actions to address epilepsy. The requirements sunset on December 31, 2035.</p><p>Specifically, the bill requires&nbsp;HHS to carry out a National Plan for Epilepsy to prevent, diagnose, treat, and cure epilepsy. In carrying out the plan,&nbsp;HHS must implement activities such as coordinating research and services across all federal agencies and soliciting public comments.</p><p>Also,&nbsp;HHS must establish an Advisory Council on Epilepsy Research, Care, and Services. The advisory council must report to&nbsp;HHS and Congress every two years with an evaluation of federally funded efforts.</p><p>Additionally,&nbsp;HHS must annually report to Congress with recommended actions based on its assessments of the nation’s progress on epilepsy. </p>",
-      "summaryFormat": "html",
-      "summary": "National Plan for Epilepsy Act This bill requires the Department of Health and Human Services (HHS) to establish a national plan, form an advisory council, and take other actions to address epilepsy. The requirements sunset on December 31, 2035. Specifically, the bill requires HHS to carry out a National Plan for Epilepsy to prevent, diagnose, treat, and cure epilepsy. In carrying out the plan, HHS must implement activities such as coordinating research and services across all federal agencies and soliciting public comments. Also, HHS must establish an Advisory Council on Epilepsy Research, Care, and Services. The advisory council must report to HHS and Congress every two years with an evaluation of federally funded efforts. Additionally, HHS must annually report to Congress with recommended actions based on its assessments of the nation’s progress on epilepsy.",
-      "summarySource": "official",
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/494",
-      "updatedAt": "2026-12-01T17:09:54Z",
-      "introducedAt": "2025-02-10"
-    },
-    {
-      "id": "119-s-1157",
-      "billType": "s",
-      "billNumber": 1157,
-      "congress": 119,
-      "title": "Women and Lung Cancer Research and Preventive Services Act of 2025",
-      "status": "introduced",
-      "chamber": "Senate",
-      "policyArea": "Health",
-      "sponsor": {
-        "memberId": "S001203",
-        "name": "Sen. Smith, Tina [D-MN]",
-        "party": "D",
-        "state": "MN",
-        "chamber": "Senate"
-      },
-      "cosponsorCount": 7,
-      "latestAction": {
-        "date": "2026-11-30",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "chamber": "Senate"
-      },
-      "actions": [
-        {
-          "date": "2026-11-30",
-          "text": "Motion to reconsider laid on the table Agreed to without objection.",
-          "chamber": "Senate",
-          "actionCode": "H38310"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6345)",
-          "chamber": "Senate",
-          "actionCode": "H37300"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
-          "chamber": "Senate",
-          "actionCode": "8000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "DEBATE - The House proceeded with forty minutes of debate on S. 1157.",
-          "chamber": "Senate",
-          "actionCode": "H8D000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Considered under suspension of the rules. (consideration: CR H6345)",
-          "chamber": "Senate",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Mr. Griffith moved to suspend the rules and pass the bill.",
-          "chamber": "Senate",
-          "actionCode": "H30300"
-        },
-        {
-          "date": "2026-06-09",
-          "text": "Held at the desk.",
-          "chamber": "Senate",
-          "actionCode": "H15000"
-        },
-        {
-          "date": "2026-06-09",
-          "text": "Received in the House.",
-          "chamber": "Senate",
-          "actionCode": "H14000"
-        },
-        {
-          "date": "2026-06-09",
-          "text": "Message on Senate action sent to the House.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-06-08",
-          "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S2669-2670; text: CR S2669-2670)",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-06-08",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
-          "chamber": "Senate",
-          "actionCode": "17000"
-        },
-        {
-          "date": "2026-01-28",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 308.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-01-28",
-          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-01-28",
-          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
-          "chamber": "Senate",
-          "actionCode": "14000"
-        },
-        {
-          "date": "2026-01-15",
-          "text": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2025-03-26",
-          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2025-03-26",
-          "text": "Introduced in Senate",
-          "chamber": "Senate",
-          "actionCode": "10000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Engrossed in Senate",
-          "date": "2026-06-08",
-          "url": "https://www.congress.gov/119/bills/s1157/BILLS-119s1157es.htm"
-        },
-        {
-          "type": "Reported to Senate",
-          "date": "2026-01-28",
-          "url": "https://www.congress.gov/119/bills/s1157/BILLS-119s1157rs.htm"
-        },
-        {
-          "type": "Introduced in Senate",
-          "date": "2025-03-26",
-          "url": "https://www.congress.gov/119/bills/s1157/BILLS-119s1157is.htm"
-        }
-      ],
-      "summaryHtml": "<p><strong>Women and Lung Cancer Research and Preventive Services Act of 2025</strong></p><p>This bill requires the Department of Health and Human Services to conduct an interagency review to accelerate lung cancer research, prevention, and awareness with respect to women and underserved populations.</p><p>The review must</p><ul><li>report on the status of existing research and current knowledge gaps;</li><li>identify new opportunities for collaborative research to determine the causes of lung cancer and advance prevention, screening, diagnosis, and treatment; and</li><li>provide recommendations for a national lung cancer screening strategy and public education campaign.</li></ul>",
-      "summaryFormat": "html",
-      "summary": "Women and Lung Cancer Research and Preventive Services Act of 2025 This bill requires the Department of Health and Human Services to conduct an interagency review to accelerate lung cancer research, prevention, and awareness with respect to women and underserved populations. The review must report on the status of existing research and current knowledge gaps; identify new opportunities for collaborative research to determine the causes of lung cancer and advance prevention, screening, diagnosis, and treatment; and provide recommendations for a national lung cancer screening strategy and public education campaign.",
-      "summarySource": "official",
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1157",
-      "updatedAt": "2026-12-01T17:02:58Z",
-      "introducedAt": "2025-03-26"
-    },
-    {
-      "id": "119-s-921",
-      "billType": "s",
-      "billNumber": 921,
-      "congress": 119,
-      "title": "Tyler’s Law",
-      "status": "introduced",
-      "chamber": "Senate",
-      "policyArea": "Health",
-      "sponsor": {
-        "memberId": "B001299",
-        "name": "Sen. Banks, Jim [R-IN]",
-        "party": "R",
-        "state": "IN",
-        "chamber": "Senate"
-      },
-      "cosponsorCount": 13,
-      "latestAction": {
-        "date": "2026-11-30",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "chamber": "Senate"
-      },
-      "actions": [
-        {
-          "date": "2026-11-30",
-          "text": "Motion to reconsider laid on the table Agreed to without objection.",
-          "chamber": "Senate",
-          "actionCode": "H38310"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6343)",
-          "chamber": "Senate",
-          "actionCode": "H37300"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
-          "chamber": "Senate",
-          "actionCode": "8000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "DEBATE - The House proceeded with forty minutes of debate on S. 921.",
-          "chamber": "Senate",
-          "actionCode": "H8D000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Considered under suspension of the rules. (consideration: CR H6343-6345)",
-          "chamber": "Senate",
-          "actionCode": "H30000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Mr. Griffith moved to suspend the rules and pass the bill, as amended.",
-          "chamber": "Senate",
-          "actionCode": "H30300"
-        },
-        {
-          "date": "2026-03-24",
-          "text": "Held at the desk.",
-          "chamber": "Senate",
-          "actionCode": "H15000"
-        },
-        {
-          "date": "2026-03-24",
-          "text": "Received in the House.",
-          "chamber": "Senate",
-          "actionCode": "H14000"
-        },
-        {
-          "date": "2026-03-24",
-          "text": "Message on Senate action sent to the House.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-03-23",
-          "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S1559-1560; text: CR S1559-1560)",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-03-23",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
-          "chamber": "Senate",
-          "actionCode": "17000"
-        },
-        {
-          "date": "2026-01-28",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 307.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-01-28",
-          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-01-28",
-          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
-          "chamber": "Senate",
-          "actionCode": "14000"
-        },
-        {
-          "date": "2026-01-15",
-          "text": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2025-03-10",
-          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2025-03-10",
-          "text": "Introduced in Senate",
-          "chamber": "Senate",
-          "actionCode": "10000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Engrossed in Senate",
-          "date": "2026-03-23",
-          "url": "https://www.congress.gov/119/bills/s921/BILLS-119s921es.htm"
-        },
-        {
-          "type": "Reported to Senate",
-          "date": "2026-01-28",
-          "url": "https://www.congress.gov/119/bills/s921/BILLS-119s921rs.htm"
-        },
-        {
-          "type": "Introduced in Senate",
-          "date": "2025-03-10",
-          "url": "https://www.congress.gov/119/bills/s921/BILLS-119s921is.htm"
-        }
-      ],
-      "summaryHtml": "<p><strong>Tyler’s Law</strong></p><p>This bill requires the Substance Abuse and Mental Health Services Administration (SAMHSA) to complete a study and issue guidance on hospital emergency departments testing for fentanyl or fentanyl-related substances when a patient is experiencing an overdose.</p><p>Specifically, SAMHSA must study topics including how frequently hospital emergency departments test for fentanyl or related substances in patients experiencing an overdose, the resources necessary to implement&nbsp;such testing, and how such testing may impact patients.</p><p>Within nine months after the study’s completion and based on its results,&nbsp;SAMHSA must issue guidance regarding (1) whether hospital emergency departments should implement testing for fentanyl or related substances as a routine procedure for patients experiencing an overdose, (2) how to ensure clinicians know which substances they are testing for in routine drug tests, (3) how such testing may affect the future risk of overdose and other health outcomes, and (4) available federal resources to assist hospital emergency departments in implementing testing for fentanyl or related substances.</p>",
-      "summaryFormat": "html",
-      "summary": "Tyler’s Law This bill requires the Substance Abuse and Mental Health Services Administration (SAMHSA) to complete a study and issue guidance on hospital emergency departments testing for fentanyl or fentanyl-related substances when a patient is experiencing an overdose. Specifically, SAMHSA must study topics including how frequently hospital emergency departments test for fentanyl or related substances in patients experiencing an overdose, the resources necessary to implement such testing, and how such testing may impact patients. Within nine months after the study’s completion and based on its results, SAMHSA must issue guidance regarding (1) whether hospital emergency departments should implement testing for fentanyl or related substances as a routine procedure for patients experiencing an overdose, (2) how to ensure clinicians know which substances they are testing for in routine drug tests, (3) how such testing may affect the future risk of overdose and other health outcomes, and (4) available federal resources to assist hospital emergency departments in implementing testing for fentanyl or related substances.",
-      "summarySource": "official",
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/921",
-      "updatedAt": "2026-12-01T16:56:08Z",
-      "introducedAt": "2025-03-10"
-    },
-    {
-      "id": "119-hres-1676",
-      "billType": "hres",
-      "billNumber": 1676,
-      "congress": 119,
-      "title": "Supporting the designation of November 2026 as \"National Homeless Children and Youth Awareness Month\".",
+      "title": "To require sponsors of drug applications and holders of approved applications to provide certain submissions and communications to the Food and Drug Administration and the United States Patent and Trademark Office.",
       "status": "inCommittee",
       "chamber": "House",
-      "policyArea": "Housing and Community Development",
       "sponsor": {
-        "memberId": "B001278",
-        "name": "Rep. Bonamici, Suzanne [D-OR-1]",
+        "memberId": "T000487",
+        "name": "Rep. Tokuda, Jill N. [D-HI-2]",
         "party": "D",
-        "state": "OR",
-        "district": "1",
+        "state": "HI",
+        "district": "2",
         "chamber": "House"
       },
-      "cosponsorCount": 0,
+      "cosponsorCount": 1,
       "latestAction": {
-        "date": "2026-11-30",
-        "text": "Referred to the House Committee on Financial Services.",
+        "date": "2026-12-02",
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
         "chamber": "House"
       },
       "actions": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11198",
+      "updatedAt": "2026-12-03T09:06:11Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-hr-4382",
+      "billType": "hr",
+      "billNumber": 4382,
+      "congress": 119,
+      "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+      "status": "introduced",
+      "chamber": "House",
+      "policyArea": "Finance and Financial Sector",
+      "sponsor": {
+        "memberId": "S000344",
+        "name": "Rep. Sherman, Brad [D-CA-32]",
+        "party": "D",
+        "state": "CA",
+        "district": "32",
+        "chamber": "House"
+      },
+      "cosponsorCount": 313,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Motion to reconsider laid on the table Agreed to without objection.",
+          "chamber": "House",
+          "actionCode": "H38310"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 410 - 0 (Roll no. 338).",
+          "chamber": "House",
+          "actionCode": "H37300"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 410 - 0 (Roll no. 338).",
+          "chamber": "House",
+          "actionCode": "8000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Considered as unfinished business.",
+          "chamber": "House",
+          "actionCode": "H30000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+          "chamber": "House",
+          "actionCode": "H37220"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 4382.",
+          "chamber": "House",
+          "actionCode": "H8D000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Considered under suspension of the rules.",
+          "chamber": "House",
+          "actionCode": "H30000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Mr. Lucas moved to suspend the rules and pass the bill.",
+          "chamber": "House",
+          "actionCode": "H30300"
+        },
+        {
+          "date": "2025-07-14",
           "text": "Referred to the House Committee on Financial Services.",
           "chamber": "House",
           "actionCode": "H11100"
         },
         {
-          "date": "2026-11-30",
-          "text": "Submitted in House",
-          "chamber": "House",
-          "actionCode": "1025"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Submitted in House",
-          "chamber": "House",
-          "actionCode": "1025"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-30",
-          "url": "https://www.congress.gov/119/bills/hres1676/BILLS-119hres1676ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1676",
-      "updatedAt": "2026-12-01T16:53:25Z",
-      "introducedAt": "2026-11-30"
-    },
-    {
-      "id": "119-hres-1677",
-      "billType": "hres",
-      "billNumber": 1677,
-      "congress": 119,
-      "title": "Supporting the goals and ideals of \"Eye Donation Month\".",
-      "status": "inCommittee",
-      "chamber": "House",
-      "policyArea": "Health",
-      "sponsor": {
-        "memberId": "S001231",
-        "name": "Rep. Simon, Lateefah [D-CA-12]",
-        "party": "D",
-        "state": "CA",
-        "district": "12",
-        "chamber": "House"
-      },
-      "cosponsorCount": 0,
-      "latestAction": {
-        "date": "2026-11-30",
-        "text": "Referred to the House Committee on Energy and Commerce.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-30",
-          "text": "Referred to the House Committee on Energy and Commerce.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Submitted in House",
-          "chamber": "House",
-          "actionCode": "1025"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Submitted in House",
-          "chamber": "House",
-          "actionCode": "1025"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-30",
-          "url": "https://www.congress.gov/119/bills/hres1677/BILLS-119hres1677ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1677",
-      "updatedAt": "2026-12-01T16:45:30Z",
-      "introducedAt": "2026-11-30"
-    },
-    {
-      "id": "119-hr-11167",
-      "billType": "hr",
-      "billNumber": 11167,
-      "congress": 119,
-      "title": "Stamp Out Lung Cancer Act",
-      "status": "inCommittee",
-      "chamber": "House",
-      "policyArea": "Health",
-      "sponsor": {
-        "memberId": "G000583",
-        "name": "Rep. Gottheimer, Josh [D-NJ-5]",
-        "party": "D",
-        "state": "NJ",
-        "district": "5",
-        "chamber": "House"
-      },
-      "cosponsorCount": 1,
-      "latestAction": {
-        "date": "2026-11-30",
-        "text": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Energy and Commerce, and Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-30",
-          "text": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Energy and Commerce, and Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Energy and Commerce, and Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Energy and Commerce, and Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-30",
+          "date": "2025-07-14",
           "text": "Introduced in House",
           "chamber": "House",
           "actionCode": "Intro-H"
         },
         {
-          "date": "2026-11-30",
+          "date": "2025-07-14",
           "text": "Introduced in House",
           "chamber": "House",
           "actionCode": "1000"
@@ -1899,201 +994,924 @@
       "textVersions": [
         {
           "type": "Introduced in House",
-          "date": "2026-11-30",
-          "url": "https://www.congress.gov/119/bills/hr11167/BILLS-119hr11167ih.htm"
+          "date": "2025-07-14",
+          "url": "https://www.congress.gov/119/bills/hr4382/BILLS-119hr4382ih.htm"
         }
       ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11167",
-      "updatedAt": "2026-12-01T16:31:09Z",
-      "introducedAt": "2026-11-30"
+      "summaryHtml": "<p><strong>America’s Olympic and Paralympic Games Commemorative Coins Act</strong></p><p>This bill requires the Department of the Treasury to mint and issue coins in commemoration of</p><ul><li>the 2028 Olympic and&nbsp;Paralympic Games to be held in Los Angeles, California; and</li><li>the 2034 Olympic and&nbsp;Paralympic Winter Games to be held in Salt Lake City, Utah.</li></ul><p>Treasury must promptly pay the surcharges collected from the sale of the coins&nbsp;to the Olympic organizations designated by the bill for purposes related to the hosting of the games and to aid in the execution of legacy programs.</p>",
+      "summaryFormat": "html",
+      "summary": "America’s Olympic and Paralympic Games Commemorative Coins Act This bill requires the Department of the Treasury to mint and issue coins in commemoration of the 2028 Olympic and Paralympic Games to be held in Los Angeles, California; and the 2034 Olympic and Paralympic Winter Games to be held in Salt Lake City, Utah. Treasury must promptly pay the surcharges collected from the sale of the coins to the Olympic organizations designated by the bill for purposes related to the hosting of the games and to aid in the execution of legacy programs.",
+      "summarySource": "official",
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4382",
+      "updatedAt": "2026-12-03T09:06:11Z",
+      "introducedAt": "2025-07-14"
     },
     {
-      "id": "119-sres-974",
-      "billType": "sres",
-      "billNumber": 974,
+      "id": "119-hr-3514",
+      "billType": "hr",
+      "billNumber": 3514,
       "congress": 119,
-      "title": "A resolution designating November 29, 2026, as \"Drive Safer Sunday\".",
+      "title": "Improving Seniors’ Timely Access to Care Act of 2025",
       "status": "introduced",
-      "chamber": "Senate",
-      "policyArea": "Transportation and Public Works",
-      "sponsor": {
-        "memberId": "W000790",
-        "name": "Sen. Warnock, Raphael G. [D-GA]",
-        "party": "D",
-        "state": "GA",
-        "chamber": "Senate"
-      },
-      "cosponsorCount": 1,
-      "latestAction": {
-        "date": "2026-11-30",
-        "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5859)",
-        "chamber": "Senate"
-      },
-      "actions": [
-        {
-          "date": "2026-11-30",
-          "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5859)",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.",
-          "chamber": "Senate",
-          "actionCode": "17000"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
-          "chamber": "Senate",
-          "actionCode": "14500"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Referred to the Committee on the Judiciary. (text: CR S5846)",
-          "chamber": "Senate"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Submitted in Senate",
-          "chamber": "Senate",
-          "actionCode": "10025"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in Senate",
-          "date": "2026-11-20",
-          "url": "https://www.congress.gov/119/bills/sres974/BILLS-119sres974is.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-resolution/974",
-      "updatedAt": "2026-12-01T15:22:57Z",
-      "introducedAt": "2026-11-20"
-    },
-    {
-      "id": "119-sres-972",
-      "billType": "sres",
-      "billNumber": 972,
-      "congress": 119,
-      "title": "A resolution designating November 2026 as \"American Diabetes Month\".",
-      "status": "introduced",
-      "chamber": "Senate",
+      "chamber": "House",
       "policyArea": "Health",
       "sponsor": {
-        "memberId": "S001181",
-        "name": "Sen. Shaheen, Jeanne [D-NH]",
-        "party": "D",
-        "state": "NH",
-        "chamber": "Senate"
+        "memberId": "K000376",
+        "name": "Rep. Kelly, Mike [R-PA-16]",
+        "party": "R",
+        "state": "PA",
+        "district": "16",
+        "chamber": "House"
       },
-      "cosponsorCount": 1,
+      "cosponsorCount": 314,
       "latestAction": {
-        "date": "2026-11-30",
-        "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5859)",
-        "chamber": "Senate"
+        "date": "2026-12-02",
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "chamber": "House"
       },
       "actions": [
         {
-          "date": "2026-11-30",
-          "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5859)",
-          "chamber": "Senate"
+          "date": "2026-12-02",
+          "text": "Motion to reconsider laid on the table Agreed to without objection.",
+          "chamber": "House",
+          "actionCode": "H38310"
         },
         {
-          "date": "2026-11-30",
-          "text": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.",
-          "chamber": "Senate",
-          "actionCode": "17000"
+          "date": "2026-12-02",
+          "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+          "chamber": "House",
+          "actionCode": "H37300"
         },
         {
-          "date": "2026-11-30",
-          "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
-          "chamber": "Senate"
+          "date": "2026-12-02",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+          "chamber": "House",
+          "actionCode": "8000"
         },
         {
-          "date": "2026-11-30",
-          "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
-          "chamber": "Senate",
-          "actionCode": "14500"
+          "date": "2026-12-02",
+          "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 3514.",
+          "chamber": "House",
+          "actionCode": "H8D000"
         },
         {
-          "date": "2026-11-20",
-          "text": "Referred to the Committee on the Judiciary. (text: CR S5845-5846)",
-          "chamber": "Senate"
+          "date": "2026-12-02",
+          "text": "Considered under suspension of the rules.",
+          "chamber": "House",
+          "actionCode": "H30000"
         },
         {
-          "date": "2026-11-20",
-          "text": "Submitted in Senate",
-          "chamber": "Senate",
-          "actionCode": "10025"
+          "date": "2026-12-02",
+          "text": "Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.",
+          "chamber": "House",
+          "actionCode": "H30300"
+        },
+        {
+          "date": "2026-07-15",
+          "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0.",
+          "chamber": "House",
+          "actionCode": "H19000"
+        },
+        {
+          "date": "2026-07-15",
+          "text": "Committee Consideration and Mark-up Session Held",
+          "chamber": "House",
+          "actionCode": "H15001"
+        },
+        {
+          "date": "2026-06-25",
+          "text": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+          "chamber": "House",
+          "actionCode": "H23000"
+        },
+        {
+          "date": "2026-06-25",
+          "text": "Subcommittee Consideration and Mark-up Session Held",
+          "chamber": "House",
+          "actionCode": "H22000"
+        },
+        {
+          "date": "2025-05-20",
+          "text": "Referred to the Subcommittee on Health.",
+          "chamber": "House",
+          "actionCode": "H11000"
+        },
+        {
+          "date": "2025-05-20",
+          "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2025-05-20",
+          "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2025-05-20",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2025-05-20",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
         }
       ],
       "textVersions": [
         {
-          "type": "Introduced in Senate",
-          "date": "2026-11-20",
-          "url": "https://www.congress.gov/119/bills/sres972/BILLS-119sres972is.htm"
+          "type": "Introduced in House",
+          "date": "2025-05-20",
+          "url": "https://www.congress.gov/119/bills/hr3514/BILLS-119hr3514ih.htm"
         }
       ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-resolution/972",
-      "updatedAt": "2026-12-01T15:22:15Z",
-      "introducedAt": "2026-11-20"
+      "summaryHtml": "<p><strong>Improving Seniors' Timely Access to Care Act of </strong><strong>2025</strong></p><p>This bill establishes several requirements and standards relating to prior authorization processes under Medicare Advantage (MA) plans.</p><p>Specifically, MA plans must (1) establish an electronic prior authorization program that meets specified standards; (2) annually submit to the CMS for publication specified prior authorization information, including the percentage of requests approved and the average response time; and (3) meet other standards, as set by the Centers for Medicare &amp; Medicaid Services (CMS), relating to the quality and timeliness of prior authorization determinations.</p><p>The CMS and the&nbsp;Office of the National Coordinator for Health Information Technology must publish on the CMS' website a report that analyzes the information received from MA plans, the feasibility of implementing real-time decision making with respect to prior authorization requests, and the impact of decisions that are made using artificial intelligence on patient access.&nbsp;</p>",
+      "summaryFormat": "html",
+      "summary": "Improving Seniors' Timely Access to Care Act of 2025 This bill establishes several requirements and standards relating to prior authorization processes under Medicare Advantage (MA) plans. Specifically, MA plans must (1) establish an electronic prior authorization program that meets specified standards; (2) annually submit to the CMS for publication specified prior authorization information, including the percentage of requests approved and the average response time; and (3) meet other standards, as set by the Centers for Medicare & Medicaid Services (CMS), relating to the quality and timeliness of prior authorization determinations. The CMS and the Office of the National Coordinator for Health Information Technology must publish on the CMS' website a report that analyzes the information received from MA plans, the feasibility of implementing real-time decision making with respect to prior authorization requests, and the impact of decisions that are made using artificial intelligence on patient access.",
+      "summarySource": "official",
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3514",
+      "updatedAt": "2026-12-03T09:06:09Z",
+      "introducedAt": "2025-05-20"
     },
     {
-      "id": "119-s-4573",
-      "billType": "s",
-      "billNumber": 4573,
+      "id": "119-hr-11195",
+      "billType": "hr",
+      "billNumber": 11195,
       "congress": 119,
-      "title": "Regional Great Lakes Partnership Act of 2026",
-      "status": "introduced",
-      "chamber": "Senate",
-      "policyArea": "Environmental Protection",
+      "title": "To amend the Department of Agriculture Reorganization Act of 1994 to provide for increased interagency coordination with Under Secretary of Agriculture for Research, Education, and Economics, and for other purposes.",
+      "status": "inCommittee",
+      "chamber": "House",
       "sponsor": {
-        "memberId": "P000595",
-        "name": "Sen. Peters, Gary C. [D-MI]",
+        "memberId": "S001228",
+        "name": "Rep. Schmidt, Derek [R-KS-2]",
+        "party": "R",
+        "state": "KS",
+        "district": "2",
+        "chamber": "House"
+      },
+      "cosponsorCount": 0,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committees on Agriculture, Armed Services, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committees on Agriculture, Armed Services, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committees on Agriculture, Armed Services, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committees on Agriculture, Armed Services, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committees on Agriculture, Armed Services, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11195",
+      "updatedAt": "2026-12-03T09:06:08Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-hr-11192",
+      "billType": "hr",
+      "billNumber": 11192,
+      "congress": 119,
+      "title": "To amend title XVIII of the Social Security Act to require complete and accurate data set submissions from Medicare Advantage organizations offering Medicare Advantage plans under part C of the Medicare program to improve transparency, and for other purposes.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "L000601",
+        "name": "Rep. Landsman, Greg [D-OH-1]",
         "party": "D",
-        "state": "MI",
+        "state": "OH",
+        "district": "1",
+        "chamber": "House"
+      },
+      "cosponsorCount": 0,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11192",
+      "updatedAt": "2026-12-03T09:06:08Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-hr-11193",
+      "billType": "hr",
+      "billNumber": 11193,
+      "congress": 119,
+      "title": "To require human review of prior authorization denials.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "M001226",
+        "name": "Rep. Menendez, Robert [D-NJ-8]",
+        "party": "D",
+        "state": "NJ",
+        "district": "8",
+        "chamber": "House"
+      },
+      "cosponsorCount": 3,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11193",
+      "updatedAt": "2026-12-03T09:06:05Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-hr-11189",
+      "billType": "hr",
+      "billNumber": 11189,
+      "congress": 119,
+      "title": "To amend the Internal Revenue Code of 1986 to allow certain employer-sponsored plans in connection with health savings accounts, and for other purposes.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "A000148",
+        "name": "Rep. Auchincloss, Jake [D-MA-4]",
+        "party": "D",
+        "state": "MA",
+        "district": "4",
+        "chamber": "House"
+      },
+      "cosponsorCount": 5,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the House Committee on Ways and Means.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the House Committee on Ways and Means.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11189",
+      "updatedAt": "2026-12-03T09:06:02Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-hr-11186",
+      "billType": "hr",
+      "billNumber": 11186,
+      "congress": 119,
+      "title": "To modernize fatality reporting systems, and for other purposes.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "A000379",
+        "name": "Rep. Alford, Mark [R-MO-4]",
+        "party": "R",
+        "state": "MO",
+        "district": "4",
+        "chamber": "House"
+      },
+      "cosponsorCount": 0,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the House Committee on Energy and Commerce.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11186",
+      "updatedAt": "2026-12-03T09:06:02Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-hres-1683",
+      "billType": "hres",
+      "billNumber": 1683,
+      "congress": 119,
+      "title": "Honoring the life and impact of Fiona the hippopotamus of the Cincinnati Zoo and Botanical Garden, and expressing the appreciation of the House of Representatives to all those who cared for her.",
+      "status": "inCommittee",
+      "chamber": "House",
+      "sponsor": {
+        "memberId": "L000601",
+        "name": "Rep. Landsman, Greg [D-OH-1]",
+        "party": "D",
+        "state": "OH",
+        "district": "1",
+        "chamber": "House"
+      },
+      "cosponsorCount": 0,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the House Committee on Oversight and Government Reform.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Referred to the House Committee on Oversight and Government Reform.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Submitted in House",
+          "chamber": "House",
+          "actionCode": "1025"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Submitted in House",
+          "chamber": "House",
+          "actionCode": "1025"
+        }
+      ],
+      "textVersions": [
+        {
+          "type": "Introduced in House",
+          "date": "2026-12-02",
+          "url": "https://www.congress.gov/119/bills/hres1683/BILLS-119hres1683ih.htm"
+        }
+      ],
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1683",
+      "updatedAt": "2026-12-03T09:06:00Z",
+      "introducedAt": "2026-12-02"
+    },
+    {
+      "id": "119-hr-9496",
+      "billType": "hr",
+      "billNumber": 9496,
+      "congress": 119,
+      "title": "End Tax Penalties on American Hostages Act",
+      "status": "introduced",
+      "chamber": "House",
+      "policyArea": "Taxation",
+      "sponsor": {
+        "memberId": "T000478",
+        "name": "Rep. Tenney, Claudia [R-NY-24]",
+        "party": "R",
+        "state": "NY",
+        "district": "24",
+        "chamber": "House"
+      },
+      "cosponsorCount": 2,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Presented to President.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Presented to President.",
+          "chamber": "House",
+          "actionCode": "E20000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Presented to President.",
+          "chamber": "House",
+          "actionCode": "28000"
+        },
+        {
+          "date": "2026-10-14",
+          "text": "Message on Senate action sent to the House.",
+          "chamber": "House"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5238-5239)",
+          "chamber": "House"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+          "chamber": "House",
+          "actionCode": "17000"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "Senate Committee on Finance discharged by Unanimous Consent.",
+          "chamber": "House"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "Senate Committee on Finance discharged by Unanimous Consent.",
+          "chamber": "House",
+          "actionCode": "14500"
+        },
+        {
+          "date": "2026-09-16",
+          "text": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+          "chamber": "House"
+        },
+        {
+          "date": "2026-09-15",
+          "text": "Motion to reconsider laid on the table Agreed to without objection.",
+          "chamber": "House",
+          "actionCode": "H38310"
+        },
+        {
+          "date": "2026-09-15",
+          "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5683-5684)",
+          "chamber": "House",
+          "actionCode": "H37300"
+        },
+        {
+          "date": "2026-09-15",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5683-5684)",
+          "chamber": "House",
+          "actionCode": "8000"
+        },
+        {
+          "date": "2026-09-15",
+          "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 9496.",
+          "chamber": "House",
+          "actionCode": "H8D000"
+        },
+        {
+          "date": "2026-09-15",
+          "text": "Considered under suspension of the rules. (consideration: CR H5683-5685)",
+          "chamber": "House",
+          "actionCode": "H30000"
+        },
+        {
+          "date": "2026-09-15",
+          "text": "Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.",
+          "chamber": "House",
+          "actionCode": "H30300"
+        },
+        {
+          "date": "2026-09-08",
+          "text": "Placed on the Union Calendar, Calendar No. 697.",
+          "chamber": "House",
+          "actionCode": "H12410"
+        },
+        {
+          "date": "2026-09-08",
+          "text": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-797.",
+          "chamber": "House",
+          "actionCode": "H12200"
+        },
+        {
+          "date": "2026-09-08",
+          "text": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-797.",
+          "chamber": "House",
+          "actionCode": "5000"
+        },
+        {
+          "date": "2026-07-01",
+          "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0.",
+          "chamber": "House",
+          "actionCode": "H19000"
+        },
+        {
+          "date": "2026-07-01",
+          "text": "Committee Consideration and Mark-up Session Held",
+          "chamber": "House",
+          "actionCode": "H15001"
+        },
+        {
+          "date": "2026-06-29",
+          "text": "Referred to the House Committee on Ways and Means.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2026-06-29",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2026-06-29",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [
+        {
+          "type": "Enrolled Bill",
+          "date": "1970-01-01",
+          "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496enr.htm"
+        },
+        {
+          "type": "Referred in Senate",
+          "date": "2026-09-16",
+          "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496rfs.htm"
+        },
+        {
+          "type": "Engrossed in House",
+          "date": "2026-09-15",
+          "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496eh.htm"
+        },
+        {
+          "type": "Reported in House",
+          "date": "2026-09-08",
+          "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496rh.htm"
+        },
+        {
+          "type": "Introduced in House",
+          "date": "2026-06-29",
+          "url": "https://www.congress.gov/119/bills/hr9496/BILLS-119hr9496ih.htm"
+        }
+      ],
+      "summaryHtml": "<p><strong>End Tax Penalties on American Hostages Act</strong><strong></strong></p><p>This bill extends certain federal tax deadlines for U.S. nationals who are unlawfully or wrongfully detained abroad or held hostage abroad and their spouses. The bill also allows for an abatement and refund of additional taxes, interest, and penalties assessed to such individuals for failing to meet a federal tax deadline during a period of detention.</p><p>Specifically, under the bill, the time period during which a U.S. national is unlawfully or wrongfully detained abroad or held hostage abroad is disregarded in determining certain federal tax deadlines, including deadlines for</p><ul><li>filing a return for and paying federal income, estate, gift, employment, or excise taxes;</li><li>a tax credit or refund claim; and</li><li>the determination, assessment, and collection of additional taxes, interest, or penalties.</li></ul><p>The bill requires the&nbsp;Department of State and the Department of Justice&nbsp;to annually provide the Internal Revenue Service (IRS) with lists&nbsp;to identify U.S. nationals who qualify for an extension.</p><p>The bill also requires the IRS to (1) abate and refund additional taxes, interest, and penalties assessed for&nbsp;any tax year ending during a period of detention for which an extension of a federal tax deadline is permitted; and (2) establish a program allowing U.S. nationals unlawfully or wrongfully detained abroad or taken hostage&nbsp;abroad (or their spouse or dependent) to claim a refund of additional taxes, interest, and penalties assessed for any tax year ending during a period of detention&nbsp;from 2021 to the bill’s enactment date.</p>",
+      "summaryFormat": "html",
+      "summary": "End Tax Penalties on American Hostages Act This bill extends certain federal tax deadlines for U.S. nationals who are unlawfully or wrongfully detained abroad or held hostage abroad and their spouses. The bill also allows for an abatement and refund of additional taxes, interest, and penalties assessed to such individuals for failing to meet a federal tax deadline during a period of detention. Specifically, under the bill, the time period during which a U.S. national is unlawfully or wrongfully detained abroad or held hostage abroad is disregarded in determining certain federal tax deadlines, including deadlines for filing a return for and paying federal income, estate, gift, employment, or excise taxes; a tax credit or refund claim; and the determination, assessment, and collection of additional taxes, interest, or penalties. The bill requires the Department of State and the Department of Justice to annually provide the Internal Revenue Service (IRS) with lists to identify U.S. nationals who qualify for an extension. The bill also requires the IRS to (1) abate and refund additional taxes, interest, and penalties assessed for any tax year ending during a period of detention for which an extension of a federal tax deadline is permitted; and (2) establish a program allowing U.S. nationals unlawfully or wrongfully detained abroad or taken hostage abroad (or their spouse or dependent) to claim a refund of additional taxes, interest, and penalties assessed for any tax year ending during a period of detention from 2021 to the bill’s enactment date.",
+      "summarySource": "official",
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9496",
+      "updatedAt": "2026-12-03T09:05:49Z",
+      "introducedAt": "2026-06-29"
+    },
+    {
+      "id": "119-hr-5235",
+      "billType": "hr",
+      "billNumber": 5235,
+      "congress": 119,
+      "title": "Skills-Based Federal Contracting Act of 2025",
+      "status": "introduced",
+      "chamber": "House",
+      "policyArea": "Government Operations and Politics",
+      "sponsor": {
+        "memberId": "M000194",
+        "name": "Rep. Mace, Nancy [R-SC-1]",
+        "party": "R",
+        "state": "SC",
+        "district": "1",
+        "chamber": "House"
+      },
+      "cosponsorCount": 2,
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Presented to President.",
+        "chamber": "House"
+      },
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Presented to President.",
+          "chamber": "House",
+          "actionCode": "E20000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Presented to President.",
+          "chamber": "House",
+          "actionCode": "28000"
+        },
+        {
+          "date": "2026-10-14",
+          "text": "Message on Senate action sent to the House.",
+          "chamber": "House"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5295)",
+          "chamber": "House"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+          "chamber": "House",
+          "actionCode": "17000"
+        },
+        {
+          "date": "2026-09-14",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 571.",
+          "chamber": "House"
+        },
+        {
+          "date": "2026-09-14",
+          "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+          "chamber": "House"
+        },
+        {
+          "date": "2026-09-14",
+          "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+          "chamber": "House",
+          "actionCode": "14000"
+        },
+        {
+          "date": "2026-08-06",
+          "text": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+          "chamber": "House"
+        },
+        {
+          "date": "2026-02-24",
+          "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+          "chamber": "House"
+        },
+        {
+          "date": "2026-02-23",
+          "text": "Motion to reconsider laid on the table Agreed to without objection.",
+          "chamber": "House",
+          "actionCode": "H38310"
+        },
+        {
+          "date": "2026-02-23",
+          "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2247)",
+          "chamber": "House",
+          "actionCode": "H37300"
+        },
+        {
+          "date": "2026-02-23",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2247)",
+          "chamber": "House",
+          "actionCode": "8000"
+        },
+        {
+          "date": "2026-02-23",
+          "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 5235.",
+          "chamber": "House",
+          "actionCode": "H8D000"
+        },
+        {
+          "date": "2026-02-23",
+          "text": "Considered under suspension of the rules. (consideration: CR H2247-2248)",
+          "chamber": "House",
+          "actionCode": "H30000"
+        },
+        {
+          "date": "2026-02-23",
+          "text": "Mr. Timmons moved to suspend the rules and pass the bill, as amended.",
+          "chamber": "House",
+          "actionCode": "H30300"
+        },
+        {
+          "date": "2025-12-02",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 44 - 0.",
+          "chamber": "House",
+          "actionCode": "H19000"
+        },
+        {
+          "date": "2025-12-02",
+          "text": "Committee Consideration and Mark-up Session Held",
+          "chamber": "House",
+          "actionCode": "H15001"
+        },
+        {
+          "date": "2025-09-09",
+          "text": "Referred to the House Committee on Oversight and Government Reform.",
+          "chamber": "House",
+          "actionCode": "H11100"
+        },
+        {
+          "date": "2025-09-09",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "Intro-H"
+        },
+        {
+          "date": "2025-09-09",
+          "text": "Introduced in House",
+          "chamber": "House",
+          "actionCode": "1000"
+        }
+      ],
+      "textVersions": [
+        {
+          "type": "Enrolled Bill",
+          "date": "1970-01-01",
+          "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235enr.htm"
+        },
+        {
+          "type": "Reported to Senate",
+          "date": "2026-09-14",
+          "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235rs.htm"
+        },
+        {
+          "type": "Referred in Senate",
+          "date": "2026-02-24",
+          "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235rfs.htm"
+        },
+        {
+          "type": "Engrossed in House",
+          "date": "2026-02-23",
+          "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235eh.htm"
+        },
+        {
+          "type": "Introduced in House",
+          "date": "2025-09-09",
+          "url": "https://www.congress.gov/119/bills/hr5235/BILLS-119hr5235ih.htm"
+        }
+      ],
+      "summaryHtml": "<p><strong>Skills-Based Federal Contracting Act</strong></p><p>This bill prohibits federal contract bid solicitations for contractor personnel from including minimum educational requirements unless the contracting officer justifies the requirements.&nbsp;The prohibition applies to educational requirements that may be met through education alone, education or experience, or a combination of education and experience.</p><p>The bill also requires the Office of Management and Budget to issue implementing guidance to federal agencies, including instructions for contracting officers that encourage using alternatives to education requirements.</p>",
+      "summaryFormat": "html",
+      "summary": "Skills-Based Federal Contracting Act This bill prohibits federal contract bid solicitations for contractor personnel from including minimum educational requirements unless the contracting officer justifies the requirements. The prohibition applies to educational requirements that may be met through education alone, education or experience, or a combination of education and experience. The bill also requires the Office of Management and Budget to issue implementing guidance to federal agencies, including instructions for contracting officers that encourage using alternatives to education requirements.",
+      "summarySource": "official",
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5235",
+      "updatedAt": "2026-12-03T09:05:48Z",
+      "introducedAt": "2025-09-09"
+    },
+    {
+      "id": "119-s-4600",
+      "billType": "s",
+      "billNumber": 4600,
+      "congress": 119,
+      "title": "South China Sea Strategy Act of 2026",
+      "status": "passedSenate",
+      "chamber": "Senate",
+      "policyArea": "International Affairs",
+      "sponsor": {
+        "memberId": "D000622",
+        "name": "Sen. Duckworth, Tammy [D-IL]",
+        "party": "D",
+        "state": "IL",
         "chamber": "Senate"
       },
-      "cosponsorCount": 4,
+      "cosponsorCount": 1,
       "latestAction": {
-        "date": "2026-11-30",
-        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 736.",
+        "date": "2026-12-01",
+        "text": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S5897)",
         "chamber": "Senate"
       },
       "actions": [
         {
-          "date": "2026-11-30",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 736.",
+          "date": "2026-12-02",
+          "text": "Held at the desk.",
+          "chamber": "Senate",
+          "actionCode": "H15000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Received in the House.",
+          "chamber": "Senate",
+          "actionCode": "H14000"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S5897)",
           "chamber": "Senate"
         },
         {
-          "date": "2026-11-30",
-          "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-169.",
+          "date": "2026-12-01",
+          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
+          "chamber": "Senate",
+          "actionCode": "17000"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Measure laid before Senate by unanimous consent. (consideration: CR S5896-5897)",
           "chamber": "Senate"
         },
         {
-          "date": "2026-11-30",
-          "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-169.",
+          "date": "2026-12-01",
+          "text": "The committee substitute withdrawn by Unanimous Consent.",
+          "chamber": "Senate"
+        },
+        {
+          "date": "2026-07-27",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 512.",
+          "chamber": "Senate"
+        },
+        {
+          "date": "2026-07-27",
+          "text": "Committee on Foreign Relations. Reported by Senator Risch with an amendment in the nature of a substitute. Without written report.",
+          "chamber": "Senate"
+        },
+        {
+          "date": "2026-07-27",
+          "text": "Committee on Foreign Relations. Reported by Senator Risch with an amendment in the nature of a substitute. Without written report.",
           "chamber": "Senate",
           "actionCode": "14000"
         },
         {
-          "date": "2026-09-16",
-          "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "date": "2026-06-17",
+          "text": "Committee on Foreign Relations. Ordered to be reported with an amendment in the nature of a substitute favorably.",
           "chamber": "Senate"
         },
         {
-          "date": "2026-05-19",
-          "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2026-05-20",
+          "text": "Read twice and referred to the Committee on Foreign Relations.",
           "chamber": "Senate"
         },
         {
-          "date": "2026-05-19",
+          "date": "2026-05-20",
           "text": "Introduced in Senate",
           "chamber": "Senate",
           "actionCode": "10000"
@@ -2101,323 +1919,165 @@
       ],
       "textVersions": [
         {
+          "type": "Engrossed in Senate",
+          "date": "2026-12-01",
+          "url": "https://www.congress.gov/119/bills/s4600/BILLS-119s4600es.htm"
+        },
+        {
+          "type": "Reported to Senate",
+          "date": "2026-07-27",
+          "url": "https://www.congress.gov/119/bills/s4600/BILLS-119s4600rs.htm"
+        },
+        {
           "type": "Introduced in Senate",
-          "date": "2026-05-19",
-          "url": "https://www.congress.gov/119/bills/s4573/BILLS-119s4573is.htm"
+          "date": "2026-05-20",
+          "url": "https://www.congress.gov/119/bills/s4600/BILLS-119s4600is.htm"
         }
       ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4573",
-      "updatedAt": "2026-12-01T12:03:22Z",
-      "introducedAt": "2026-05-19"
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4600",
+      "updatedAt": "2026-12-03T08:34:07Z",
+      "introducedAt": "2026-05-20"
     },
     {
-      "id": "119-hr-11153",
+      "id": "119-hr-5267",
       "billType": "hr",
-      "billNumber": 11153,
+      "billNumber": 5267,
       "congress": 119,
-      "title": "Protecting Americans from All-Hazards Preparedness Act",
-      "status": "inCommittee",
-      "chamber": "House",
-      "policyArea": "Health",
-      "sponsor": {
-        "memberId": "D000628",
-        "name": "Rep. Dunn, Neal P. [R-FL-2]",
-        "party": "R",
-        "state": "FL",
-        "district": "2",
-        "chamber": "House"
-      },
-      "cosponsorCount": 1,
-      "latestAction": {
-        "date": "2026-11-24",
-        "text": "Referred to the House Committee on Energy and Commerce.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-24",
-          "text": "Referred to the House Committee on Energy and Commerce.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-24",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2026-11-24",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-24",
-          "url": "https://www.congress.gov/119/bills/hr11153/BILLS-119hr11153ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11153",
-      "updatedAt": "2026-12-01T16:30:42Z",
-      "introducedAt": "2026-11-24"
-    },
-    {
-      "id": "119-hr-11138",
-      "billType": "hr",
-      "billNumber": 11138,
-      "congress": 119,
-      "title": "Social Security Administration Processing Claims Improvement Act of 2026",
-      "status": "inCommittee",
-      "chamber": "House",
-      "policyArea": "Social Welfare",
-      "sponsor": {
-        "memberId": "N000191",
-        "name": "Rep. Neguse, Joe [D-CO-2]",
-        "party": "D",
-        "state": "CO",
-        "district": "2",
-        "chamber": "House"
-      },
-      "cosponsorCount": 2,
-      "latestAction": {
-        "date": "2026-11-20",
-        "text": "Referred to the House Committee on Ways and Means.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-20",
-          "text": "Referred to the House Committee on Ways and Means.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-20",
-          "url": "https://www.congress.gov/119/bills/hr11138/BILLS-119hr11138ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11138",
-      "updatedAt": "2026-12-01T20:29:32Z",
-      "introducedAt": "2026-11-20"
-    },
-    {
-      "id": "119-hr-11136",
-      "billType": "hr",
-      "billNumber": 11136,
-      "congress": 119,
-      "title": "Protecting Miranda Rights for Kids Act",
-      "status": "inCommittee",
-      "chamber": "House",
-      "policyArea": "Crime and Law Enforcement",
-      "sponsor": {
-        "memberId": "K000400",
-        "name": "Rep. Kamlager-Dove, Sydney [D-CA-37]",
-        "party": "D",
-        "state": "CA",
-        "district": "37",
-        "chamber": "House"
-      },
-      "cosponsorCount": 0,
-      "latestAction": {
-        "date": "2026-11-20",
-        "text": "Referred to the House Committee on the Judiciary.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-20",
-          "text": "Referred to the House Committee on the Judiciary.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-20",
-          "url": "https://www.congress.gov/119/bills/hr11136/BILLS-119hr11136ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11136",
-      "updatedAt": "2026-12-01T18:19:50Z",
-      "introducedAt": "2026-11-20"
-    },
-    {
-      "id": "119-hr-11135",
-      "billType": "hr",
-      "billNumber": 11135,
-      "congress": 119,
-      "title": "Eliminating Debtor’s Prison for Kids Act of 2026",
-      "status": "inCommittee",
-      "chamber": "House",
-      "policyArea": "Crime and Law Enforcement",
-      "sponsor": {
-        "memberId": "K000400",
-        "name": "Rep. Kamlager-Dove, Sydney [D-CA-37]",
-        "party": "D",
-        "state": "CA",
-        "district": "37",
-        "chamber": "House"
-      },
-      "cosponsorCount": 0,
-      "latestAction": {
-        "date": "2026-11-20",
-        "text": "Referred to the House Committee on the Judiciary.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-20",
-          "text": "Referred to the House Committee on the Judiciary.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-20",
-          "url": "https://www.congress.gov/119/bills/hr11135/BILLS-119hr11135ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11135",
-      "updatedAt": "2026-12-01T18:08:03Z",
-      "introducedAt": "2026-11-20"
-    },
-    {
-      "id": "119-hr-11134",
-      "billType": "hr",
-      "billNumber": 11134,
-      "congress": 119,
-      "title": "Community-Based Gang Intervention Act",
-      "status": "inCommittee",
-      "chamber": "House",
-      "policyArea": "Crime and Law Enforcement",
-      "sponsor": {
-        "memberId": "K000400",
-        "name": "Rep. Kamlager-Dove, Sydney [D-CA-37]",
-        "party": "D",
-        "state": "CA",
-        "district": "37",
-        "chamber": "House"
-      },
-      "cosponsorCount": 0,
-      "latestAction": {
-        "date": "2026-11-20",
-        "text": "Referred to the House Committee on Education and Workforce.",
-        "chamber": "House"
-      },
-      "actions": [
-        {
-          "date": "2026-11-20",
-          "text": "Referred to the House Committee on Education and Workforce.",
-          "chamber": "House",
-          "actionCode": "H11100"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "Intro-H"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Introduced in House",
-          "chamber": "House",
-          "actionCode": "1000"
-        }
-      ],
-      "textVersions": [
-        {
-          "type": "Introduced in House",
-          "date": "2026-11-20",
-          "url": "https://www.congress.gov/119/bills/hr11134/BILLS-119hr11134ih.htm"
-        }
-      ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11134",
-      "updatedAt": "2026-12-01T17:59:06Z",
-      "introducedAt": "2026-11-20"
-    },
-    {
-      "id": "119-hr-11131",
-      "billType": "hr",
-      "billNumber": 11131,
-      "congress": 119,
-      "title": "Lorenzo Salgado Araujo Construction Injury Prevention Act",
+      "title": "American Franchise Act",
       "status": "inCommittee",
       "chamber": "House",
       "policyArea": "Labor and Employment",
       "sponsor": {
-        "memberId": "G000587",
-        "name": "Rep. Garcia, Sylvia R. [D-TX-29]",
-        "party": "D",
-        "state": "TX",
-        "district": "29",
+        "memberId": "H001082",
+        "name": "Rep. Hern, Kevin [R-OK-1]",
+        "party": "R",
+        "state": "OK",
+        "district": "1",
         "chamber": "House"
       },
-      "cosponsorCount": 4,
+      "cosponsorCount": 158,
       "latestAction": {
-        "date": "2026-11-20",
-        "text": "Referred to the House Committee on Education and Workforce.",
+        "date": "2026-12-01",
+        "text": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
         "chamber": "House"
       },
       "actions": [
         {
-          "date": "2026-11-20",
+          "date": "2026-12-02",
+          "text": "Motion to reconsider laid on the table Agreed to without objection.",
+          "chamber": "House",
+          "actionCode": "H38310"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337).",
+          "chamber": "House",
+          "actionCode": "H37100"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337).",
+          "chamber": "House",
+          "actionCode": "8000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Considered as unfinished business.",
+          "chamber": "House",
+          "actionCode": "H30000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "POSTPONED PROCEEDINGS - At the conclusion of debate on H.R. 5267, the Chair put the question on passage of the bill and by voice vote, announced that the ayes had prevailed. Mr. Scott (VA) demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
+          "chamber": "House",
+          "actionCode": "H8D000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "The previous question was ordered pursuant to the rule.",
+          "chamber": "House",
+          "actionCode": "H35000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "DEBATE - The House proceeded with one hour of debate on H.R. 5267.",
+          "chamber": "House",
+          "actionCode": "H8D000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Rule provides for consideration of H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 3495 and H.R. 5267 under a closed rule with one hour of debate and one motion to recommit on each bill.",
+          "chamber": "House",
+          "actionCode": "H8D000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Considered under the provisions of rule H. Res. 1665.",
+          "chamber": "House",
+          "actionCode": "H30000"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Rule H. Res. 1679 passed House.",
+          "chamber": "House",
+          "actionCode": "H1L220"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
+          "chamber": "House",
+          "actionCode": "H1L210"
+        },
+        {
+          "date": "2026-11-17",
+          "text": "Rules Committee Resolution H. Res. 1665 Reported to House. Rule provides for consideration of H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 3495 and H.R. 5267 under a closed rule with one hour of debate and one motion to recommit on each bill.",
+          "chamber": "House",
+          "actionCode": "H1L210"
+        },
+        {
+          "date": "2026-09-08",
+          "text": "Placed on the Union Calendar, Calendar No. 702.",
+          "chamber": "House",
+          "actionCode": "H12410"
+        },
+        {
+          "date": "2026-09-08",
+          "text": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-802.",
+          "chamber": "House",
+          "actionCode": "H12200"
+        },
+        {
+          "date": "2026-09-08",
+          "text": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-802.",
+          "chamber": "House",
+          "actionCode": "5000"
+        },
+        {
+          "date": "2026-07-21",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 18 - 15.",
+          "chamber": "House",
+          "actionCode": "H19000"
+        },
+        {
+          "date": "2026-07-21",
+          "text": "Committee Consideration and Mark-up Session Held",
+          "chamber": "House",
+          "actionCode": "H15001"
+        },
+        {
+          "date": "2025-09-10",
           "text": "Referred to the House Committee on Education and Workforce.",
           "chamber": "House",
           "actionCode": "H11100"
         },
         {
-          "date": "2026-11-20",
+          "date": "2025-09-10",
           "text": "Introduced in House",
           "chamber": "House",
           "actionCode": "Intro-H"
         },
         {
-          "date": "2026-11-20",
+          "date": "2025-09-10",
           "text": "Introduced in House",
           "chamber": "House",
           "actionCode": "1000"
@@ -2425,14 +2085,23 @@
       ],
       "textVersions": [
         {
+          "type": "Reported in House",
+          "date": "2026-09-08",
+          "url": "https://www.congress.gov/119/bills/hr5267/BILLS-119hr5267rh.htm"
+        },
+        {
           "type": "Introduced in House",
-          "date": "2026-11-20",
-          "url": "https://www.congress.gov/119/bills/hr11131/BILLS-119hr11131ih.htm"
+          "date": "2025-09-10",
+          "url": "https://www.congress.gov/119/bills/hr5267/BILLS-119hr5267ih.htm"
         }
       ],
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11131",
-      "updatedAt": "2026-12-01T17:53:35Z",
-      "introducedAt": "2026-11-20"
+      "summaryHtml": "<p><strong>American Franchise Act</strong></p><p>This bill explicitly states that, for purposes of requirements under the National Labor Relations Act (NLRA) and the Fair Labor Standards Act of 1938 (FLSA), franchisors are only considered to be joint employers with their franchisees if they regularly exercise direct and immediate control over the terms and conditions of employment for a franchisee's employees (e.g., directly hiring or firing employees on a regular basis). (The NLRA provides for collective bargaining rights in the private sector. The FLSA provides for a minimum wage, overtime pay, and other standards for employment.)</p><p>Specifically, the bill provides statutory authority for a 2020 <a href=\"https://www.federalregister.gov/documents/2020/02/26/2020-03373/joint-employer-status-under-the-national-labor-relations-act\">rule </a>by the National Labor Relations Board, particularly in relation to franchisors and franchisees. Under this rule, an entity is considered a joint employer of a separate employer's employees under the NLRA only if the entity exercises substantial, direct, and immediate control over one or more essential terms or conditions of employment. <em>Essential terms or conditions of employment</em> are defined to mean wages, benefits, hours of work, hiring, discharge, discipline, supervision, and direction. (In&nbsp;2026, the board reinstated the 2020 rule as the applicable standard.)&nbsp;</p><p>The bill explicitly applies this standard to franchisors and franchisees and additionally specifies conduct that does and does not meet this standard (e.g., a franchisor setting a franchisee's operating hours does not sufficiently indicate direct and immediate control over the hours of work of a franchisee's employees). The bill also applies this standard to franchisors and franchisees under the FLSA.&nbsp;</p>",
+      "summaryFormat": "html",
+      "summary": "American Franchise Act This bill explicitly states that, for purposes of requirements under the National Labor Relations Act (NLRA) and the Fair Labor Standards Act of 1938 (FLSA), franchisors are only considered to be joint employers with their franchisees if they regularly exercise direct and immediate control over the terms and conditions of employment for a franchisee's employees (e.g., directly hiring or firing employees on a regular basis). (The NLRA provides for collective bargaining rights in the private sector. The FLSA provides for a minimum wage, overtime pay, and other standards for employment.) Specifically, the bill provides statutory authority for a 2020 rule by the National Labor Relations Board, particularly in relation to franchisors and franchisees. Under this rule, an entity is considered a joint employer of a separate employer's employees under the NLRA only if the entity exercises substantial, direct, and immediate control over one or more essential terms or conditions of employment. Essential terms or conditions of employment are defined to mean wages, benefits, hours of work, hiring, discharge, discipline, supervision, and direction. (In 2026, the board reinstated the 2020 rule as the applicable standard.) The bill explicitly applies this standard to franchisors and franchisees and additionally specifies conduct that does and does not meet this standard (e.g., a franchisor setting a franchisee's operating hours does not sufficiently indicate direct and immediate control over the hours of work of a franchisee's employees). The bill also applies this standard to franchisors and franchisees under the FLSA.",
+      "summarySource": "official",
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5267",
+      "updatedAt": "2026-12-02T21:26:27Z",
+      "introducedAt": "2025-09-10"
     }
   ]
 }
