@@ -1,8 +1,567 @@
 {
-  "generatedAt": "2026-12-03T09:50:54.823Z",
+  "generatedAt": "2026-12-04T16:42:04.907Z",
   "source": "Readable Congress change tracking",
   "mode": "changes",
   "items": [
+    {
+      "id": "evt_2026-12-04T164204907Z_119-house-2-334_vote.corrected",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-334",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass",
+      "before": {
+        "result": "Passed",
+        "yea": 382,
+        "nay": 42,
+        "present": 0,
+        "notVoting": 9,
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "On Motion to Suspend the Rules and Pass",
+        "date": "2026-12-02",
+        "associatedBillId": null
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 382,
+        "nay": 42,
+        "present": 0,
+        "notVoting": 9,
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "On Motion to Suspend the Rules and Pass",
+        "date": "2026-12-02",
+        "associatedBillId": "119-s-162"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll334.xml",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-house-2-335_vote.corrected",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-335",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Ordering the Previous Question",
+      "before": {
+        "result": "Passed",
+        "yea": 210,
+        "nay": 207,
+        "present": 0,
+        "notVoting": 16,
+        "question": "On Ordering the Previous Question",
+        "description": "On Ordering the Previous Question",
+        "date": "2026-12-02",
+        "associatedBillId": null
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 210,
+        "nay": 207,
+        "present": 0,
+        "notVoting": 16,
+        "question": "On Ordering the Previous Question",
+        "description": "On Ordering the Previous Question",
+        "date": "2026-12-02",
+        "associatedBillId": "119-hres-1679"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll335.xml",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-house-2-336_vote.corrected",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-336",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Agreeing to the Resolution",
+      "before": {
+        "result": "Passed",
+        "yea": 212,
+        "nay": 206,
+        "present": 0,
+        "notVoting": 15,
+        "question": "On Agreeing to the Resolution",
+        "description": "On Agreeing to the Resolution",
+        "date": "2026-12-02",
+        "associatedBillId": null
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 212,
+        "nay": 206,
+        "present": 0,
+        "notVoting": 15,
+        "question": "On Agreeing to the Resolution",
+        "description": "On Agreeing to the Resolution",
+        "date": "2026-12-02",
+        "associatedBillId": "119-hres-1679"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll336.xml",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-house-2-337_vote.corrected",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-337",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Passage",
+      "before": {
+        "result": "Passed",
+        "yea": 231,
+        "nay": 187,
+        "present": 0,
+        "notVoting": 15,
+        "question": "On Passage",
+        "description": "On Passage",
+        "date": "2026-12-02",
+        "associatedBillId": null
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 231,
+        "nay": 187,
+        "present": 0,
+        "notVoting": 15,
+        "question": "On Passage",
+        "description": "On Passage",
+        "date": "2026-12-02",
+        "associatedBillId": "119-hr-5267"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll337.xml",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-house-2-338_vote.corrected",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-338",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass",
+      "before": {
+        "result": "Passed",
+        "yea": 410,
+        "nay": 0,
+        "present": 0,
+        "notVoting": 23,
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "On Motion to Suspend the Rules and Pass",
+        "date": "2026-12-02",
+        "associatedBillId": null
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 410,
+        "nay": 0,
+        "present": 0,
+        "notVoting": 23,
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "On Motion to Suspend the Rules and Pass",
+        "date": "2026-12-02",
+        "associatedBillId": "119-hr-4382"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll338.xml",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-house-2-339_vote.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-339",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Passage (Passed)",
+      "after": {
+        "date": "2026-12-03",
+        "question": "On Passage",
+        "result": "Passed",
+        "yea": 237,
+        "nay": 180
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll339.xml",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11210_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11210",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11210: To prohibit the use of funds authorized to be appropriated for the Department of Defense for the restriction of the free and independent press, and for other purposes.",
+      "after": {
+        "title": "To prohibit the use of funds authorized to be appropriated for the Department of Defense for the restriction of the free and independent press, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11210",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11211_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11211",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11211: To amend title 10, United States Code, to establish and ensure the editorial independence of Stars and Stripes, and for other purposes.",
+      "after": {
+        "title": "To amend title 10, United States Code, to establish and ensure the editorial independence of Stars and Stripes, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11211",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11212_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11212",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11212: To amend title 38, United States Code, to establish a presumption that dementia and Parkinson's disease are service-connected diseases for veterans with service-connected post-traumatic stress disorder.",
+      "after": {
+        "title": "To amend title 38, United States Code, to establish a presumption that dementia and Parkinson's disease are service-connected diseases for veterans with service-connected post-traumatic stress disorder.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11212",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11213_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11213",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11213: To make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
+      "after": {
+        "title": "To make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11213",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11214_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11214",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11214: To amend the Internal Revenue Code of 1986 to clarify that gain or loss on the sale or exchange of certain coins or bullion is exempt from recognition.",
+      "after": {
+        "title": "To amend the Internal Revenue Code of 1986 to clarify that gain or loss on the sale or exchange of certain coins or bullion is exempt from recognition.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11214",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11215_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11215",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11215: To amend the Richard B. Russell National School Lunch Act to improve program requirements, and for other purposes.",
+      "after": {
+        "title": "To amend the Richard B. Russell National School Lunch Act to improve program requirements, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11215",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11216_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11216",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11216: To require the Secretary of Defense to assess the effects of artificial intelligence integration on warfighter effectiveness, skill retention, and operational readiness, and for other purposes.",
+      "after": {
+        "title": "To require the Secretary of Defense to assess the effects of artificial intelligence integration on warfighter effectiveness, skill retention, and operational readiness, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11216",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11217_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11217",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11217: Alex Gate Safety Act of 2026",
+      "after": {
+        "title": "Alex Gate Safety Act of 2026",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11217",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11218_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11218",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11218: To require an assessment with a classified annex on the drone capabilities of countries in Africa, establish counter drone strategic partnerships with countries in Africa, and authorize the establishment of counter drone centers in different regions of Africa.",
+      "after": {
+        "title": "To require an assessment with a classified annex on the drone capabilities of countries in Africa, establish counter drone strategic partnerships with countries in Africa, and authorize the establishment of counter drone centers in different regions of Africa.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11218",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11219_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11219",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11219: To support United States investment opportunities, to strengthen bilateral collaboration in addressing criminal elements operating in the Brazilian Amazon, and for other purposes.",
+      "after": {
+        "title": "To support United States investment opportunities, to strengthen bilateral collaboration in addressing criminal elements operating in the Brazilian Amazon, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11219",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11220_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11220",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11220: To amend title 5, United States Code, to specify civil remedies for failure by an agency to comply with disclosure or accounting requirements, and for other purposes.",
+      "after": {
+        "title": "To amend title 5, United States Code, to specify civil remedies for failure by an agency to comply with disclosure or accounting requirements, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11220",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11221_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11221",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11221: Federal Law Enforcement Information Sharing Act",
+      "after": {
+        "title": "Federal Law Enforcement Information Sharing Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11221",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11222_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11222",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11222: To direct the Secretary of the Interior to conduct a study to assess the suitability and feasibility of designating certain areas within the central region of Kentucky as the Bluegrass National Heritage Area.",
+      "after": {
+        "title": "To direct the Secretary of the Interior to conduct a study to assess the suitability and feasibility of designating certain areas within the central region of Kentucky as the Bluegrass National Heritage Area.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11222",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11223_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11223",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11223: To promote innovation in financial services, and for other purposes.",
+      "after": {
+        "title": "To promote innovation in financial services, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11223",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11224_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11224",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11224: To establish an independent entity within the Department of Housing and Urban Development to acquire and maintain distressed real estate to stabilize communities and increase the supply of affordable housing, and for other purposes.",
+      "after": {
+        "title": "To establish an independent entity within the Department of Housing and Urban Development to acquire and maintain distressed real estate to stabilize communities and increase the supply of affordable housing, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11224",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11225_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11225",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11225: To amend title 18, United States Code, to prohibit unlawful access to information collected by automated license plate readers.",
+      "after": {
+        "title": "To amend title 18, United States Code, to prohibit unlawful access to information collected by automated license plate readers.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11225",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11226_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11226",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11226: To improve the provision of dialysis care by the Department of Veterans Affairs, and for other purposes.",
+      "after": {
+        "title": "To improve the provision of dialysis care by the Department of Veterans Affairs, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11226",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11227_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11227",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11227: To direct the Secretary of Health and Human Services to establish a program under which the Secretary will award, on a competitive basis, grants to community health centers to carry out activities relating to clinical trials, and for other purposes.",
+      "after": {
+        "title": "To direct the Secretary of Health and Human Services to establish a program under which the Secretary will award, on a competitive basis, grants to community health centers to carry out activities relating to clinical trials, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11227",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11228_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11228",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11228: To require the Secretary of Defense to submit a report to Congress on workforce shortages among aviation maintenance technicians supporting military aircraft and maintenance.",
+      "after": {
+        "title": "To require the Secretary of Defense to submit a report to Congress on workforce shortages among aviation maintenance technicians supporting military aircraft and maintenance.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11228",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11229_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11229",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11229: To direct the Secretary of Defense to conduct an assessment of applications of noninvasive focused ultrasound technologies.",
+      "after": {
+        "title": "To direct the Secretary of Defense to conduct an assessment of applications of noninvasive focused ultrasound technologies.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11229",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11230_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11230",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11230: To direct the Secretary of Defense to conduct a study on the feasibility and effectiveness of the use of routine neuroimaging modalities in the diagnosis, treatment, and prevention of brain injury among members of the Armed Forces due to one or more blast pressure exposures during combat and training.",
+      "after": {
+        "title": "To direct the Secretary of Defense to conduct a study on the feasibility and effectiveness of the use of routine neuroimaging modalities in the diagnosis, treatment, and prevention of brain injury among members of the Armed Forces due to one or more blast pressure exposures during combat and training.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11230",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11231_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11231",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11231: Child Care for Troops Act of 2026",
+      "after": {
+        "title": "Child Care for Troops Act of 2026",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11231",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11232_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11232",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11232: To prohibit group health plans, health insurance issuers offering group or individual health insurance coverage, State plans under title XIX of the Social Security Act, State child health plans under title XXI of such Act, and the TRICARE program from applying a deductible to outpatient pediatric services.",
+      "after": {
+        "title": "To prohibit group health plans, health insurance issuers offering group or individual health insurance coverage, State plans under title XIX of the Social Security Act, State child health plans under title XXI of such Act, and the TRICARE program from applying a deductible to outpatient pediatric services.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11232",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11233_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11233",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11233: To direct the Secretary of Defense to establish a demonstration and prototyping program for qualification of organic industrial base as alternate source for manufacture of casts and forged components for legacy aircraft, and for other purposes.",
+      "after": {
+        "title": "To direct the Secretary of Defense to establish a demonstration and prototyping program for qualification of organic industrial base as alternate source for manufacture of casts and forged components for legacy aircraft, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11233",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_119-hr-11234_bill.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11234",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11234: To require the Secretary of State to develop a plan to achieve the information technology workforce recruitment and retention goals of the Department of State and to restore the Department's information technology workforce, and for other purposes.",
+      "after": {
+        "title": "To require the Secretary of State to develop a plan to achieve the information technology workforce recruitment and retention goals of the Department of State and to restore the Department's information technology workforce, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11234",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_H001052_member.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "member",
+      "entityId": "H001052",
+      "changeType": "member.added",
+      "summary": "Started tracking Andy Harris",
+      "after": {
+        "name": "Andy Harris",
+        "party": "R",
+        "chamber": "House",
+        "state": "MD"
+      },
+      "officialUrl": "https://harris.house.gov/",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
+    {
+      "id": "evt_2026-12-04T164204907Z_H001085_member.added",
+      "observedAt": "2026-12-04T16:42:04.907Z",
+      "entityType": "member",
+      "entityId": "H001085",
+      "changeType": "member.added",
+      "summary": "Started tracking Chrissy Houlahan",
+      "after": {
+        "name": "Chrissy Houlahan",
+        "party": "D",
+        "chamber": "House",
+        "state": "PA"
+      },
+      "officialUrl": "https://houlahan.house.gov/",
+      "syncId": "2026-12-04T16:42:04.907Z"
+    },
     {
       "id": "evt_2026-12-03T095054823Z_119-house-2-328_vote.corrected",
       "observedAt": "2026-12-03T09:50:54.823Z",
@@ -1152,522 +1711,6 @@
         "status": "introduced"
       },
       "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1669",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-2332_bill.added",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-2332",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-2332: SHARE Act of 2026",
-      "after": {
-        "title": "SHARE Act of 2026",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2332",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-3100_bill.action_added_1f66d96f19f52690",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-3100",
-      "changeType": "bill.action_added",
-      "summary": "New action: DEBATE - The House proceeded with forty minutes of debate on H.R. 3100.",
-      "after": {
-        "date": "2026-11-30",
-        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 3100.",
-        "chamber": "House",
-        "actionCode": "H8D000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-3100_bill.action_added_3a34d67abe5bdd40",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-3100",
-      "changeType": "bill.action_added",
-      "summary": "New action: Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329).",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329).",
-        "chamber": "House",
-        "actionCode": "8000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-3100_bill.action_added_80f0e905e55bbf06",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-3100",
-      "changeType": "bill.action_added",
-      "summary": "New action: Considered as unfinished business. (consideration: CR H6365-6366)",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Considered as unfinished business. (consideration: CR H6365-6366)",
-        "chamber": "House",
-        "actionCode": "H30000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-3100_bill.action_added_bfb0116465362aa2",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-3100",
-      "changeType": "bill.action_added",
-      "summary": "New action: Considered under suspension of the rules. (consideration: CR H6361-6362)",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Considered under suspension of the rules. (consideration: CR H6361-6362)",
-        "chamber": "House",
-        "actionCode": "H30000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-3100_bill.action_added_ce106b1d1310bd13",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-3100",
-      "changeType": "bill.action_added",
-      "summary": "New action: At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
-      "after": {
-        "date": "2026-11-30",
-        "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
-        "chamber": "House",
-        "actionCode": "H37220"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-3100_bill.action_added_d78e777ba4a329c3",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-3100",
-      "changeType": "bill.action_added",
-      "summary": "New action: Motion to reconsider laid on the table Agreed to without objection.",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "chamber": "House",
-        "actionCode": "H38310"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-3100_bill.action_added_e661361c4373421c",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-3100",
-      "changeType": "bill.action_added",
-      "summary": "New action: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329). (text: CR H6361)",
-      "after": {
-        "date": "2026-11-30",
-        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329). (text: CR H6361)",
-        "chamber": "House",
-        "actionCode": "H37300"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-3100_bill.action_added_efad6bbee5f98e54",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-3100",
-      "changeType": "bill.action_added",
-      "summary": "New action: Mr. Fry moved to suspend the rules and pass the bill, as amended.",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Mr. Fry moved to suspend the rules and pass the bill, as amended.",
-        "chamber": "House",
-        "actionCode": "H30300"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-4624_bill.action_added_01ede2c7491b4a03",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-4624",
-      "changeType": "bill.action_added",
-      "summary": "New action: DEBATE - The House proceeded with 40 minutes of debate on the motion to suspend the rules and agree to the Senate amendment to H.R. 4624.",
-      "after": {
-        "date": "2026-11-30",
-        "text": "DEBATE - The House proceeded with 40 minutes of debate on the motion to suspend the rules and agree to the Senate amendment to H.R. 4624.",
-        "chamber": "House",
-        "actionCode": "H8D000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4624",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-4624_bill.action_added_33577e240be2ccad",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-4624",
-      "changeType": "bill.action_added",
-      "summary": "New action: Mr. Walberg moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H6353-6359)",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Mr. Walberg moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H6353-6359)",
-        "chamber": "House",
-        "actionCode": "H40140"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4624",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-4624_bill.action_added_367e1851d60f2544",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-4624",
-      "changeType": "bill.action_added",
-      "summary": "New action: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6353-6356)",
-      "after": {
-        "date": "2026-11-30",
-        "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6353-6356)",
-        "chamber": "House",
-        "actionCode": "H41610"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4624",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-4624_bill.action_added_79101041a96716d5",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-4624",
-      "changeType": "bill.action_added",
-      "summary": "New action: Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
-        "chamber": "House",
-        "actionCode": "19500"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4624",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hr-4624_bill.action_added_798e34feff22fba4",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hr-4624",
-      "changeType": "bill.action_added",
-      "summary": "New action: Motion to reconsider laid on the table Agreed to without objection.",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "chamber": "House",
-        "actionCode": "H41931"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4624",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hres-1676_bill.added",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hres-1676",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hres-1676: Supporting the designation of November 2026 as \"National Homeless Children and Youth Awareness Month\".",
-      "after": {
-        "title": "Supporting the designation of November 2026 as \"National Homeless Children and Youth Awareness Month\".",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1676",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-hres-1677_bill.added",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-hres-1677",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hres-1677: Supporting the goals and ideals of \"Eye Donation Month\".",
-      "after": {
-        "title": "Supporting the goals and ideals of \"Eye Donation Month\".",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1677",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-1157_bill.added",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-1157",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-1157: Women and Lung Cancer Research and Preventive Services Act of 2025",
-      "after": {
-        "title": "Women and Lung Cancer Research and Preventive Services Act of 2025",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1157",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-3296_bill.action_added_0055820af1c39855",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-3296",
-      "changeType": "bill.action_added",
-      "summary": "New action: Received in the House.",
-      "after": {
-        "date": "2026-11-17",
-        "text": "Received in the House.",
-        "chamber": "Senate",
-        "actionCode": "H14000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-3296_bill.action_added_0fd6279eaf049136",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-3296",
-      "changeType": "bill.action_added",
-      "summary": "New action: DEBATE - The House proceeded with forty minutes of debate on S. 3296.",
-      "after": {
-        "date": "2026-11-30",
-        "text": "DEBATE - The House proceeded with forty minutes of debate on S. 3296.",
-        "chamber": "Senate",
-        "actionCode": "H8D000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-3296_bill.action_added_132ec6f4cdff1595",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-3296",
-      "changeType": "bill.action_added",
-      "summary": "New action: Considered under suspension of the rules. (consideration: CR H6351-6353)",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Considered under suspension of the rules. (consideration: CR H6351-6353)",
-        "chamber": "Senate",
-        "actionCode": "H30000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-3296_bill.action_added_167843505ad1cd39",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-3296",
-      "changeType": "bill.action_added",
-      "summary": "New action: Mr. Walberg moved to suspend the rules and pass the bill.",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Mr. Walberg moved to suspend the rules and pass the bill.",
-        "chamber": "Senate",
-        "actionCode": "H30300"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-3296_bill.action_added_84afff4f30d934ec",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-3296",
-      "changeType": "bill.action_added",
-      "summary": "New action: Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
-        "chamber": "Senate",
-        "actionCode": "8000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-3296_bill.action_added_8f0710e1a14daa7f",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-3296",
-      "changeType": "bill.action_added",
-      "summary": "New action: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6351)",
-      "after": {
-        "date": "2026-11-30",
-        "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6351)",
-        "chamber": "Senate",
-        "actionCode": "H37300"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-3296_bill.action_added_9e8c3252ba4cc1ac",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-3296",
-      "changeType": "bill.action_added",
-      "summary": "New action: Message on Senate action sent to the House.",
-      "after": {
-        "date": "2026-11-17",
-        "text": "Message on Senate action sent to the House.",
-        "chamber": "Senate",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-3296_bill.action_added_d07af86ac6ab1209",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-3296",
-      "changeType": "bill.action_added",
-      "summary": "New action: Held at the desk.",
-      "after": {
-        "date": "2026-11-17",
-        "text": "Held at the desk.",
-        "chamber": "Senate",
-        "actionCode": "H15000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-3296_bill.action_added_d78e777ba4a329c3",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-3296",
-      "changeType": "bill.action_added",
-      "summary": "New action: Motion to reconsider laid on the table Agreed to without objection.",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "chamber": "Senate",
-        "actionCode": "H38310"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-3296_bill.status_changed",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-3296",
-      "changeType": "bill.status_changed",
-      "summary": "Status changed from passedSenate to introduced",
-      "before": {
-        "status": "passedSenate"
-      },
-      "after": {
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-3296_bill.summary_changed",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-3296",
-      "changeType": "bill.summary_changed",
-      "summary": "Official summary added",
-      "before": {
-        "summary": null,
-        "summaryFormat": null
-      },
-      "after": {
-        "summary": "Improving Access to Workers' Compensation for Injured Federal Workers Act of 2025 This bill expands the role of nurse practitioners and physician assistants in providing services to injured federal workers under the federal workers' compensation program. Specifically, under the program, nurse practitioners and physician assistants acting within the scope of their practice may (1) prescribe or recommend treatment for injured federal workers; (2) certify the nature of an injury and probable extent of disability; (3) provide prescribed treatment for injured federal workers; and (4) participate, with a physician designated by the Department of Labor, in a mandatory workers' compensation examination of an injured worker. In general, only physicians may fulfill these roles under current law.",
-        "summaryFormat": "html"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3296",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-4394_bill.added",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-4394",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-4394: Promoting Police Leadership Act",
-      "after": {
-        "title": "Promoting Police Leadership Act",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4394",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-4573_bill.added",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-4573",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-4573: Regional Great Lakes Partnership Act of 2026",
-      "after": {
-        "title": "Regional Great Lakes Partnership Act of 2026",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4573",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-4631_bill.added",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-4631",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-4631: Expanding Whistleblower Protections for Contractors Act of 2026",
-      "after": {
-        "title": "Expanding Whistleblower Protections for Contractors Act of 2026",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4631",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-4850_bill.action_added_044ff3a11a5f9952",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-4850",
-      "changeType": "bill.action_added",
-      "summary": "New action: Considered under suspension of the rules. (consideration: CR H6362-6363; text: CR H6362)",
-      "after": {
-        "date": "2026-11-30",
-        "text": "Considered under suspension of the rules. (consideration: CR H6362-6363; text: CR H6362)",
-        "chamber": "Senate",
-        "actionCode": "H30000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4850",
-      "syncId": "2026-12-02T05:25:18.956Z"
-    },
-    {
-      "id": "evt_2026-12-02T052518956Z_119-s-4850_bill.action_added_19a81cbe61a3f44c",
-      "observedAt": "2026-12-02T05:25:18.956Z",
-      "entityType": "bill",
-      "entityId": "119-s-4850",
-      "changeType": "bill.action_added",
-      "summary": "New action: DEBATE - The House proceeded with forty minutes of debate on S. 4850.",
-      "after": {
-        "date": "2026-11-30",
-        "text": "DEBATE - The House proceeded with forty minutes of debate on S. 4850.",
-        "chamber": "Senate",
-        "actionCode": "H8D000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4850",
       "syncId": "2026-12-02T05:25:18.956Z"
     }
   ]
