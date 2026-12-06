@@ -1,8 +1,22 @@
 {
-  "generatedAt": "2026-12-05T16:50:28.086Z",
+  "generatedAt": "2026-12-06T16:57:11.854Z",
   "source": "Readable Congress change tracking",
   "mode": "changes",
   "items": [
+    {
+      "id": "evt_2026-12-06T165711854Z_119-s-3929_bill.added",
+      "observedAt": "2026-12-06T16:57:11.854Z",
+      "entityType": "bill",
+      "entityId": "119-s-3929",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-3929: Air Traffic Situational Awareness Enhancement Act",
+      "after": {
+        "title": "Air Traffic Situational Awareness Enhancement Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3929",
+      "syncId": "2026-12-06T16:57:11.854Z"
+    },
     {
       "id": "evt_2026-12-05T165028086Z_119-hjres-223_bill.added",
       "observedAt": "2026-12-05T16:50:28.086Z",
@@ -1655,22 +1669,6 @@
       "after": {
         "date": "2026-12-01",
         "text": "The committee substitute withdrawn by Unanimous Consent.",
-        "chamber": "Senate",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4600",
-      "syncId": "2026-12-03T09:50:54.823Z"
-    },
-    {
-      "id": "evt_2026-12-03T095054823Z_119-s-4600_bill.action_added_c5d6a5fc91a68bf6",
-      "observedAt": "2026-12-03T09:50:54.823Z",
-      "entityType": "bill",
-      "entityId": "119-s-4600",
-      "changeType": "bill.action_added",
-      "summary": "New action: Measure laid before Senate by unanimous consent. (consideration: CR S5896-5897)",
-      "after": {
-        "date": "2026-12-01",
-        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S5896-5897)",
         "chamber": "Senate",
         "actionCode": null
       },
