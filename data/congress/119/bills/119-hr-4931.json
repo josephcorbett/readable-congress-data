@@ -4,7 +4,7 @@
   "billNumber": 4931,
   "congress": 119,
   "title": "National Park System Long-Term Lease Investment Act",
-  "status": "introduced",
+  "status": "passedSenate",
   "chamber": "House",
   "policyArea": "Public Lands and Natural Resources",
   "sponsor": {
@@ -17,14 +17,30 @@
   },
   "cosponsorCount": 0,
   "latestAction": {
-    "date": "2026-09-15",
-    "text": "Received in the Senate.",
+    "date": "2026-12-07",
+    "text": "Passed Senate with an amendment by Unanimous Consent.",
     "chamber": "House"
   },
   "actions": [
     {
+      "date": "2026-12-07",
+      "text": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6015-6016)",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "chamber": "House",
+      "actionCode": "17000"
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6015-6016)",
+      "chamber": "House"
+    },
+    {
       "date": "2026-09-15",
-      "text": "Received in the Senate.",
+      "text": "Received in the Senate, read twice.",
       "chamber": "House"
     },
     {
@@ -35,7 +51,7 @@
     },
     {
       "date": "2026-09-14",
-      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5562)",
       "chamber": "House",
       "actionCode": "H37300"
     },
@@ -53,7 +69,7 @@
     },
     {
       "date": "2026-09-14",
-      "text": "Considered under suspension of the rules.",
+      "text": "Considered under suspension of the rules. (consideration: CR H5562-5563)",
       "chamber": "House",
       "actionCode": "H30000"
     },
@@ -132,6 +148,11 @@
   ],
   "textVersions": [
     {
+      "type": "Engrossed Amendment Senate",
+      "date": "2026-12-07",
+      "url": "https://www.congress.gov/119/bills/hr4931/BILLS-119hr4931eas.htm"
+    },
+    {
       "type": "Engrossed in House",
       "date": "2026-09-14",
       "url": "https://www.congress.gov/119/bills/hr4931/BILLS-119hr4931eh.htm"
@@ -152,6 +173,6 @@
   "summary": "National Park System Long-Term Lease Investment Act This bill allows the National Park Service (NPS) to extend long-term leases of federal property within the national parks without complying with competitive bidding requirements if the lessee entered into the lease no less than five years before the date on which the extension takes effect and is in compliance with the terms and conditions of the lease, and the NPS determines that extending the lease is in the best interests of the administration of the applicable NPS unit.",
   "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4931",
-  "updatedAt": "2026-09-16T12:33:34Z",
+  "updatedAt": "2026-12-08T16:18:31Z",
   "introducedAt": "2025-08-08"
 }
