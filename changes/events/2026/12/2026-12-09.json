@@ -1,0 +1,504 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T23:06:46.667Z",
+  "items": [
+    {
+      "id": "evt_2026-12-09T230646667Z_119-house-2-333_vote.corrected",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-333",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass, as Amended",
+      "before": {
+        "result": "Passed",
+        "yea": 419,
+        "nay": 4,
+        "present": 0,
+        "notVoting": 10,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "Epstein Files Transparency Act II (HR 185)",
+        "date": "2026-12-01",
+        "associatedBillId": "119-hr-185"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 419,
+        "nay": 4,
+        "present": 0,
+        "notVoting": 10,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "On Motion to Suspend the Rules and Pass, as Amended",
+        "date": "2026-12-01",
+        "associatedBillId": "119-hr-185"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll333.xml",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-house-2-340_vote.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-340",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Suspend the Rules and Pass (Passed)",
+      "after": {
+        "date": "2026-12-08",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "result": "Passed",
+        "yea": 392,
+        "nay": 8
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll340.xml",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-house-2-341_vote.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-341",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Suspend the Rules and Pass (Passed)",
+      "after": {
+        "date": "2026-12-08",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "result": "Passed",
+        "yea": 379,
+        "nay": 23
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll341.xml",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-house-2-342_vote.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-342",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Suspend the Rules and Pass (Passed)",
+      "after": {
+        "date": "2026-12-09",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "result": "Passed",
+        "yea": 390,
+        "nay": 31
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll342.xml",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-house-2-343_vote.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-343",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Suspend the Rules and Agree (Passed)",
+      "after": {
+        "date": "2026-12-09",
+        "question": "On Motion to Suspend the Rules and Agree",
+        "result": "Passed",
+        "yea": 344,
+        "nay": 74
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll343.xml",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-10443_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-10443",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-10443: American Procurement Improvement Act of 2026",
+      "after": {
+        "title": "American Procurement Improvement Act of 2026",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10443",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-11245_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11245",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11245: Foreign Intelligence Accountability Act",
+      "after": {
+        "title": "Foreign Intelligence Accountability Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-5773_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-5773",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-5773: To designate the facility of the United States Postal Service at 1300 East Northwest Highway in Palatine, Illinois, as the \"Bernie Bluestein Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service at 1300 East Northwest Highway in Palatine, Illinois, as the \"Bernie Bluestein Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5773",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-5831_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-5831",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-5831: To designate the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the \"Master Sergeant Melvin O. Handrich Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the \"Master Sergeant Melvin O. Handrich Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5831",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6020_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6020",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6020: To designate the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the \"Staff Sergeant Jose Dueñez Jr. Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the \"Staff Sergeant Jose Dueñez Jr. Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6020",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6099_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6099",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6099: To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6099",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6247_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6247",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6247: To designate the facility of the United States Postal Service located at 13355 North Lon Adams Road in Marana, Arizona, as the \"Mayor Ed Honea Memorial Post Office\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 13355 North Lon Adams Road in Marana, Arizona, as the \"Mayor Ed Honea Memorial Post Office\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6247",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6310_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6310",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6310: To designate the facility of the United States Postal Service located at 3570 Olney Laytonsville Road in Olney, Maryland, as the \"Edward L. Ramsey Olney Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 3570 Olney Laytonsville Road in Olney, Maryland, as the \"Edward L. Ramsey Olney Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6310",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6317_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6317",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6317: To designate the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the \"Patricia Paige Post Office\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the \"Patricia Paige Post Office\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6317",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6332_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6332",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6332: To designate the facility of the United States Postal Service located at 10660 Page Avenue in Fairfax, Virginia, as the \"Congressman Gerald E. Connolly Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 10660 Page Avenue in Fairfax, Virginia, as the \"Congressman Gerald E. Connolly Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6332",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6685_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6685",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6685: To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
+      "after": {
+        "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6685",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6808_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6808",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6808: To designate the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the \"Pharmacist’s Mate First Class John Harlan Willis Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the \"Pharmacist’s Mate First Class John Harlan Willis Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6808",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6869_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6869",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6869: To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
+      "after": {
+        "title": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6869",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6995_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6995",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6995: To designate the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the \"Jeremy Malone Post Office\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the \"Jeremy Malone Post Office\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6995",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-7809_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-7809",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-7809: To designate the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7809",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-8225_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8225",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8225: To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8225",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-8326_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8326",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8326: To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8326",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-8359_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8359",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8359: To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+      "after": {
+        "title": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8359",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-8419_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8419",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8419: To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8419",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-8945_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8945",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8945: To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8945",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-8999_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8999",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8999: To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8999",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-9026_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9026",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-9026: To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9026",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-9489_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9489",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-9489: GRACE for Military Survivors Act",
+      "after": {
+        "title": "GRACE for Military Survivors Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9489",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-s-5867_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-s-5867",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-5867: A bill to amend title 18, United States Code, to provide for transportation and subsistence for criminal justice defendants, and for other purposes.",
+      "after": {
+        "title": "A bill to amend title 18, United States Code, to provide for transportation and subsistence for criminal justice defendants, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5867",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-s-5868_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-s-5868",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-5868: A bill to amend the First Step Act of 2018 to permit defendants convicted of certain offenses to be eligible for reduced sentences, and for other purposes.",
+      "after": {
+        "title": "A bill to amend the First Step Act of 2018 to permit defendants convicted of certain offenses to be eligible for reduced sentences, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5868",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_C001087_member.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "member",
+      "entityId": "C001087",
+      "changeType": "member.added",
+      "summary": "Started tracking Eric A. \"Rick\" Crawford",
+      "after": {
+        "name": "Eric A. \"Rick\" Crawford",
+        "party": "R",
+        "chamber": "House",
+        "state": "AR"
+      },
+      "officialUrl": "https://crawford.house.gov/",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_M001217_member.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "member",
+      "entityId": "M001217",
+      "changeType": "member.added",
+      "summary": "Started tracking Jared Moskowitz",
+      "after": {
+        "name": "Jared Moskowitz",
+        "party": "D",
+        "chamber": "House",
+        "state": "FL"
+      },
+      "officialUrl": "https://moskowitz.house.gov",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_W000812_member.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "member",
+      "entityId": "W000812",
+      "changeType": "member.added",
+      "summary": "Started tracking Ann Wagner",
+      "after": {
+        "name": "Ann Wagner",
+        "party": "R",
+        "chamber": "House",
+        "state": "MO"
+      },
+      "officialUrl": "https://wagner.house.gov",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    }
+  ]
+}

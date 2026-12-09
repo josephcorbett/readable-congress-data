@@ -1,8 +1,506 @@
 {
-  "generatedAt": "2026-12-08T20:05:09.487Z",
+  "generatedAt": "2026-12-09T23:06:46.667Z",
   "source": "Readable Congress change tracking",
   "mode": "changes",
   "items": [
+    {
+      "id": "evt_2026-12-09T230646667Z_119-house-2-333_vote.corrected",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-333",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass, as Amended",
+      "before": {
+        "result": "Passed",
+        "yea": 419,
+        "nay": 4,
+        "present": 0,
+        "notVoting": 10,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "Epstein Files Transparency Act II (HR 185)",
+        "date": "2026-12-01",
+        "associatedBillId": "119-hr-185"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 419,
+        "nay": 4,
+        "present": 0,
+        "notVoting": 10,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "On Motion to Suspend the Rules and Pass, as Amended",
+        "date": "2026-12-01",
+        "associatedBillId": "119-hr-185"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll333.xml",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-house-2-340_vote.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-340",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Suspend the Rules and Pass (Passed)",
+      "after": {
+        "date": "2026-12-08",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "result": "Passed",
+        "yea": 392,
+        "nay": 8
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll340.xml",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-house-2-341_vote.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-341",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Suspend the Rules and Pass (Passed)",
+      "after": {
+        "date": "2026-12-08",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "result": "Passed",
+        "yea": 379,
+        "nay": 23
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll341.xml",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-house-2-342_vote.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-342",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Suspend the Rules and Pass (Passed)",
+      "after": {
+        "date": "2026-12-09",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "result": "Passed",
+        "yea": 390,
+        "nay": 31
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll342.xml",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-house-2-343_vote.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-343",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Suspend the Rules and Agree (Passed)",
+      "after": {
+        "date": "2026-12-09",
+        "question": "On Motion to Suspend the Rules and Agree",
+        "result": "Passed",
+        "yea": 344,
+        "nay": 74
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll343.xml",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-10443_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-10443",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-10443: American Procurement Improvement Act of 2026",
+      "after": {
+        "title": "American Procurement Improvement Act of 2026",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10443",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-11245_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11245",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11245: Foreign Intelligence Accountability Act",
+      "after": {
+        "title": "Foreign Intelligence Accountability Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-5773_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-5773",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-5773: To designate the facility of the United States Postal Service at 1300 East Northwest Highway in Palatine, Illinois, as the \"Bernie Bluestein Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service at 1300 East Northwest Highway in Palatine, Illinois, as the \"Bernie Bluestein Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5773",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-5831_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-5831",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-5831: To designate the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the \"Master Sergeant Melvin O. Handrich Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the \"Master Sergeant Melvin O. Handrich Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5831",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6020_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6020",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6020: To designate the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the \"Staff Sergeant Jose Dueñez Jr. Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the \"Staff Sergeant Jose Dueñez Jr. Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6020",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6099_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6099",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6099: To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6099",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6247_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6247",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6247: To designate the facility of the United States Postal Service located at 13355 North Lon Adams Road in Marana, Arizona, as the \"Mayor Ed Honea Memorial Post Office\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 13355 North Lon Adams Road in Marana, Arizona, as the \"Mayor Ed Honea Memorial Post Office\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6247",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6310_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6310",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6310: To designate the facility of the United States Postal Service located at 3570 Olney Laytonsville Road in Olney, Maryland, as the \"Edward L. Ramsey Olney Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 3570 Olney Laytonsville Road in Olney, Maryland, as the \"Edward L. Ramsey Olney Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6310",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6317_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6317",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6317: To designate the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the \"Patricia Paige Post Office\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the \"Patricia Paige Post Office\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6317",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6332_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6332",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6332: To designate the facility of the United States Postal Service located at 10660 Page Avenue in Fairfax, Virginia, as the \"Congressman Gerald E. Connolly Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 10660 Page Avenue in Fairfax, Virginia, as the \"Congressman Gerald E. Connolly Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6332",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6685_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6685",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6685: To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
+      "after": {
+        "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6685",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6808_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6808",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6808: To designate the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the \"Pharmacist’s Mate First Class John Harlan Willis Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the \"Pharmacist’s Mate First Class John Harlan Willis Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6808",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6869_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6869",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6869: To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
+      "after": {
+        "title": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6869",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-6995_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6995",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6995: To designate the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the \"Jeremy Malone Post Office\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the \"Jeremy Malone Post Office\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6995",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-7809_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-7809",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-7809: To designate the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7809",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-8225_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8225",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8225: To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8225",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-8326_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8326",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8326: To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8326",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-8359_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8359",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8359: To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+      "after": {
+        "title": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8359",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-8419_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8419",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8419: To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8419",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-8945_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8945",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8945: To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8945",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-8999_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8999",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8999: To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8999",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-9026_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9026",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-9026: To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
+      "after": {
+        "title": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9026",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-hr-9489_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9489",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-9489: GRACE for Military Survivors Act",
+      "after": {
+        "title": "GRACE for Military Survivors Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9489",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-s-5867_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-s-5867",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-5867: A bill to amend title 18, United States Code, to provide for transportation and subsistence for criminal justice defendants, and for other purposes.",
+      "after": {
+        "title": "A bill to amend title 18, United States Code, to provide for transportation and subsistence for criminal justice defendants, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5867",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_119-s-5868_bill.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "bill",
+      "entityId": "119-s-5868",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-5868: A bill to amend the First Step Act of 2018 to permit defendants convicted of certain offenses to be eligible for reduced sentences, and for other purposes.",
+      "after": {
+        "title": "A bill to amend the First Step Act of 2018 to permit defendants convicted of certain offenses to be eligible for reduced sentences, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5868",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_C001087_member.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "member",
+      "entityId": "C001087",
+      "changeType": "member.added",
+      "summary": "Started tracking Eric A. \"Rick\" Crawford",
+      "after": {
+        "name": "Eric A. \"Rick\" Crawford",
+        "party": "R",
+        "chamber": "House",
+        "state": "AR"
+      },
+      "officialUrl": "https://crawford.house.gov/",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_M001217_member.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "member",
+      "entityId": "M001217",
+      "changeType": "member.added",
+      "summary": "Started tracking Jared Moskowitz",
+      "after": {
+        "name": "Jared Moskowitz",
+        "party": "D",
+        "chamber": "House",
+        "state": "FL"
+      },
+      "officialUrl": "https://moskowitz.house.gov",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
+    {
+      "id": "evt_2026-12-09T230646667Z_W000812_member.added",
+      "observedAt": "2026-12-09T23:06:46.667Z",
+      "entityType": "member",
+      "entityId": "W000812",
+      "changeType": "member.added",
+      "summary": "Started tracking Ann Wagner",
+      "after": {
+        "name": "Ann Wagner",
+        "party": "R",
+        "chamber": "House",
+        "state": "MO"
+      },
+      "officialUrl": "https://wagner.house.gov",
+      "syncId": "2026-12-09T23:06:46.667Z"
+    },
     {
       "id": "evt_2026-12-08T200509487Z_119-house-2-333_vote.corrected",
       "observedAt": "2026-12-08T20:05:09.487Z",
@@ -1056,558 +1554,6 @@
       },
       "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5840",
       "syncId": "2026-12-07T21:27:05.712Z"
-    },
-    {
-      "id": "evt_2026-12-07T212705712Z_119-s-5841_bill.added",
-      "observedAt": "2026-12-07T21:27:05.712Z",
-      "entityType": "bill",
-      "entityId": "119-s-5841",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-5841: A bill to establish a new position of Senior Biotechnology Official within the Department of State to enhance United States leadership in global biotechnology challenges by leading United States efforts in biotechnology diplomacy, security, and innovation, and for other purposes.",
-      "after": {
-        "title": "A bill to establish a new position of Senior Biotechnology Official within the Department of State to enhance United States leadership in global biotechnology challenges by leading United States efforts in biotechnology diplomacy, security, and innovation, and for other purposes.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5841",
-      "syncId": "2026-12-07T21:27:05.712Z"
-    },
-    {
-      "id": "evt_2026-12-07T212705712Z_119-s-791_bill.added",
-      "observedAt": "2026-12-07T21:27:05.712Z",
-      "entityType": "bill",
-      "entityId": "119-s-791",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-791: Justice Thurgood Marshall School Affiliated Area Establishment Act of 2026",
-      "after": {
-        "title": "Justice Thurgood Marshall School Affiliated Area Establishment Act of 2026",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/791",
-      "syncId": "2026-12-07T21:27:05.712Z"
-    },
-    {
-      "id": "evt_2026-12-07T212705712Z_N000190_member.added",
-      "observedAt": "2026-12-07T21:27:05.712Z",
-      "entityType": "member",
-      "entityId": "N000190",
-      "changeType": "member.added",
-      "summary": "Started tracking Ralph Norman",
-      "after": {
-        "name": "Ralph Norman",
-        "party": "R",
-        "chamber": "House",
-        "state": "SC"
-      },
-      "officialUrl": "https://norman.house.gov",
-      "syncId": "2026-12-07T21:27:05.712Z"
-    },
-    {
-      "id": "evt_2026-12-06T165711854Z_119-s-3929_bill.added",
-      "observedAt": "2026-12-06T16:57:11.854Z",
-      "entityType": "bill",
-      "entityId": "119-s-3929",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-3929: Air Traffic Situational Awareness Enhancement Act",
-      "after": {
-        "title": "Air Traffic Situational Awareness Enhancement Act",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3929",
-      "syncId": "2026-12-06T16:57:11.854Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hjres-223_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-223",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hjres-223: Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-      "after": {
-        "title": "Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/223",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hjres-224_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-224",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hjres-224: Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-      "after": {
-        "title": "Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/224",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hjres-225_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-225",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hjres-225: Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-      "after": {
-        "title": "Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/225",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hjres-226_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-226",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hjres-226: Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-      "after": {
-        "title": "Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/226",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hjres-227_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-227",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hjres-227: Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
-      "after": {
-        "title": "Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/227",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hjres-228_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hjres-228: Providing for the reappointment of Denise O'Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
-      "after": {
-        "title": "Providing for the reappointment of Denise O'Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-house-2-333_vote.corrected",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "vote",
-      "entityId": "119-house-2-333",
-      "changeType": "vote.corrected",
-      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass, as Amended",
-      "before": {
-        "result": "Passed",
-        "yea": 419,
-        "nay": 4,
-        "present": 0,
-        "notVoting": 10,
-        "question": "On Motion to Suspend the Rules and Pass, as Amended",
-        "description": "On Motion to Suspend the Rules and Pass, as Amended",
-        "date": "2026-12-01",
-        "associatedBillId": "119-hr-185"
-      },
-      "after": {
-        "result": "Passed",
-        "yea": 419,
-        "nay": 4,
-        "present": 0,
-        "notVoting": 10,
-        "question": "On Motion to Suspend the Rules and Pass, as Amended",
-        "description": "Epstein Files Transparency Act II (HR 185)",
-        "date": "2026-12-01",
-        "associatedBillId": "119-hr-185"
-      },
-      "officialUrl": "https://clerk.house.gov/evs/2026/roll333.xml",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11226_bill.title_changed",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11226",
-      "changeType": "bill.title_changed",
-      "summary": "Title updated",
-      "before": {
-        "title": "To improve the provision of dialysis care by the Department of Veterans Affairs, and for other purposes."
-      },
-      "after": {
-        "title": "KiND Care at VA Act"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11226",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11227_bill.title_changed",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11227",
-      "changeType": "bill.title_changed",
-      "summary": "Title updated",
-      "before": {
-        "title": "To direct the Secretary of Health and Human Services to establish a program under which the Secretary will award, on a competitive basis, grants to community health centers to carry out activities relating to clinical trials, and for other purposes."
-      },
-      "after": {
-        "title": "Community Health Center Clinical Trial Grant Program Act"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11227",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11228_bill.title_changed",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11228",
-      "changeType": "bill.title_changed",
-      "summary": "Title updated",
-      "before": {
-        "title": "To require the Secretary of Defense to submit a report to Congress on workforce shortages among aviation maintenance technicians supporting military aircraft and maintenance."
-      },
-      "after": {
-        "title": "Aviation Readiness for Troops Act"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11228",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11229_bill.title_changed",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11229",
-      "changeType": "bill.title_changed",
-      "summary": "Title updated",
-      "before": {
-        "title": "To direct the Secretary of Defense to conduct an assessment of applications of noninvasive focused ultrasound technologies."
-      },
-      "after": {
-        "title": "Innovative Cancer Care for Troops Act"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11229",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11230_bill.title_changed",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11230",
-      "changeType": "bill.title_changed",
-      "summary": "Title updated",
-      "before": {
-        "title": "To direct the Secretary of Defense to conduct a study on the feasibility and effectiveness of the use of routine neuroimaging modalities in the diagnosis, treatment, and prevention of brain injury among members of the Armed Forces due to one or more blast pressure exposures during combat and training."
-      },
-      "after": {
-        "title": "Brain Health for Troops Act"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11230",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11232_bill.title_changed",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11232",
-      "changeType": "bill.title_changed",
-      "summary": "Title updated",
-      "before": {
-        "title": "To prohibit group health plans, health insurance issuers offering group or individual health insurance coverage, State plans under title XIX of the Social Security Act, State child health plans under title XXI of such Act, and the TRICARE program from applying a deductible to outpatient pediatric services."
-      },
-      "after": {
-        "title": "Helping Families Access Pediatric Care Act of 2026"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11232",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11233_bill.title_changed",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11233",
-      "changeType": "bill.title_changed",
-      "summary": "Title updated",
-      "before": {
-        "title": "To direct the Secretary of Defense to establish a demonstration and prototyping program for qualification of organic industrial base as alternate source for manufacture of casts and forged components for legacy aircraft, and for other purposes."
-      },
-      "after": {
-        "title": "OIB for Legacy Aircraft Readiness Act of 2026"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11233",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11234_bill.title_changed",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11234",
-      "changeType": "bill.title_changed",
-      "summary": "Title updated",
-      "before": {
-        "title": "To require the Secretary of State to develop a plan to achieve the information technology workforce recruitment and retention goals of the Department of State and to restore the Department's information technology workforce, and for other purposes."
-      },
-      "after": {
-        "title": "State Department IT Workforce Planning Act"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11234",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11235_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11235",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-11235: Stop Insider Trading Act",
-      "after": {
-        "title": "Stop Insider Trading Act",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11235",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11236_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11236",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-11236: Banning Congressional, Presidential and Judicial Stock Trading Act",
-      "after": {
-        "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11236",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11237_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11237",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-11237: To amend the Clayton Act to provide for the divestiture of certain transactions, and for other purposes.",
-      "after": {
-        "title": "To amend the Clayton Act to provide for the divestiture of certain transactions, and for other purposes.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11237",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11238_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11238",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-11238: To amend the Internal Revenue Code of 1986 to allow taxpayer's to elect to capitalize certain expenses.",
-      "after": {
-        "title": "To amend the Internal Revenue Code of 1986 to allow taxpayer's to elect to capitalize certain expenses.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11238",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11239_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11239",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-11239: Agricultural Research Partnership Act",
-      "after": {
-        "title": "Agricultural Research Partnership Act",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11239",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11240_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11240",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-11240: To amend the Agricultural Marketing Act of 1946 to modify the definition of the term \"hemp\", and for other purposes.",
-      "after": {
-        "title": "To amend the Agricultural Marketing Act of 1946 to modify the definition of the term \"hemp\", and for other purposes.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11240",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-11241_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-11241",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-11241: Water Cyber Shield Act of 2026",
-      "after": {
-        "title": "Water Cyber Shield Act of 2026",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11241",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-1155_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-1155",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-1155: Recovery of Stolen Checks Act",
-      "after": {
-        "title": "Recovery of Stolen Checks Act",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1155",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hr-185_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hr-185",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-185: Epstein Files Transparency Act II",
-      "after": {
-        "title": "Epstein Files Transparency Act II",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hres-1685_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hres-1685",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hres-1685: Expressing support for the designation of November 10, 2026, as \"NET Cancer Day\".",
-      "after": {
-        "title": "Expressing support for the designation of November 10, 2026, as \"NET Cancer Day\".",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1685",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-05T165028086Z_119-hres-1686_bill.added",
-      "observedAt": "2026-12-05T16:50:28.086Z",
-      "entityType": "bill",
-      "entityId": "119-hres-1686",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hres-1686: Expressing support for the observance of December 4th as \"Senior Scam Prevention Day\".",
-      "after": {
-        "title": "Expressing support for the observance of December 4th as \"Senior Scam Prevention Day\".",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1686",
-      "syncId": "2026-12-05T16:50:28.086Z"
-    },
-    {
-      "id": "evt_2026-12-04T164204907Z_119-house-2-334_vote.corrected",
-      "observedAt": "2026-12-04T16:42:04.907Z",
-      "entityType": "vote",
-      "entityId": "119-house-2-334",
-      "changeType": "vote.corrected",
-      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass",
-      "before": {
-        "result": "Passed",
-        "yea": 382,
-        "nay": 42,
-        "present": 0,
-        "notVoting": 9,
-        "question": "On Motion to Suspend the Rules and Pass",
-        "description": "On Motion to Suspend the Rules and Pass",
-        "date": "2026-12-02",
-        "associatedBillId": null
-      },
-      "after": {
-        "result": "Passed",
-        "yea": 382,
-        "nay": 42,
-        "present": 0,
-        "notVoting": 9,
-        "question": "On Motion to Suspend the Rules and Pass",
-        "description": "On Motion to Suspend the Rules and Pass",
-        "date": "2026-12-02",
-        "associatedBillId": "119-s-162"
-      },
-      "officialUrl": "https://clerk.house.gov/evs/2026/roll334.xml",
-      "syncId": "2026-12-04T16:42:04.907Z"
-    },
-    {
-      "id": "evt_2026-12-04T164204907Z_119-house-2-335_vote.corrected",
-      "observedAt": "2026-12-04T16:42:04.907Z",
-      "entityType": "vote",
-      "entityId": "119-house-2-335",
-      "changeType": "vote.corrected",
-      "summary": "Vote record corrected: On Ordering the Previous Question",
-      "before": {
-        "result": "Passed",
-        "yea": 210,
-        "nay": 207,
-        "present": 0,
-        "notVoting": 16,
-        "question": "On Ordering the Previous Question",
-        "description": "On Ordering the Previous Question",
-        "date": "2026-12-02",
-        "associatedBillId": null
-      },
-      "after": {
-        "result": "Passed",
-        "yea": 210,
-        "nay": 207,
-        "present": 0,
-        "notVoting": 16,
-        "question": "On Ordering the Previous Question",
-        "description": "On Ordering the Previous Question",
-        "date": "2026-12-02",
-        "associatedBillId": "119-hres-1679"
-      },
-      "officialUrl": "https://clerk.house.gov/evs/2026/roll335.xml",
-      "syncId": "2026-12-04T16:42:04.907Z"
-    },
-    {
-      "id": "evt_2026-12-04T164204907Z_119-house-2-336_vote.corrected",
-      "observedAt": "2026-12-04T16:42:04.907Z",
-      "entityType": "vote",
-      "entityId": "119-house-2-336",
-      "changeType": "vote.corrected",
-      "summary": "Vote record corrected: On Agreeing to the Resolution",
-      "before": {
-        "result": "Passed",
-        "yea": 212,
-        "nay": 206,
-        "present": 0,
-        "notVoting": 15,
-        "question": "On Agreeing to the Resolution",
-        "description": "On Agreeing to the Resolution",
-        "date": "2026-12-02",
-        "associatedBillId": null
-      },
-      "after": {
-        "result": "Passed",
-        "yea": 212,
-        "nay": 206,
-        "present": 0,
-        "notVoting": 15,
-        "question": "On Agreeing to the Resolution",
-        "description": "On Agreeing to the Resolution",
-        "date": "2026-12-02",
-        "associatedBillId": "119-hres-1679"
-      },
-      "officialUrl": "https://clerk.house.gov/evs/2026/roll336.xml",
-      "syncId": "2026-12-04T16:42:04.907Z"
     }
   ]
 }
