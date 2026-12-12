@@ -1,7 +1,857 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T01:12:19.731Z",
+  "generatedAt": "2026-12-12T23:42:53.952Z",
   "items": [
+    {
+      "id": "evt_2026-12-12T234253952Z_119-house-2-348_vote.corrected",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-348",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Ordering the Previous Question",
+      "before": {
+        "result": "Passed",
+        "yea": 212,
+        "nay": 211,
+        "present": 0,
+        "notVoting": 9,
+        "question": "On Ordering the Previous Question",
+        "description": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes. (HRES 1692)",
+        "date": "2026-12-10",
+        "associatedBillId": "119-hres-1692"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 212,
+        "nay": 211,
+        "present": 0,
+        "notVoting": 9,
+        "question": "On Ordering the Previous Question",
+        "description": "On Ordering the Previous Question",
+        "date": "2026-12-10",
+        "associatedBillId": "119-hres-1692"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll348.xml",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-house-2-349_vote.corrected",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-349",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Agreeing to the Resolution",
+      "before": {
+        "result": "Failed",
+        "yea": 205,
+        "nay": 220,
+        "present": 0,
+        "notVoting": 7,
+        "question": "On Agreeing to the Resolution",
+        "description": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes. (HRES 1692)",
+        "date": "2026-12-10",
+        "associatedBillId": "119-hres-1692"
+      },
+      "after": {
+        "result": "Failed",
+        "yea": 205,
+        "nay": 220,
+        "present": 0,
+        "notVoting": 7,
+        "question": "On Agreeing to the Resolution",
+        "description": "On Agreeing to the Resolution",
+        "date": "2026-12-10",
+        "associatedBillId": "119-hres-1692"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll349.xml",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-house-2-350_vote.corrected",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-350",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Ordering the Previous Question",
+      "before": {
+        "result": "Passed",
+        "yea": 212,
+        "nay": 210,
+        "present": 0,
+        "notVoting": 10,
+        "question": "On Ordering the Previous Question",
+        "description": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes. (HRES 1691)",
+        "date": "2026-12-10",
+        "associatedBillId": "119-hres-1691"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 212,
+        "nay": 210,
+        "present": 0,
+        "notVoting": 10,
+        "question": "On Ordering the Previous Question",
+        "description": "On Ordering the Previous Question",
+        "date": "2026-12-10",
+        "associatedBillId": "119-hres-1691"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll350.xml",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-house-2-351_vote.corrected",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-351",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Agreeing to the Resolution",
+      "before": {
+        "result": "Failed",
+        "yea": 197,
+        "nay": 224,
+        "present": 0,
+        "notVoting": 11,
+        "question": "On Agreeing to the Resolution",
+        "description": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes. (HRES 1691)",
+        "date": "2026-12-10",
+        "associatedBillId": "119-hres-1691"
+      },
+      "after": {
+        "result": "Failed",
+        "yea": 197,
+        "nay": 224,
+        "present": 0,
+        "notVoting": 11,
+        "question": "On Agreeing to the Resolution",
+        "description": "On Agreeing to the Resolution",
+        "date": "2026-12-10",
+        "associatedBillId": "119-hres-1691"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll351.xml",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-house-2-352_vote.corrected",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-352",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Ordering the Previous Question",
+      "before": {
+        "result": "Passed",
+        "yea": 409,
+        "nay": 8,
+        "present": 0,
+        "notVoting": 15,
+        "question": "On Ordering the Previous Question",
+        "description": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes. (HRES 1693)",
+        "date": "2026-12-10",
+        "associatedBillId": "119-hres-1693"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 409,
+        "nay": 8,
+        "present": 0,
+        "notVoting": 15,
+        "question": "On Ordering the Previous Question",
+        "description": "On Ordering the Previous Question",
+        "date": "2026-12-10",
+        "associatedBillId": "119-hres-1693"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll352.xml",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-house-2-353_vote.corrected",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-353",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Agreeing to the Resolution",
+      "before": {
+        "result": "Passed",
+        "yea": 404,
+        "nay": 17,
+        "present": 0,
+        "notVoting": 11,
+        "question": "On Agreeing to the Resolution",
+        "description": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes. (HRES 1693)",
+        "date": "2026-12-10",
+        "associatedBillId": "119-hres-1693"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 404,
+        "nay": 17,
+        "present": 0,
+        "notVoting": 11,
+        "question": "On Agreeing to the Resolution",
+        "description": "On Agreeing to the Resolution",
+        "date": "2026-12-10",
+        "associatedBillId": "119-hres-1693"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll353.xml",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-house-2-355_vote.corrected",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-355",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Passage",
+      "before": {
+        "result": "Passed",
+        "yea": 376,
+        "nay": 43,
+        "present": 0,
+        "notVoting": 12,
+        "question": "On Passage",
+        "description": "On Passage",
+        "date": "2026-12-11",
+        "associatedBillId": null
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 376,
+        "nay": 43,
+        "present": 0,
+        "notVoting": 12,
+        "question": "On Passage",
+        "description": "Farm, Food, and National Security Act of 2026 (HR 11270)",
+        "date": "2026-12-11",
+        "associatedBillId": "119-hr-11270"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll355.xml",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.action_added_12201e56ffab2920",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.action_added",
+      "summary": "New action: Considered under the provisions of rule H. Res. 1693.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Considered under the provisions of rule H. Res. 1693.",
+        "chamber": "House",
+        "actionCode": "H30000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.action_added_17cbb44ae9064821",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.action_added",
+      "summary": "New action: DEBATE - The House proceeded with one hour of debate on H.R. 11270.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "DEBATE - The House proceeded with one hour of debate on H.R. 11270.",
+        "chamber": "House",
+        "actionCode": "H8D000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.action_added_2cec46ae0e83333d",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.action_added",
+      "summary": "New action: On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355).",
+      "after": {
+        "date": "2026-12-11",
+        "text": "On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355).",
+        "chamber": "House",
+        "actionCode": "H37100"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.action_added_7d74425b7ca1de02",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.action_added",
+      "summary": "New action: Rule provides for consideration of H.R. 11270 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Rule provides for consideration of H.R. 11270 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.",
+        "chamber": "House",
+        "actionCode": "H8D000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.action_added_85c0df4997395cd2",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.action_added",
+      "summary": "New action: Received in the Senate, read twice, under the order of 12/11/26.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Received in the Senate, read twice, under the order of 12/11/26.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.action_added_8a088d11ec4322ec",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed/agreed to in House: On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355).",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355).",
+        "chamber": "House",
+        "actionCode": "8000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.action_added_9c05efaf58495c97",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion to reconsider laid on the table Agreed to without objection.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "chamber": "House",
+        "actionCode": "H38310"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.action_added_bbb327b83e70f92d",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.action_added",
+      "summary": "New action: Rule H. Res. 1693 passed House.",
+      "after": {
+        "date": "2026-12-10",
+        "text": "Rule H. Res. 1693 passed House.",
+        "chamber": "House",
+        "actionCode": "H1L220"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.action_added_bd26f9cb83d72d34",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion to proceed to consideration of measure made in Senate.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Motion to proceed to consideration of measure made in Senate.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.action_added_c8e3ae352ffe9921",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.action_added",
+      "summary": "New action: DEBATE - The House resumed debate on H.R. 11270.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "DEBATE - The House resumed debate on H.R. 11270.",
+        "chamber": "House",
+        "actionCode": "H8D000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.action_added_e16e7faec5c50dc8",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.action_added",
+      "summary": "New action: Cloture motion on the motion to proceed to the measure presented in Senate.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Cloture motion on the motion to proceed to the measure presented in Senate.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.action_added_e6cd38d7f7da4479",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.action_added",
+      "summary": "New action: The previous question was ordered pursuant to the rule.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "The previous question was ordered pursuant to the rule.",
+        "chamber": "House",
+        "actionCode": "H35000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11270_bill.status_changed",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11270",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from inCommittee to introduced",
+      "before": {
+        "status": "inCommittee"
+      },
+      "after": {
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11373_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11373",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11373: SECURE 2.0 Technical Corrections Act of 2026",
+      "after": {
+        "title": "SECURE 2.0 Technical Corrections Act of 2026",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11373",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11374_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11374",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11374: To amend titles XVIII, XIX, and XXI of the Social Security Act to establish certain requirements with respect to the use of prior authorization under the Medicare, Medicaid, and CHIP programs.",
+      "after": {
+        "title": "To amend titles XVIII, XIX, and XXI of the Social Security Act to establish certain requirements with respect to the use of prior authorization under the Medicare, Medicaid, and CHIP programs.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11374",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11375_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11375",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11375: To improve access for diverse-owned asset management firms, and for other purposes.",
+      "after": {
+        "title": "To improve access for diverse-owned asset management firms, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11375",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11376_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11376",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11376: To require the Director of the Bureau of Consumer Financial Protection to conduct an assessment of the use of certain educational data in determining the creditworthiness of an applicant, and for other purposes.",
+      "after": {
+        "title": "To require the Director of the Bureau of Consumer Financial Protection to conduct an assessment of the use of certain educational data in determining the creditworthiness of an applicant, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11376",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11377_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11377",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11377: FCC Enforcement Reform Act of 2026",
+      "after": {
+        "title": "FCC Enforcement Reform Act of 2026",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11377",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11378_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11378",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11378: To amend the War Powers Resolution to require an annual report and assessment with respect to each specific statutory authorization of the use of military force, and for other purposes.",
+      "after": {
+        "title": "To amend the War Powers Resolution to require an annual report and assessment with respect to each specific statutory authorization of the use of military force, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11378",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11379_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11379",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11379: To amend the Small Business Act to establish the Entrepreneurship Corps National Service Program, and for other purposes.",
+      "after": {
+        "title": "To amend the Small Business Act to establish the Entrepreneurship Corps National Service Program, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11379",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11380_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11380",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11380: To facilitate the leasing of United States Postal Service property for the development of housing, and for other purposes.",
+      "after": {
+        "title": "To facilitate the leasing of United States Postal Service property for the development of housing, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11380",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11381_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11381",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11381: To direct the Director of the National Institute of Standards and Technology to establish a program to carry out research related to the use of technology in education, and for other purposes.",
+      "after": {
+        "title": "To direct the Director of the National Institute of Standards and Technology to establish a program to carry out research related to the use of technology in education, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11381",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11382_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11382",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11382: To limit the reassignment of employees of the Federal Emergency Management Agency by the Administrator of such Agency, and for other purposes.",
+      "after": {
+        "title": "To limit the reassignment of employees of the Federal Emergency Management Agency by the Administrator of such Agency, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11382",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11383_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11383",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11383: To require accurate, actionable service delivery performance metrics for Federal agencies providing essential services to the American people, and for other purposes.",
+      "after": {
+        "title": "To require accurate, actionable service delivery performance metrics for Federal agencies providing essential services to the American people, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11383",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11384_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11384",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11384: To amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
+      "after": {
+        "title": "To amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11384",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11385_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11385",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11385: To amend title XVIII of the Social Security Act to exclude continuous glucose monitors and insulin pumps from competitive acquisition programs under the Medicare program for 5 years, and for other purposes.",
+      "after": {
+        "title": "To amend title XVIII of the Social Security Act to exclude continuous glucose monitors and insulin pumps from competitive acquisition programs under the Medicare program for 5 years, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11385",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11386_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11386",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11386: To reaffirm Tribal sovereignty and Federal trust obligations with respect to Indian lands in Kansas, and for other purposes.",
+      "after": {
+        "title": "To reaffirm Tribal sovereignty and Federal trust obligations with respect to Indian lands in Kansas, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11386",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11387_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11387",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11387: To amend title 17, United States Code, to provide for the diagnosis, maintenance, cybersecurity research, and repair of certain digital electronic equipment.",
+      "after": {
+        "title": "To amend title 17, United States Code, to provide for the diagnosis, maintenance, cybersecurity research, and repair of certain digital electronic equipment.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11387",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11388_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11388",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11388: To amend the Housing Act of 1949 to limit loan restrictions related to home-based operations with respect to the Single Family Housing Guaranteed Loan Program of the Department of Agriculture.",
+      "after": {
+        "title": "To amend the Housing Act of 1949 to limit loan restrictions related to home-based operations with respect to the Single Family Housing Guaranteed Loan Program of the Department of Agriculture.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11388",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11389_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11389",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11389: To amend section 232 and section 242 of the National Housing Act to prohibit the Secretary of Housing and Urban Development from insuring mortgages for hospitals if the mortgagor is foreign owned, and for other purposes.",
+      "after": {
+        "title": "To amend section 232 and section 242 of the National Housing Act to prohibit the Secretary of Housing and Urban Development from insuring mortgages for hospitals if the mortgagor is foreign owned, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11389",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11390_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11390",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11390: To require the Secretary of Defense to submit to Congress a report on average response times to requests relating to Certificates of Release or Discharge from Active Duty, and for other purposes.",
+      "after": {
+        "title": "To require the Secretary of Defense to submit to Congress a report on average response times to requests relating to Certificates of Release or Discharge from Active Duty, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11390",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11391_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11391",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11391: To authorize the Secretary of the Interior to establish a program to inventory, evaluate, document, and assist efforts to preserve surviving United States Life-Saving Service stations, and for other purposes.",
+      "after": {
+        "title": "To authorize the Secretary of the Interior to establish a program to inventory, evaluate, document, and assist efforts to preserve surviving United States Life-Saving Service stations, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11391",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11392_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11392",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11392: To amend the DNA Analysis Backlog Elimination Act of 2000 to improve accountability, reduce sexual assault kit backlogs, and increase transparency regarding the testing of sexual assault kits.",
+      "after": {
+        "title": "To amend the DNA Analysis Backlog Elimination Act of 2000 to improve accountability, reduce sexual assault kit backlogs, and increase transparency regarding the testing of sexual assault kits.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11392",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11393_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11393",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11393: To create a pilot project which would increase the footprint of the Export-Import Bank of the United States in regions with high concentrations of small business concerns with limited participation in agency programs, and for other purposes.",
+      "after": {
+        "title": "To create a pilot project which would increase the footprint of the Export-Import Bank of the United States in regions with high concentrations of small business concerns with limited participation in agency programs, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11393",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-11394_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11394",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11394: To amend title XVIII of the Social Security Act to authorize the Secretary of Health and Human Services to make adjustments to payment rates for skilled nursing facilities under the Medicare program to account for certain unique circumstances.",
+      "after": {
+        "title": "To amend title XVIII of the Social Security Act to authorize the Secretary of Health and Human Services to make adjustments to payment rates for skilled nursing facilities under the Medicare program to account for certain unique circumstances.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11394",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-9416_bill.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9416",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-9416: Ocmulgee Mounds National Park Redesignation Act",
+      "after": {
+        "title": "Ocmulgee Mounds National Park Redesignation Act",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9416",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-9489_bill.action_added_203a06fc627ee57c",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9489",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed Senate without amendment by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9489",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-9489_bill.action_added_3be144aa6da47a36",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9489",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6591-6592)",
+      "after": {
+        "date": "2026-12-08",
+        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6591-6592)",
+        "chamber": "House",
+        "actionCode": "8000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9489",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-9489_bill.action_added_960092e6e0c5d626",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9489",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+        "chamber": "House",
+        "actionCode": "17000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9489",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-9489_bill.action_added_b702f8db8218f4ae",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9489",
+      "changeType": "bill.action_added",
+      "summary": "New action: Received in the Senate, read twice.",
+      "after": {
+        "date": "2026-12-09",
+        "text": "Received in the Senate, read twice.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9489",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_119-hr-9489_bill.status_changed",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9489",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from introduced to passedSenate",
+      "before": {
+        "status": "introduced"
+      },
+      "after": {
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9489",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
+    {
+      "id": "evt_2026-12-12T234253952Z_M001234_member.added",
+      "observedAt": "2026-12-12T23:42:53.952Z",
+      "entityType": "member",
+      "entityId": "M001234",
+      "changeType": "member.added",
+      "summary": "Started tracking Kelly Morrison",
+      "after": {
+        "name": "Kelly Morrison",
+        "party": "D",
+        "chamber": "House",
+        "state": "MN"
+      },
+      "officialUrl": "https://morrison.house.gov/",
+      "syncId": "2026-12-12T23:42:53.952Z"
+    },
     {
       "id": "evt_2026-12-12T011219731Z_119-house-2-343_vote.corrected",
       "observedAt": "2026-12-12T01:12:19.731Z",

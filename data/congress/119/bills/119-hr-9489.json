@@ -4,7 +4,7 @@
   "billNumber": 9489,
   "congress": 119,
   "title": "GRACE for Military Survivors Act",
-  "status": "introduced",
+  "status": "passedSenate",
   "chamber": "House",
   "policyArea": "Taxation",
   "sponsor": {
@@ -17,11 +17,27 @@
   },
   "cosponsorCount": 109,
   "latestAction": {
-    "date": "2026-12-08",
-    "text": "Motion to reconsider laid on the table Agreed to without objection.",
+    "date": "2026-12-11",
+    "text": "Passed Senate without amendment by Unanimous Consent.",
     "chamber": "House"
   },
   "actions": [
+    {
+      "date": "2026-12-11",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+      "chamber": "House",
+      "actionCode": "17000"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Received in the Senate, read twice.",
+      "chamber": "House"
+    },
     {
       "date": "2026-12-08",
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
@@ -36,7 +52,7 @@
     },
     {
       "date": "2026-12-08",
-      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6591-6592)",
       "chamber": "House",
       "actionCode": "8000"
     },
@@ -79,6 +95,11 @@
   ],
   "textVersions": [
     {
+      "type": "Engrossed in House",
+      "date": "2026-12-08",
+      "url": "https://www.congress.gov/119/bills/hr9489/BILLS-119hr9489eh.htm"
+    },
+    {
       "type": "Introduced in House",
       "date": "2026-06-25",
       "url": "https://www.congress.gov/119/bills/hr9489/BILLS-119hr9489ih.htm"
@@ -89,6 +110,6 @@
   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. GRACE for Military Survivors Act This bill extends the period of time by which a military death gratuity or Servicemembers’ Group Life Insurance (SGLI) payment may be contributed to a Roth individual retirement account (Roth IRA) or Coverdell education savings account from one year to three years. As background, an individual may contribute a military death gratuity or a SGLI payment (up to the sum of the gratuity and payment amount) to a Roth IRA or Coverdell education savings account. Under current law, such contributions will not count toward statutory contribution limits if the contribution is made within one year from the date the payment was received. (This is commonly referred to as a qualified rollover.) The bill treats a contribution of a military death gratuity or SGLI payment to a Roth IRA or Coverdell education savings account as a qualified rollover if the contribution is made within three years of the date the payment was received. Transition rules apply to the rollover of such amounts received on or after October 7, 2001, and before the enactment of the bill.",
   "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9489",
-  "updatedAt": "2026-12-09T19:59:11Z",
+  "updatedAt": "2026-12-12T11:56:33Z",
   "introducedAt": "2026-06-25"
 }
