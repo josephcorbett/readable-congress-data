@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T23:30:15.869Z",
+  "items": [
+    {
+      "id": "evt_2026-12-13T233015869Z_119-house-2-355_vote.corrected",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-355",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Passage",
+      "before": {
+        "result": "Passed",
+        "yea": 376,
+        "nay": 43,
+        "present": 0,
+        "notVoting": 12,
+        "question": "On Passage",
+        "description": "Farm, Food, and National Security Act of 2026 (HR 11270)",
+        "date": "2026-12-11",
+        "associatedBillId": "119-hr-11270"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 376,
+        "nay": 43,
+        "present": 0,
+        "notVoting": 12,
+        "question": "On Passage",
+        "description": "On Passage",
+        "date": "2026-12-11",
+        "associatedBillId": "119-hr-11270"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll355.xml",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_0ca274de97162076",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Message on House action received in Senate and at desk: House amendment to Senate amendment.",
+      "after": {
+        "date": "2026-12-09",
+        "text": "Message on House action received in Senate and at desk: House amendment to Senate amendment.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_2fe41e16590e4226",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: House agreed to Senate amendment with amendment pursuant to H. Res. 1689",
+      "after": {
+        "date": "2026-12-09",
+        "text": "House agreed to Senate amendment with amendment pursuant to H. Res. 1689",
+        "chamber": "House",
+        "actionCode": "H1B000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_30f60098dce2c8a5",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion to table the motion to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) agreed to in Senate by Voice Vote.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Motion to table the motion to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) agreed to in Senate by Voice Vote.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_3f2133dfeaa0f83b",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate. (CR S6092)",
+      "after": {
+        "date": "2026-12-09",
+        "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate. (CR S6092)",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_453806ac60dd9955",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Point of order that Division I, section 101, of the measure, violates section 306 of the Congressional Budget Act raised in Senate.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Point of order that Division I, section 101, of the measure, violates section 306 of the Congressional Budget Act raised in Senate.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_458da67f6a5151f8",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_48df29133f96660a",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Considered by Senate.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Considered by Senate.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_4ccd38c452cdc585",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion by Senator Thune to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) made in Senate. (CR S6092)",
+      "after": {
+        "date": "2026-12-09",
+        "text": "Motion by Senator Thune to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) made in Senate. (CR S6092)",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_5593a5bf52283bbb",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Cloture motion on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 presented in Senate. (CR S6092)",
+      "after": {
+        "date": "2026-12-09",
+        "text": "Cloture motion on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 presented in Senate. (CR S6092)",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_5b59e616282ca4d8",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Message on Senate action sent to the House.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Message on Senate action sent to the House.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_7528db5c378804b7",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_837360d69e175014",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion to waive all applicable budgetary discipline with respect to the measure made in Senate.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Motion to waive all applicable budgetary discipline with respect to the measure made in Senate.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_8c6e913292465dbe",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Measure laid before Senate by unanimous consent. (consideration: CR S6092)",
+      "after": {
+        "date": "2026-12-09",
+        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6092)",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_99d7a438c1033a05",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Presented to President.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Presented to President.",
+        "chamber": "House",
+        "actionCode": "E20000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_b42b65a132022888",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion by Senator Thune to refer to Senate Committee on Appropriations with instructions to report back forthwith with the following amendment (SA 7053) fell when cloture was invoked on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 in Senate.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations with instructions to report back forthwith with the following amendment (SA 7053) fell when cloture was invoked on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 in Senate.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_bebf6cb499baa43a",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_c20b431437745f99",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Presented to President.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Presented to President.",
+        "chamber": "House",
+        "actionCode": "28000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_c9ada3d48cb7a0f2",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Resolving differences -- House actions: House agreed to Senate amendment with amendment pursuant to H. Res. 1689",
+      "after": {
+        "date": "2026-12-09",
+        "text": "Resolving differences -- House actions: House agreed to Senate amendment with amendment pursuant to H. Res. 1689",
+        "chamber": "House",
+        "actionCode": "19500"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_d7927ea90b5c42e7",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion by Senator Thune to concur in the House amendment to the Senate amendment to H.R. 1520 made in Senate. (CR S6092)",
+      "after": {
+        "date": "2026-12-09",
+        "text": "Motion by Senator Thune to concur in the House amendment to the Senate amendment to H.R. 1520 made in Senate. (CR S6092)",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.action_added_fb57c13c43292054",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.action_added",
+      "summary": "New action: Resolving differences -- Senate actions: Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Resolving differences -- Senate actions: Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
+        "chamber": "House",
+        "actionCode": "20500"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-1520_bill.title_changed",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1520",
+      "changeType": "bill.title_changed",
+      "summary": "Title updated",
+      "before": {
+        "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act"
+      },
+      "after": {
+        "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-6504_bill.added",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-6504",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-6504: An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.",
+      "after": {
+        "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6504",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-9237_bill.action_added_28117bef1ddc1cf8",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9237",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
+        "chamber": "House",
+        "actionCode": "17000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-9237_bill.action_added_3aa6c66113baabce",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9237",
+      "changeType": "bill.action_added",
+      "summary": "New action: Received in the Senate, read twice.",
+      "after": {
+        "date": "2026-11-18",
+        "text": "Received in the Senate, read twice.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-9237_bill.action_added_95c4dbb874a135d1",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9237",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed Senate with an amendment by Voice Vote.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Passed Senate with an amendment by Voice Vote.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-9237_bill.action_added_c98547ed10b65638",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9237",
+      "changeType": "bill.action_added",
+      "summary": "New action: Considered as unfinished business. (consideration: CR H6171)",
+      "after": {
+        "date": "2026-11-11",
+        "text": "Considered as unfinished business. (consideration: CR H6171)",
+        "chamber": "House",
+        "actionCode": "H30000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-9237_bill.action_added_d14ec293d189a090",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9237",
+      "changeType": "bill.action_added",
+      "summary": "New action: Measure laid before Senate by unanimous consent.",
+      "after": {
+        "date": "2026-12-11",
+        "text": "Measure laid before Senate by unanimous consent.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-9237_bill.status_changed",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9237",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from introduced to passedSenate",
+      "before": {
+        "status": "introduced"
+      },
+      "after": {
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-hr-9237_bill.title_changed",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-hr-9237",
+      "changeType": "bill.title_changed",
+      "summary": "Title updated",
+      "before": {
+        "title": "Take Care of America’s Veterans Act"
+      },
+      "after": {
+        "title": "Major Richard Star Take Care of America’s Veterans Act"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-s-4109_bill.added",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-s-4109",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-4109: Stem Cell Therapeutic and Research Reauthorization Act of 2025",
+      "after": {
+        "title": "Stem Cell Therapeutic and Research Reauthorization Act of 2025",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4109",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-s-4689_bill.added",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-s-4689",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-4689: READ Act",
+      "after": {
+        "title": "READ Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4689",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    },
+    {
+      "id": "evt_2026-12-13T233015869Z_119-sres-954_bill.added",
+      "observedAt": "2026-12-13T23:30:15.869Z",
+      "entityType": "bill",
+      "entityId": "119-sres-954",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-sres-954: A resolution recognizing the service and sacrifice of women veterans.",
+      "after": {
+        "title": "A resolution recognizing the service and sacrifice of women veterans.",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-resolution/954",
+      "syncId": "2026-12-13T23:30:15.869Z"
+    }
+  ]
+}

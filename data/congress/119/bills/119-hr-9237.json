@@ -3,8 +3,8 @@
   "billType": "hr",
   "billNumber": 9237,
   "congress": 119,
-  "title": "Take Care of America’s Veterans Act",
-  "status": "introduced",
+  "title": "Major Richard Star Take Care of America’s Veterans Act",
+  "status": "passedSenate",
   "chamber": "House",
   "policyArea": "Armed Forces and National Security",
   "sponsor": {
@@ -17,11 +17,32 @@
   },
   "cosponsorCount": 30,
   "latestAction": {
-    "date": "2026-11-11",
-    "text": "Motion to reconsider laid on the table Agreed to without objection.",
+    "date": "2026-12-11",
+    "text": "Passed Senate with an amendment by Voice Vote.",
     "chamber": "House"
   },
   "actions": [
+    {
+      "date": "2026-12-11",
+      "text": "Passed Senate with an amendment by Voice Vote.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
+      "chamber": "House",
+      "actionCode": "17000"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Measure laid before Senate by unanimous consent.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-11-18",
+      "text": "Received in the Senate, read twice.",
+      "chamber": "House"
+    },
     {
       "date": "2026-11-11",
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
@@ -42,7 +63,7 @@
     },
     {
       "date": "2026-11-11",
-      "text": "Considered as unfinished business.",
+      "text": "Considered as unfinished business. (consideration: CR H6171)",
       "chamber": "House",
       "actionCode": "H30000"
     },
@@ -151,6 +172,16 @@
   ],
   "textVersions": [
     {
+      "type": "Engrossed Amendment Senate",
+      "date": "2026-12-11",
+      "url": "https://www.congress.gov/119/bills/hr9237/BILLS-119hr9237eas.htm"
+    },
+    {
+      "type": "Engrossed in House",
+      "date": "2026-11-11",
+      "url": "https://www.congress.gov/119/bills/hr9237/BILLS-119hr9237eh.htm"
+    },
+    {
       "type": "Introduced in House",
       "date": "2026-06-10",
       "url": "https://www.congress.gov/119/bills/hr9237/BILLS-119hr9237ih.htm"
@@ -161,6 +192,6 @@
   "summary": "Take Care of America's Veterans Act This bill addresses veterans’ benefits, health care, counseling, Department of Veterans Affairs (VA) personnel, VA infrastructure, and the Veterans Community Care Program (VCCP). The bill modifies various compensation programs for veterans, including by (1) allowing concurrent receipt of disability compensation and military retired pay for certain retirees with a combat-related disability, (2) extending entitlement for various benefits and services to remarried surviving spouses, (3) increasing the rate of dependency and indemnity compensation, and (4) establishing a supplemental monthly allowance for certain disabled veterans. The bill also addresses VA education and training benefits, including by (1) modifying which independent study programs are covered under veterans’ educational assistance benefits, (2) requiring Transition Assistance Program counseling to include a presentation about VA benefits, and (3) increasing the housing allowance rate for individuals pursuing apprenticeships. The bill revises health care provisions, including by (1) expanding support and assistance provided to family caregivers, (2) extending the Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program, and (3) expanding the scope of VA mental health research. Among other elements, the bill revises VA disability ratings for sleep apnea and tinnitus; expands eligibility for a memorial headstone or marker for the spouse, surviving spouse, child, or dependent of a veteran or member of the Armed Forces; addresses the administration of the VCCP and codifies the eligibility standards; establishes a standardized screening process for priority or routine admission to certain mental health care programs; and addresses VA personnel, hiring, and infrastructure matters.",
   "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
-  "updatedAt": "2026-11-12T09:06:28Z",
+  "updatedAt": "2026-12-13T12:08:25Z",
   "introducedAt": "2026-06-10"
 }

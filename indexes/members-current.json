@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:42:53.952Z",
+  "generatedAt": "2026-12-13T23:30:15.869Z",
   "source": "Congress.gov API",
   "mode": "recent",
   "items": [
@@ -462,9 +462,7 @@
         "district": "4",
         "startYear": 2025
       },
-      "sponsoredBillIds": [
-        "119-hr-11374"
-      ],
+      "sponsoredBillIds": [],
       "cosponsoredBillIds": [],
       "recentVoteIds": [
         "119-house-2-355",
@@ -759,8 +757,7 @@
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hr-11376",
-        "119-hr-11375"
+        "119-hr-11376"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [
@@ -1185,6 +1182,29 @@
       "officialUrl": "https://bishop.house.gov/"
     },
     {
+      "id": "B001243",
+      "bioguideId": "B001243",
+      "name": "Marsha Blackburn",
+      "firstName": "Marsha",
+      "lastName": "Blackburn",
+      "party": "R",
+      "chamber": "Senate",
+      "state": "Tennessee",
+      "stateCode": "TN",
+      "currentTerm": {
+        "congress": 119,
+        "chamber": "Senate",
+        "state": "Tennessee",
+        "startYear": 2025
+      },
+      "sponsoredBillIds": [
+        "119-sres-954"
+      ],
+      "cosponsoredBillIds": [],
+      "recentVoteIds": [],
+      "officialUrl": "https://www.blackburn.senate.gov"
+    },
+    {
       "id": "B000825",
       "bioguideId": "B000825",
       "name": "Lauren Boebert",
@@ -1300,7 +1320,9 @@
         "district": "12",
         "startYear": 2025
       },
-      "sponsoredBillIds": [],
+      "sponsoredBillIds": [
+        "119-hr-9237"
+      ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [
         "119-house-2-355",
@@ -1497,6 +1519,7 @@
         "startYear": 2025
       },
       "sponsoredBillIds": [
+        "119-hr-1520",
         "119-hr-11377"
       ],
       "cosponsoredBillIds": [],
@@ -1528,6 +1551,29 @@
         "119-house-2-331"
       ],
       "officialUrl": "https://cammack.house.gov"
+    },
+    {
+      "id": "C001075",
+      "bioguideId": "C001075",
+      "name": "Bill Cassidy",
+      "firstName": "Bill",
+      "lastName": "Cassidy",
+      "party": "R",
+      "chamber": "Senate",
+      "state": "Louisiana",
+      "stateCode": "LA",
+      "currentTerm": {
+        "congress": 119,
+        "chamber": "Senate",
+        "state": "Louisiana",
+        "startYear": 2025
+      },
+      "sponsoredBillIds": [
+        "119-s-4689"
+      ],
+      "cosponsoredBillIds": [],
+      "recentVoteIds": [],
+      "officialUrl": "https://www.cassidy.senate.gov"
     },
     {
       "id": "C001115",
@@ -2093,6 +2139,57 @@
       "officialUrl": "https://morrison.house.gov/"
     },
     {
+      "id": "M001210",
+      "bioguideId": "M001210",
+      "name": "Gregory F. Murphy",
+      "firstName": "Gregory",
+      "lastName": "Murphy",
+      "party": "R",
+      "chamber": "House",
+      "state": "North Carolina",
+      "stateCode": "NC",
+      "district": "3",
+      "currentTerm": {
+        "congress": 119,
+        "chamber": "House",
+        "state": "North Carolina",
+        "district": "3",
+        "startYear": 2025
+      },
+      "sponsoredBillIds": [
+        "119-hr-6504"
+      ],
+      "cosponsoredBillIds": [],
+      "recentVoteIds": [
+        "119-house-2-355",
+        "119-house-2-354",
+        "119-house-2-353",
+        "119-house-2-352",
+        "119-house-2-351",
+        "119-house-2-350",
+        "119-house-2-349",
+        "119-house-2-348",
+        "119-house-2-347",
+        "119-house-2-346",
+        "119-house-2-345",
+        "119-house-2-344",
+        "119-house-2-343",
+        "119-house-2-342",
+        "119-house-2-341",
+        "119-house-2-340",
+        "119-house-2-339",
+        "119-house-2-338",
+        "119-house-2-337",
+        "119-house-2-336",
+        "119-house-2-335",
+        "119-house-2-334",
+        "119-house-2-333",
+        "119-house-2-332",
+        "119-house-2-331"
+      ],
+      "officialUrl": "https://murphy.house.gov"
+    },
+    {
       "id": "P000034",
       "bioguideId": "P000034",
       "name": "Frank Pallone, Jr.",
@@ -2144,106 +2241,27 @@
       "officialUrl": "https://pallone.house.gov"
     },
     {
-      "id": "S001189",
-      "bioguideId": "S001189",
-      "name": "Austin Scott",
-      "firstName": "Austin",
-      "lastName": "Scott",
-      "party": "R",
-      "chamber": "House",
-      "state": "Georgia",
-      "stateCode": "GA",
-      "district": "8",
+      "id": "R000122",
+      "bioguideId": "R000122",
+      "name": "Jack Reed",
+      "firstName": "John",
+      "lastName": "Reed",
+      "party": "D",
+      "chamber": "Senate",
+      "state": "Rhode Island",
+      "stateCode": "RI",
       "currentTerm": {
         "congress": 119,
-        "chamber": "House",
-        "state": "Georgia",
-        "district": "8",
+        "chamber": "Senate",
+        "state": "Rhode Island",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hr-9416"
+        "119-s-4109"
       ],
       "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-355",
-        "119-house-2-354",
-        "119-house-2-353",
-        "119-house-2-352",
-        "119-house-2-351",
-        "119-house-2-350",
-        "119-house-2-349",
-        "119-house-2-348",
-        "119-house-2-347",
-        "119-house-2-346",
-        "119-house-2-345",
-        "119-house-2-344",
-        "119-house-2-343",
-        "119-house-2-342",
-        "119-house-2-341",
-        "119-house-2-340",
-        "119-house-2-339",
-        "119-house-2-338",
-        "119-house-2-337",
-        "119-house-2-336",
-        "119-house-2-335",
-        "119-house-2-334",
-        "119-house-2-333",
-        "119-house-2-332",
-        "119-house-2-331"
-      ],
-      "officialUrl": "https://austinscott.house.gov/"
-    },
-    {
-      "id": "S001195",
-      "bioguideId": "S001195",
-      "name": "Jason Smith",
-      "firstName": "Jason",
-      "lastName": "Smith",
-      "party": "R",
-      "chamber": "House",
-      "state": "Missouri",
-      "stateCode": "MO",
-      "district": "8",
-      "currentTerm": {
-        "congress": 119,
-        "chamber": "House",
-        "state": "Missouri",
-        "district": "8",
-        "startYear": 2025
-      },
-      "sponsoredBillIds": [
-        "119-hr-11373"
-      ],
-      "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-355",
-        "119-house-2-354",
-        "119-house-2-353",
-        "119-house-2-352",
-        "119-house-2-351",
-        "119-house-2-350",
-        "119-house-2-349",
-        "119-house-2-348",
-        "119-house-2-347",
-        "119-house-2-346",
-        "119-house-2-345",
-        "119-house-2-344",
-        "119-house-2-343",
-        "119-house-2-342",
-        "119-house-2-341",
-        "119-house-2-340",
-        "119-house-2-339",
-        "119-house-2-338",
-        "119-house-2-337",
-        "119-house-2-336",
-        "119-house-2-335",
-        "119-house-2-334",
-        "119-house-2-333",
-        "119-house-2-332",
-        "119-house-2-331"
-      ],
-      "officialUrl": "https://jasonsmith.house.gov"
+      "recentVoteIds": [],
+      "officialUrl": "https://www.reed.senate.gov/"
     },
     {
       "id": "T000488",
@@ -2295,108 +2313,6 @@
         "119-house-2-331"
       ],
       "officialUrl": "https://thanedar.house.gov"
-    },
-    {
-      "id": "T000467",
-      "bioguideId": "T000467",
-      "name": "Glenn Thompson",
-      "firstName": "Glenn",
-      "lastName": "Thompson",
-      "party": "R",
-      "chamber": "House",
-      "state": "Pennsylvania",
-      "stateCode": "PA",
-      "district": "15",
-      "currentTerm": {
-        "congress": 119,
-        "chamber": "House",
-        "state": "Pennsylvania",
-        "district": "15",
-        "startYear": 2025
-      },
-      "sponsoredBillIds": [
-        "119-hr-11270"
-      ],
-      "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-355",
-        "119-house-2-354",
-        "119-house-2-353",
-        "119-house-2-352",
-        "119-house-2-351",
-        "119-house-2-350",
-        "119-house-2-349",
-        "119-house-2-348",
-        "119-house-2-347",
-        "119-house-2-346",
-        "119-house-2-345",
-        "119-house-2-344",
-        "119-house-2-343",
-        "119-house-2-342",
-        "119-house-2-341",
-        "119-house-2-340",
-        "119-house-2-339",
-        "119-house-2-338",
-        "119-house-2-337",
-        "119-house-2-336",
-        "119-house-2-335",
-        "119-house-2-334",
-        "119-house-2-333",
-        "119-house-2-332",
-        "119-house-2-331"
-      ],
-      "officialUrl": "https://thompson.house.gov"
-    },
-    {
-      "id": "T000460",
-      "bioguideId": "T000460",
-      "name": "Mike Thompson",
-      "firstName": "Mike",
-      "lastName": "Thompson",
-      "party": "D",
-      "chamber": "House",
-      "state": "California",
-      "stateCode": "CA",
-      "district": "4",
-      "currentTerm": {
-        "congress": 119,
-        "chamber": "House",
-        "state": "California",
-        "district": "4",
-        "startYear": 2025
-      },
-      "sponsoredBillIds": [
-        "119-hr-9489"
-      ],
-      "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-355",
-        "119-house-2-354",
-        "119-house-2-353",
-        "119-house-2-352",
-        "119-house-2-351",
-        "119-house-2-350",
-        "119-house-2-349",
-        "119-house-2-348",
-        "119-house-2-347",
-        "119-house-2-346",
-        "119-house-2-345",
-        "119-house-2-344",
-        "119-house-2-343",
-        "119-house-2-342",
-        "119-house-2-341",
-        "119-house-2-340",
-        "119-house-2-339",
-        "119-house-2-338",
-        "119-house-2-337",
-        "119-house-2-336",
-        "119-house-2-335",
-        "119-house-2-334",
-        "119-house-2-333",
-        "119-house-2-332",
-        "119-house-2-331"
-      ],
-      "officialUrl": "https://mikethompson.house.gov/"
     },
     {
       "id": "T000481",
