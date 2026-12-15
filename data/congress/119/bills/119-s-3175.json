@@ -4,7 +4,7 @@
   "billNumber": 3175,
   "congress": 119,
   "title": "CIPZIP Act of 2025",
-  "status": "passedSenate",
+  "status": "introduced",
   "chamber": "Senate",
   "policyArea": "Government Operations and Politics",
   "sponsor": {
@@ -16,14 +16,31 @@
   },
   "cosponsorCount": 2,
   "latestAction": {
-    "date": "2026-12-07",
-    "text": "Passed Senate with an amendment by Unanimous Consent.",
+    "date": "2026-12-08",
+    "text": "Held at the desk.",
     "chamber": "Senate"
   },
   "actions": [
     {
+      "date": "2026-12-08",
+      "text": "Held at the desk.",
+      "chamber": "Senate",
+      "actionCode": "H15000"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Received in the House.",
+      "chamber": "Senate",
+      "actionCode": "H14000"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Message on Senate action sent to the House.",
+      "chamber": "Senate"
+    },
+    {
       "date": "2026-12-07",
-      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6027-6028; text: CR S6027)",
       "chamber": "Senate"
     },
     {
@@ -82,7 +99,11 @@
       "url": "https://www.congress.gov/119/bills/s3175/BILLS-119s3175is.htm"
     }
   ],
+  "summaryHtml": "<p><strong>Community Involvement and Partnership in Zone Improvement Plans Act of 2025 or the CIPZIP Act of 2025</strong></p><p>This bill requires the U.S. Postal Service (USPS) to establish and make public a process for considering requests from state, local, and tribal (SLT) governments to modify ZIP code coverage areas by establishing new ZIP codes or changing existing ZIP code boundaries. The bill also establishes a pilot program that allows SLT governments to offset the costs of ZIP code boundary changes and realignments.</p><p>Under the bill, if USPS denies an SLT government request, it&nbsp;must provide a written explanation of the reasons for the denial. The explanation must indicate whether USPS financial costs&nbsp;were a factor in the denial and, if so, provide an estimate of those costs.</p><p>The bill also establishes a pilot program under which USPS may enter into agreements with&nbsp;SLT governments to receive money, property, or services from them to defray the costs of ZIP code boundary changes or realignments. If USPS denies a&nbsp;request because of cost to USPS, it must notify the requesting government of the estimated costs and of the pilot program. If these costs are the only factor in the denial, and the requesting&nbsp;government is able to defray those costs under a pilot program agreement, then USPS must accept the agreement and approve the requested modification.&nbsp;</p>",
+  "summaryFormat": "html",
+  "summary": "Community Involvement and Partnership in Zone Improvement Plans Act of 2025 or the CIPZIP Act of 2025 This bill requires the U.S. Postal Service (USPS) to establish and make public a process for considering requests from state, local, and tribal (SLT) governments to modify ZIP code coverage areas by establishing new ZIP codes or changing existing ZIP code boundaries. The bill also establishes a pilot program that allows SLT governments to offset the costs of ZIP code boundary changes and realignments. Under the bill, if USPS denies an SLT government request, it must provide a written explanation of the reasons for the denial. The explanation must indicate whether USPS financial costs were a factor in the denial and, if so, provide an estimate of those costs. The bill also establishes a pilot program under which USPS may enter into agreements with SLT governments to receive money, property, or services from them to defray the costs of ZIP code boundary changes or realignments. If USPS denies a request because of cost to USPS, it must notify the requesting government of the estimated costs and of the pilot program. If these costs are the only factor in the denial, and the requesting government is able to defray those costs under a pilot program agreement, then USPS must accept the agreement and approve the requested modification.",
+  "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3175",
-  "updatedAt": "2026-12-08T16:18:31Z",
+  "updatedAt": "2026-12-14T19:15:13Z",
   "introducedAt": "2025-11-18"
 }

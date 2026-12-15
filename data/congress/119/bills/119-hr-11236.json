@@ -4,7 +4,7 @@
   "billNumber": 11236,
   "congress": 119,
   "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
-  "status": "inCommittee",
+  "status": "failedHouse",
   "chamber": "House",
   "policyArea": "Government Operations and Politics",
   "sponsor": {
@@ -15,13 +15,55 @@
     "district": "13",
     "chamber": "House"
   },
-  "cosponsorCount": 4,
+  "cosponsorCount": 7,
   "latestAction": {
-    "date": "2026-12-04",
-    "text": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "date": "2026-12-09",
+    "text": "On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 242 - 177, 1 Present (Roll no. 345).",
     "chamber": "House"
   },
   "actions": [
+    {
+      "date": "2026-12-09",
+      "text": "On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 242 - 177, 1 Present (Roll no. 345).",
+      "chamber": "House",
+      "actionCode": "H37300"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 242 - 177, 1 Present (Roll no. 345).",
+      "chamber": "House",
+      "actionCode": "9000"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Considered as unfinished business. (consideration: CR H6682-6683)",
+      "chamber": "House",
+      "actionCode": "H30000"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+      "chamber": "House",
+      "actionCode": "H37220"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 11236.",
+      "chamber": "House",
+      "actionCode": "H8D000"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Considered under suspension of the rules. (consideration: CR H6650-6656; text: CR H6651-6652)",
+      "chamber": "House",
+      "actionCode": "H30000"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Mrs. Luna moved to suspend the rules and pass the bill.",
+      "chamber": "House",
+      "actionCode": "H30300"
+    },
     {
       "date": "2026-12-04",
       "text": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
@@ -65,6 +107,6 @@
   "summary": "Banning Congressional, Presidential and Judicial Stock Trading Act This bill generally prohibits Members of Congress, Supreme Court Justices and federal judges, the President and the Vice President, and their spouses and dependent children, as well as Cabinet and other senior federal officials, from purchasing covered investments (e.g., stocks and cryptocurrencies). Specifically, these individuals may not (1) purchase a covered investment; or (2) enter into, or offer to enter into, an agreement that provides for any purchase, sale, payment, or delivery of an excluded commodity that is dependent on a specific event or contingency. An individual may only sell a covered investment if the individual (1) requests a waiver due to a qualifying life event, as specified; and (2) files a public notice of the intent to sell with the applicable supervising ethics office between 7 to 14 days before the sale. The supervising ethics office must publish this notice online, and any notice must be withdrawn if the sale does not occur. A covered investment is an investment in a cryptocurrency, digital asset, security, commodity, future, or comparable economic interest. Certain investments, such as widely held investment funds, are exempt. Individuals who violate this bill are subject to penalties of (1) a fine equal to 10% of the investment value, and (2) turning over any profits earned from the prohibited transaction to the federal government. The penalty may not be paid using campaign donations or Members’ official allowances. Each supervising ethics office must publish information online about assessed fines.",
   "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11236",
-  "updatedAt": "2026-12-07T14:31:43Z",
+  "updatedAt": "2026-12-14T18:47:45Z",
   "introducedAt": "2026-12-04"
 }

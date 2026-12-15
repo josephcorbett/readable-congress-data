@@ -4,7 +4,7 @@
   "billNumber": 1759,
   "congress": 119,
   "title": "Supersonic Aviation Modernization Act",
-  "status": "passedSenate",
+  "status": "introduced",
   "chamber": "Senate",
   "policyArea": "Transportation and Public Works",
   "sponsor": {
@@ -16,11 +16,28 @@
   },
   "cosponsorCount": 5,
   "latestAction": {
-    "date": "2026-12-10",
-    "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6150-6151; text of amendment in the nature of a substitute: CR S6150-6151)",
+    "date": "2026-12-11",
+    "text": "Held at the desk.",
     "chamber": "Senate"
   },
   "actions": [
+    {
+      "date": "2026-12-11",
+      "text": "Held at the desk.",
+      "chamber": "Senate",
+      "actionCode": "H15000"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Received in the House.",
+      "chamber": "Senate",
+      "actionCode": "H14000"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Message on Senate action sent to the House.",
+      "chamber": "Senate"
+    },
     {
       "date": "2026-12-10",
       "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6150-6151; text of amendment in the nature of a substitute: CR S6150-6151)",
@@ -87,6 +104,6 @@
   "summary": "Supersonic Aviation Modernization Act This bill directs the Federal Aviation Administration (FAA) to allow civil aircraft to operate at speeds above Mach 1 (i.e., supersonic) over land in the United States under certain conditions. Specifically, the FAA must issue or revise regulations to allow for the operation of civil aircraft at speeds greater than Mach 1 in the national airspace system without a special authorization, so long as no sonic boom reaches the ground in the United States. Current regulations prohibit civil aircraft from operating above Mach 1 speeds over land in the United States without a special flight authorization issued by the FAA.",
   "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1759",
-  "updatedAt": "2026-12-11T18:46:31Z",
+  "updatedAt": "2026-12-14T20:34:15Z",
   "introducedAt": "2025-05-14"
 }
