@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T18:40:33.389Z",
+  "items": [
+    {
+      "id": "evt_2026-12-16T184033389Z_119-house-2-345_vote.corrected",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-345",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass",
+      "before": {
+        "result": "Failed",
+        "yea": 242,
+        "nay": 177,
+        "present": 1,
+        "notVoting": 11,
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "Banning Congressional, Presidential and Judicial Stock Trading Act (HR 11236)",
+        "date": "2026-12-09",
+        "associatedBillId": "119-hr-11236"
+      },
+      "after": {
+        "result": "Failed",
+        "yea": 242,
+        "nay": 177,
+        "present": 1,
+        "notVoting": 11,
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "On Motion to Suspend the Rules and Pass",
+        "date": "2026-12-09",
+        "associatedBillId": "119-hr-11236"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll345.xml",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-house-2-355_vote.corrected",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-355",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Passage",
+      "before": {
+        "result": "Passed",
+        "yea": 376,
+        "nay": 43,
+        "present": 0,
+        "notVoting": 12,
+        "question": "On Passage",
+        "description": "Farm, Food, and National Security Act of 2026 (HR 11270)",
+        "date": "2026-12-11",
+        "associatedBillId": "119-hr-11270"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 376,
+        "nay": 43,
+        "present": 0,
+        "notVoting": 12,
+        "question": "On Passage",
+        "description": "On Passage",
+        "date": "2026-12-11",
+        "associatedBillId": "119-hr-11270"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll355.xml",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-house-2-356_vote.corrected",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-356",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Agree",
+      "before": {
+        "result": "Passed",
+        "yea": 358,
+        "nay": 6,
+        "present": 0,
+        "notVoting": 67,
+        "question": "On Motion to Suspend the Rules and Agree",
+        "description": "On Motion to Suspend the Rules and Agree",
+        "date": "2026-12-14",
+        "associatedBillId": null
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 358,
+        "nay": 6,
+        "present": 0,
+        "notVoting": 67,
+        "question": "On Motion to Suspend the Rules and Agree",
+        "description": "On Motion to Suspend the Rules and Agree",
+        "date": "2026-12-14",
+        "associatedBillId": "119-hres-1697"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll356.xml",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-house-2-357_vote.corrected",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-357",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass, as Amended",
+      "before": {
+        "result": "Passed",
+        "yea": 355,
+        "nay": 9,
+        "present": 0,
+        "notVoting": 67,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "On Motion to Suspend the Rules and Pass, as Amended",
+        "date": "2026-12-14",
+        "associatedBillId": null
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 355,
+        "nay": 9,
+        "present": 0,
+        "notVoting": 67,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "On Motion to Suspend the Rules and Pass, as Amended",
+        "date": "2026-12-14",
+        "associatedBillId": "119-hr-11373"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll357.xml",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-house-2-358_vote.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-358",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Ordering the Previous Question (Passed)",
+      "after": {
+        "date": "2026-12-15",
+        "question": "On Ordering the Previous Question",
+        "result": "Passed",
+        "yea": 213,
+        "nay": 210
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll358.xml",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-house-2-359_vote.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-359",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Agreeing to the Resolution (Failed)",
+      "after": {
+        "date": "2026-12-15",
+        "question": "On Agreeing to the Resolution",
+        "result": "Failed",
+        "yea": 212,
+        "nay": 216
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll359.xml",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-house-2-360_vote.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-360",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Ordering the Previous Question (Passed)",
+      "after": {
+        "date": "2026-12-15",
+        "question": "On Ordering the Previous Question",
+        "result": "Passed",
+        "yea": 212,
+        "nay": 211
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll360.xml",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-house-2-361_vote.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-361",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Agreeing to the Resolution (Passed)",
+      "after": {
+        "date": "2026-12-15",
+        "question": "On Agreeing to the Resolution",
+        "result": "Passed",
+        "yea": 213,
+        "nay": 211
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll361.xml",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-house-2-362_vote.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-362",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Suspend the Rules and Agree, as Amended (Failed)",
+      "after": {
+        "date": "2026-12-15",
+        "question": "On Motion to Suspend the Rules and Agree, as Amended",
+        "result": "Failed",
+        "yea": 220,
+        "nay": 202
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll362.xml",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-house-2-363_vote.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-363",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Commit (Failed)",
+      "after": {
+        "date": "2026-12-15",
+        "question": "On Motion to Commit",
+        "result": "Failed",
+        "yea": 208,
+        "nay": 209
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll363.xml",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-house-2-364_vote.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-364",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Passage (Passed)",
+      "after": {
+        "date": "2026-12-15",
+        "question": "On Passage",
+        "result": "Passed",
+        "yea": 218,
+        "nay": 205
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll364.xml",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11442_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11442",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11442: To amend section 117 of the Higher Education Act of 1965 to reduce the threshold for disclosures of foreign gifts.",
+      "after": {
+        "title": "To amend section 117 of the Higher Education Act of 1965 to reduce the threshold for disclosures of foreign gifts.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11442",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11443_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11443",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11443: To direct the Secretary of the Treasury and the Director of the Bureau of Consumer Financial Protection to establish the Interagency Task Force on Coerced Debt, and for other purposes.",
+      "after": {
+        "title": "To direct the Secretary of the Treasury and the Director of the Bureau of Consumer Financial Protection to establish the Interagency Task Force on Coerced Debt, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11443",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11444_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11444",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11444: Keeping Guns from High-Risk Individuals Act",
+      "after": {
+        "title": "Keeping Guns from High-Risk Individuals Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11444",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11445_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11445",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11445: To amend the Commodity Exchange Act to prohibit trading of water and water rights for future delivery, and for other purposes.",
+      "after": {
+        "title": "To amend the Commodity Exchange Act to prohibit trading of water and water rights for future delivery, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11445",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11446_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11446",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11446: To direct the Office for Civil Rights of the Department of Health and Human Services to collect and analyze data with respect to racial, ethnic, and religious discrimination, and for other purposes.",
+      "after": {
+        "title": "To direct the Office for Civil Rights of the Department of Health and Human Services to collect and analyze data with respect to racial, ethnic, and religious discrimination, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11446",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11447_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11447",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11447: To amend chapters 95 and 96 of the Internal Revenue Code of 1986 to reform the system of public financing for Presidential election campaigns, to amend the Federal Election Campaign Act of 1971 to clarify the treatment of coordinated expenditures as contributions to candidates, and for other purposes.",
+      "after": {
+        "title": "To amend chapters 95 and 96 of the Internal Revenue Code of 1986 to reform the system of public financing for Presidential election campaigns, to amend the Federal Election Campaign Act of 1971 to clarify the treatment of coordinated expenditures as contributions to candidates, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11447",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11448_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11448",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11448: To authorize payments to the Alabama-Coushatta Tribe of Texas in accordance with the recommendation of the United States Court of Federal Claims, and for other purposes.",
+      "after": {
+        "title": "To authorize payments to the Alabama-Coushatta Tribe of Texas in accordance with the recommendation of the United States Court of Federal Claims, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11448",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11449_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11449",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11449: To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include Russia, where nuclear energy technologies are concerned, and for other purposes.",
+      "after": {
+        "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include Russia, where nuclear energy technologies are concerned, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11449",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11450_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11450",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11450: To require the Export-Import Bank of the United States to submit its bylaws and policies to appropriate committees, to submit future changes to those provisions, and for other purposes.",
+      "after": {
+        "title": "To require the Export-Import Bank of the United States to submit its bylaws and policies to appropriate committees, to submit future changes to those provisions, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11450",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11451_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11451",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11451: To prohibit the offset of State employee pension payments on the basis of insurance benefits received under title II of the Social Security Act.",
+      "after": {
+        "title": "To prohibit the offset of State employee pension payments on the basis of insurance benefits received under title II of the Social Security Act.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11451",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11452_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11452",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11452: MEASURES Act",
+      "after": {
+        "title": "MEASURES Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11452",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11453_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11453",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11453: To establish independent oversight of artificial intelligence, duties for developers and deployers, protections for individuals affected by consequential decisions, and remedies for violations, and for other purposes.",
+      "after": {
+        "title": "To establish independent oversight of artificial intelligence, duties for developers and deployers, protections for individuals affected by consequential decisions, and remedies for violations, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11453",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11454_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11454",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11454: Local Solutions to End Homelessness Act of 2026",
+      "after": {
+        "title": "Local Solutions to End Homelessness Act of 2026",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11454",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11455_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11455",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11455: To prohibit the operation on critical infrastructure property of certain robots produced by, or incorporating connectivity hardware from, certain entities or countries, and for other purposes.",
+      "after": {
+        "title": "To prohibit the operation on critical infrastructure property of certain robots produced by, or incorporating connectivity hardware from, certain entities or countries, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11455",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11456_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11456",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11456: To amend title 18, United States Code, to extend to matter left for collection by any common carrier moving in interstate or foreign commerce the same protections as matter carried throughout the country as interstate or foreign commerce.",
+      "after": {
+        "title": "To amend title 18, United States Code, to extend to matter left for collection by any common carrier moving in interstate or foreign commerce the same protections as matter carried throughout the country as interstate or foreign commerce.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11456",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11457_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11457",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11457: To amend the Robert T. Stafford Disaster Relief and Emergency Assistance Act to ensure the status of disaster declarations by the Federal Emergency Management Agency remains publicly available, and for other purposes.",
+      "after": {
+        "title": "To amend the Robert T. Stafford Disaster Relief and Emergency Assistance Act to ensure the status of disaster declarations by the Federal Emergency Management Agency remains publicly available, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11457",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11458_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11458",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11458: To direct the Secretary of Defense to assess options to expand and enhance Arctic-focused meteorological, oceanographic, and ice-modeling capabilities to improve naval readiness, operational planning, and force posture in the Arctic region, and for other purposes.",
+      "after": {
+        "title": "To direct the Secretary of Defense to assess options to expand and enhance Arctic-focused meteorological, oceanographic, and ice-modeling capabilities to improve naval readiness, operational planning, and force posture in the Arctic region, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11458",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11459_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11459",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11459: To establish the Office of Global Competition Analysis, and for other purposes.",
+      "after": {
+        "title": "To establish the Office of Global Competition Analysis, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11459",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11460_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11460",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11460: CONNECT Act of 2026",
+      "after": {
+        "title": "CONNECT Act of 2026",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11460",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11461_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11461",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11461: To require the Administrator of the Environmental Protection Agency to revise certain ethylene oxide emissions standards under the Clean Air Act, and for other purposes.",
+      "after": {
+        "title": "To require the Administrator of the Environmental Protection Agency to revise certain ethylene oxide emissions standards under the Clean Air Act, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11461",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11462_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11462",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11462: To amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers.",
+      "after": {
+        "title": "To amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11462",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11463_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11463",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11463: To amend the Homeland Security Act of 2002 to modernize field intelligence operations and enhance liaison development within the Office of Intelligence and Analysis of the Department of Homeland Security, and for other purposes.",
+      "after": {
+        "title": "To amend the Homeland Security Act of 2002 to modernize field intelligence operations and enhance liaison development within the Office of Intelligence and Analysis of the Department of Homeland Security, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11463",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11464_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11464",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11464: To direct the Secretary of Veterans Affairs and the Secretary of Defense to jointly establish a task force to standardize research on loneliness, social isolation, and suicide among veterans, and for other purposes.",
+      "after": {
+        "title": "To direct the Secretary of Veterans Affairs and the Secretary of Defense to jointly establish a task force to standardize research on loneliness, social isolation, and suicide among veterans, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11464",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11465_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11465",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11465: To amend the Internal Revenue Code of 1986 to provide credits for the production of renewable chemicals and investments in renewable chemical production facilities, and for other purposes.",
+      "after": {
+        "title": "To amend the Internal Revenue Code of 1986 to provide credits for the production of renewable chemicals and investments in renewable chemical production facilities, and for other purposes.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11465",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_119-hr-11466_bill.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11466",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-11466: To amend the Internal Revenue Code of 1986 to impose an excise tax on the sale of certain computer chips and to allow a credit for the purchase of products.",
+      "after": {
+        "title": "To amend the Internal Revenue Code of 1986 to impose an excise tax on the sale of certain computer chips and to allow a credit for the purchase of products.",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11466",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    },
+    {
+      "id": "evt_2026-12-16T184033389Z_L000562_member.added",
+      "observedAt": "2026-12-16T18:40:33.389Z",
+      "entityType": "member",
+      "entityId": "L000562",
+      "changeType": "member.added",
+      "summary": "Started tracking Stephen F. Lynch",
+      "after": {
+        "name": "Stephen F. Lynch",
+        "party": "D",
+        "chamber": "House",
+        "state": "MA"
+      },
+      "officialUrl": "https://lynch.house.gov/",
+      "syncId": "2026-12-16T18:40:33.389Z"
+    }
+  ]
+}
