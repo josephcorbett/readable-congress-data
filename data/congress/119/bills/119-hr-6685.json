@@ -17,11 +17,43 @@
   },
   "cosponsorCount": 18,
   "latestAction": {
-    "date": "2026-12-08",
-    "text": "Motion to reconsider laid on the table Agreed to without objection.",
+    "date": "2026-12-17",
+    "text": "Message on Senate action sent to the House.",
     "chamber": "House"
   },
   "actions": [
+    {
+      "date": "2026-12-17",
+      "text": "Message on Senate action sent to the House.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+      "chamber": "House",
+      "actionCode": "17000"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Senate Committee on Finance discharged by Unanimous Consent.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Senate Committee on Finance discharged by Unanimous Consent.",
+      "chamber": "House",
+      "actionCode": "14500"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+      "chamber": "House"
+    },
     {
       "date": "2026-12-08",
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
@@ -36,7 +68,7 @@
     },
     {
       "date": "2026-12-08",
-      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6590)",
       "chamber": "House",
       "actionCode": "8000"
     },
@@ -79,6 +111,16 @@
   ],
   "textVersions": [
     {
+      "type": "Referred in Senate",
+      "date": "2026-12-09",
+      "url": "https://www.congress.gov/119/bills/hr6685/BILLS-119hr6685rfs.htm"
+    },
+    {
+      "type": "Engrossed in House",
+      "date": "2026-12-08",
+      "url": "https://www.congress.gov/119/bills/hr6685/BILLS-119hr6685eh.htm"
+    },
+    {
       "type": "Introduced in House",
       "date": "2025-12-12",
       "url": "https://www.congress.gov/119/bills/hr6685/BILLS-119hr6685ih.htm"
@@ -89,6 +131,6 @@
   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. This bill exempts certain multiemployer retirement plans that are sponsored by more than one employer and maintained as part of a collective bargaining agreement from the automatic enrollment requirements. Under current law, certain retirement plans, such as 401(k) and 403(b) plans (types of defined contribution retirement plans) are required to allow employers to automatically enroll employees and contribute a portion of employees’ wages to such plans (unless the employee makes an election not to contribute or to contribute a different amount to the plan). Exceptions apply for defined contribution plans maintained by government entities and churches. The bill expands the types of retirement plans that are exempt from the automatic enrollment requirements to include multiemployer defined contribution retirement plans that are sponsored by more than one employer and maintained as part of a collective bargaining agreement.",
   "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6685",
-  "updatedAt": "2026-12-09T19:56:36Z",
+  "updatedAt": "2026-12-18T13:44:08Z",
   "introducedAt": "2025-12-12"
 }
