@@ -4,7 +4,7 @@
   "billNumber": 4110,
   "congress": 119,
   "title": "EMPOWER for Health Act",
-  "status": "introduced",
+  "status": "passedSenate",
   "chamber": "Senate",
   "policyArea": "Health",
   "sponsor": {
@@ -16,11 +16,32 @@
   },
   "cosponsorCount": 1,
   "latestAction": {
-    "date": "2026-07-28",
-    "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 529.",
+    "date": "2026-12-18",
+    "text": "Passed Senate with an amendment by Unanimous Consent.",
     "chamber": "Senate"
   },
   "actions": [
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "chamber": "Senate"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "chamber": "Senate",
+      "actionCode": "17000"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Measure laid before Senate by unanimous consent.",
+      "chamber": "Senate"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "The committee substitute withdrawn by Unanimous Consent.",
+      "chamber": "Senate"
+    },
     {
       "date": "2026-07-28",
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 529.",
@@ -56,6 +77,11 @@
   ],
   "textVersions": [
     {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-18",
+      "url": "https://www.congress.gov/119/bills/s4110/BILLS-119s4110es.htm"
+    },
+    {
       "type": "Reported to Senate",
       "date": "2026-07-28",
       "url": "https://www.congress.gov/119/bills/s4110/BILLS-119s4110rs.htm"
@@ -66,7 +92,11 @@
       "url": "https://www.congress.gov/119/bills/s4110/BILLS-119s4110is.htm"
     }
   ],
+  "summaryHtml": "<p><strong>Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act or the EMPOWER for Health Act</strong></p><p>This bill reauthorizes through FY2031 and revises a range of programs that provide funding and other resources to support recruiting, training, and retaining individuals&nbsp;to work or teach in the health professions. These programs are administered by the Health Resources and Services Administration (HRSA).</p><p>For instance, the bill revises an educational loan repayment program for certain pediatric health specialists that agree to practice in areas with shortages of such specialists. The bill (1) requires direct clinical care to comprise at least half of the required service hours, (2) broadens the eligible specialties to include&nbsp;any pediatric mental or behavioral health discipline&nbsp;HRSA determines appropriate, and (3) specifically authorizes focusing care on children enrolled in Medicaid.&nbsp;</p><p>Also, the bill specifically authorizes grants to entities such as states and health professions schools for supporting the nursing workforce by providing analysis, technical assistance, and best practices for alleviating nursing workforce shortages.&nbsp;</p><p>Finally, the bill expands grants for recruiting youth into public health careers to include outreach to middle school students (current law only includes outreach to high school students).</p>",
+  "summaryFormat": "html",
+  "summary": "Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act or the EMPOWER for Health Act This bill reauthorizes through FY2031 and revises a range of programs that provide funding and other resources to support recruiting, training, and retaining individuals to work or teach in the health professions. These programs are administered by the Health Resources and Services Administration (HRSA). For instance, the bill revises an educational loan repayment program for certain pediatric health specialists that agree to practice in areas with shortages of such specialists. The bill (1) requires direct clinical care to comprise at least half of the required service hours, (2) broadens the eligible specialties to include any pediatric mental or behavioral health discipline HRSA determines appropriate, and (3) specifically authorizes focusing care on children enrolled in Medicaid. Also, the bill specifically authorizes grants to entities such as states and health professions schools for supporting the nursing workforce by providing analysis, technical assistance, and best practices for alleviating nursing workforce shortages. Finally, the bill expands grants for recruiting youth into public health careers to include outreach to middle school students (current law only includes outreach to high school students).",
+  "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4110",
-  "updatedAt": "2026-07-30T01:53:19Z",
+  "updatedAt": "2026-12-19T13:03:19Z",
   "introducedAt": "2026-03-17"
 }

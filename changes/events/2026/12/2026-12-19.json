@@ -1,0 +1,838 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T13:53:15.048Z",
+  "items": [
+    {
+      "id": "evt_2026-12-19T135315048Z_119-house-2-368_vote.corrected",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-368",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass, as Amended",
+      "before": {
+        "result": "Passed",
+        "yea": 416,
+        "nay": 4,
+        "present": 0,
+        "notVoting": 12,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "Sam Graves Water Resources Development Act of 2026 (HR 11424)",
+        "date": "2026-12-16",
+        "associatedBillId": "119-hr-11424"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 416,
+        "nay": 4,
+        "present": 0,
+        "notVoting": 12,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "On Motion to Suspend the Rules and Pass, as Amended",
+        "date": "2026-12-16",
+        "associatedBillId": "119-hr-11424"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll368.xml",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-house-2-377_vote.corrected",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-377",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass, as Amended",
+      "before": {
+        "result": "Passed",
+        "yea": 413,
+        "nay": 10,
+        "present": 0,
+        "notVoting": 9,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "NASA Authorization Act (HR 7273)",
+        "date": "2026-12-16",
+        "associatedBillId": "119-hr-7273"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 413,
+        "nay": 10,
+        "present": 0,
+        "notVoting": 9,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "On Motion to Suspend the Rules and Pass, as Amended",
+        "date": "2026-12-16",
+        "associatedBillId": "119-hr-7273"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll377.xml",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-1163_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1163",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-1163: Prove It Act",
+      "after": {
+        "title": "Prove It Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1163",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-1276_bill.action_added_3390b3da6be2d48f",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1276",
+      "changeType": "bill.action_added",
+      "summary": "New action: Became Public Law No: 119-105.",
+      "after": {
+        "date": "2026-09-11",
+        "text": "Became Public Law No: 119-105.",
+        "chamber": "House",
+        "actionCode": "E40000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1276",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-1276_bill.action_added_a8762345aa9026ae",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1276",
+      "changeType": "bill.action_added",
+      "summary": "New action: Became Public Law No: 119-105.",
+      "after": {
+        "date": "2026-09-11",
+        "text": "Became Public Law No: 119-105.",
+        "chamber": "House",
+        "actionCode": "36000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1276",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-1829_bill.action_added_28c3714a58291b7b",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1829",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+        "chamber": "House",
+        "actionCode": "17000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1829",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-1829_bill.action_added_af7c00604b3ba59e",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1829",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed Senate with an amendment by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1829",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-1829_bill.action_added_d41a4bf9e9b41bd5",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1829",
+      "changeType": "bill.action_added",
+      "summary": "New action: Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 119-305.",
+      "after": {
+        "date": "2026-02-12",
+        "text": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 119-305.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1829",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-1829_bill.status_changed",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1829",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from introduced to passedSenate",
+      "before": {
+        "status": "introduced"
+      },
+      "after": {
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1829",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-1919_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-1919",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-1919: Anti-CBDC Surveillance State Act",
+      "after": {
+        "title": "Anti-CBDC Surveillance State Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1919",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-2252_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2252",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-2252: North Dakota Trust Lands Completion Act of 2026",
+      "after": {
+        "title": "North Dakota Trust Lands Completion Act of 2026",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2252",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-2290_bill.action_added_15a76f4c1e8a1342",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate.",
+      "after": {
+        "date": "2026-12-17",
+        "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-2290_bill.action_added_1cf1e1ad33c92f37",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Resolving differences -- House actions: House agreed to Senate amendments with amendments pursuant to H. Res. 1697",
+      "after": {
+        "date": "2026-12-14",
+        "text": "Resolving differences -- House actions: House agreed to Senate amendments with amendments pursuant to H. Res. 1697",
+        "chamber": "House",
+        "actionCode": "19500"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-2290_bill.action_added_1fee8c62f45165ed",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: House agreed to Senate amendments with amendments pursuant to H. Res. 1697 (consideration: CR H7072-7113, H7146; text: CR H7072-7108)",
+      "after": {
+        "date": "2026-12-14",
+        "text": "House agreed to Senate amendments with amendments pursuant to H. Res. 1697 (consideration: CR H7072-7113, H7146; text: CR H7072-7108)",
+        "chamber": "House",
+        "actionCode": "H1B000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-2290_bill.action_added_3a504671550afea4",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Message on House action received in Senate and at desk: House amendments to Senate amendments numbered 1 and 3.",
+      "after": {
+        "date": "2026-12-17",
+        "text": "Message on House action received in Senate and at desk: House amendments to Senate amendments numbered 1 and 3.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-2290_bill.action_added_41f5801ae79c1c9e",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 presented in Senate.",
+      "after": {
+        "date": "2026-12-17",
+        "text": "Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 presented in Senate.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-2290_bill.action_added_4e18a4dcf8ba3e29",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 made in Senate.",
+      "after": {
+        "date": "2026-12-17",
+        "text": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 made in Senate.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-2290_bill.action_added_5d5a0714c3859bb2",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) made in Senate.",
+      "after": {
+        "date": "2026-12-17",
+        "text": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) made in Senate.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-2290_bill.action_added_87b0647220d837ac",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Measure laid before Senate by unanimous consent.",
+      "after": {
+        "date": "2026-12-17",
+        "text": "Measure laid before Senate by unanimous consent.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-2290_bill.status_changed",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from introduced to inCommittee",
+      "before": {
+        "status": "introduced"
+      },
+      "after": {
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-3015_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3015",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-3015: National Coal Council Reestablishment Act",
+      "after": {
+        "title": "National Coal Council Reestablishment Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3015",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-3174_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3174",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-3174: Made in America Manufacturing Finance Act",
+      "after": {
+        "title": "Made in America Manufacturing Finance Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3174",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-3632_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3632",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-3632: Power Plant Reliability Act of 2025",
+      "after": {
+        "title": "Power Plant Reliability Act of 2025",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3632",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-3857_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3857",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-3857: Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+      "after": {
+        "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3857",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-3937_bill.action_added_28c3714a58291b7b",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3937",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+        "chamber": "House",
+        "actionCode": "17000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3937",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-3937_bill.action_added_47fa674054b107ca",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3937",
+      "changeType": "bill.action_added",
+      "summary": "New action: Ordered to be Reported (Amended) by Unanimous Consent.",
+      "after": {
+        "date": "2025-06-25",
+        "text": "Ordered to be Reported (Amended) by Unanimous Consent.",
+        "chamber": "House",
+        "actionCode": "H19000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3937",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-3937_bill.action_added_af5c00c258d9c82b",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3937",
+      "changeType": "bill.action_added",
+      "summary": "New action: Measure laid before Senate by unanimous consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "Measure laid before Senate by unanimous consent.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3937",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-3937_bill.action_added_af7c00604b3ba59e",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3937",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed Senate with an amendment by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3937",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-3937_bill.action_added_d41a4bf9e9b41bd5",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3937",
+      "changeType": "bill.action_added",
+      "summary": "New action: Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 119-305.",
+      "after": {
+        "date": "2026-02-12",
+        "text": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 119-305.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3937",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-hr-3937_bill.status_changed",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3937",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from introduced to passedSenate",
+      "before": {
+        "status": "introduced"
+      },
+      "after": {
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3937",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-1052_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-1052",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-1052: A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System, and for other purposes.",
+      "after": {
+        "title": "A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System, and for other purposes.",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1052",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-1555_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-1555",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-1555: Made in America Manufacturing Finance Act of 2025",
+      "after": {
+        "title": "Made in America Manufacturing Finance Act of 2025",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1555",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-1787_bill.action_added_95ead9f02a82f00b",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-1787",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed Senate without amendment by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "chamber": "Senate",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1787",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-1787_bill.action_added_e0a554468218a438",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-1787",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "chamber": "Senate",
+        "actionCode": "17000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1787",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-1787_bill.status_changed",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-1787",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from introduced to passedSenate",
+      "before": {
+        "status": "introduced"
+      },
+      "after": {
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1787",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-222_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-222",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-222: Whole Milk for Healthy Kids Act of 2025",
+      "after": {
+        "title": "Whole Milk for Healthy Kids Act of 2025",
+        "status": "becameLaw"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/222",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-4110_bill.action_added_28c3714a58291b7b",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-4110",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+        "chamber": "Senate",
+        "actionCode": "17000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4110",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-4110_bill.action_added_af5c00c258d9c82b",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-4110",
+      "changeType": "bill.action_added",
+      "summary": "New action: Measure laid before Senate by unanimous consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "Measure laid before Senate by unanimous consent.",
+        "chamber": "Senate",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4110",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-4110_bill.action_added_af7c00604b3ba59e",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-4110",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed Senate with an amendment by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "chamber": "Senate",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4110",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-4110_bill.action_added_f7936907aac21988",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-4110",
+      "changeType": "bill.action_added",
+      "summary": "New action: The committee substitute withdrawn by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "The committee substitute withdrawn by Unanimous Consent.",
+        "chamber": "Senate",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4110",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-4110_bill.status_changed",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-4110",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from introduced to passedSenate",
+      "before": {
+        "status": "introduced"
+      },
+      "after": {
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4110",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-4110_bill.summary_changed",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-4110",
+      "changeType": "bill.summary_changed",
+      "summary": "Official summary added",
+      "before": {
+        "summary": null,
+        "summaryFormat": null
+      },
+      "after": {
+        "summary": "Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act or the EMPOWER for Health Act This bill reauthorizes through FY2031 and revises a range of programs that provide funding and other resources to support recruiting, training, and retaining individuals to work or teach in the health professions. These programs are administered by the Health Resources and Services Administration (HRSA). For instance, the bill revises an educational loan repayment program for certain pediatric health specialists that agree to practice in areas with shortages of such specialists. The bill (1) requires direct clinical care to comprise at least half of the required service hours, (2) broadens the eligible specialties to include any pediatric mental or behavioral health discipline HRSA determines appropriate, and (3) specifically authorizes focusing care on children enrolled in Medicaid. Also, the bill specifically authorizes grants to entities such as states and health professions schools for supporting the nursing workforce by providing analysis, technical assistance, and best practices for alleviating nursing workforce shortages. Finally, the bill expands grants for recruiting youth into public health careers to include outreach to middle school students (current law only includes outreach to high school students).",
+        "summaryFormat": "html"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4110",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-4846_bill.action_added_95ead9f02a82f00b",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-4846",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed Senate without amendment by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "chamber": "Senate",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4846",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-4846_bill.action_added_e0a554468218a438",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-4846",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-18",
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "chamber": "Senate",
+        "actionCode": "17000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4846",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-4846_bill.status_changed",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-4846",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from introduced to passedSenate",
+      "before": {
+        "status": "introduced"
+      },
+      "after": {
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4846",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-5241_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-5241",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-5241: A bill to designate the facility of the United States Postal Service located at 200 1st Avenue Southeast in Austin, Minnesota, as the \"John Madden Memorial Post Office\".",
+      "after": {
+        "title": "A bill to designate the facility of the United States Postal Service located at 200 1st Avenue Southeast in Austin, Minnesota, as the \"John Madden Memorial Post Office\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5241",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-527_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-527",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-527: Prescription Pricing for the People Act of 2025",
+      "after": {
+        "title": "Prescription Pricing for the People Act of 2025",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/527",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-5416_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-5416",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-5416: A bill to designate the facility of the United States Postal Service located at 901 Lake Street in Oak Park, Illinois, as the \"Detective Allan Reddins Post Office Building\".",
+      "after": {
+        "title": "A bill to designate the facility of the United States Postal Service located at 901 Lake Street in Oak Park, Illinois, as the \"Detective Allan Reddins Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5416",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-5780_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-5780",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-5780: A bill to designate the facility of the United States Postal Service located at 501 West Memorial Drive in Muncie, Indiana, as the \"Officer Blake A. Reynolds Post Office Building\".",
+      "after": {
+        "title": "A bill to designate the facility of the United States Postal Service located at 501 West Memorial Drive in Muncie, Indiana, as the \"Officer Blake A. Reynolds Post Office Building\".",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5780",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-6084_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-6084",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-6084: Space Ready Let's Go Act",
+      "after": {
+        "title": "Space Ready Let's Go Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6084",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-6085_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-6085",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-6085: NDO Fairness Act",
+      "after": {
+        "title": "NDO Fairness Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6085",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    },
+    {
+      "id": "evt_2026-12-19T135315048Z_119-s-855_bill.added",
+      "observedAt": "2026-12-19T13:53:15.048Z",
+      "entityType": "bill",
+      "entityId": "119-s-855",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-855: Royalty Transparency Act",
+      "after": {
+        "title": "Royalty Transparency Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/855",
+      "syncId": "2026-12-19T13:53:15.048Z"
+    }
+  ]
+}

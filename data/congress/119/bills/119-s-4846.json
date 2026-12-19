@@ -4,7 +4,7 @@
   "billNumber": 4846,
   "congress": 119,
   "title": "TAAP Act",
-  "status": "introduced",
+  "status": "passedSenate",
   "chamber": "Senate",
   "policyArea": "Water Resources Development",
   "sponsor": {
@@ -16,11 +16,22 @@
   },
   "cosponsorCount": 1,
   "latestAction": {
-    "date": "2026-11-12",
-    "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 708.",
+    "date": "2026-12-18",
+    "text": "Passed Senate without amendment by Unanimous Consent.",
     "chamber": "Senate"
   },
   "actions": [
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "chamber": "Senate"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+      "chamber": "Senate",
+      "actionCode": "17000"
+    },
     {
       "date": "2026-11-12",
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 708.",
@@ -61,6 +72,11 @@
   ],
   "textVersions": [
     {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-18",
+      "url": "https://www.congress.gov/119/bills/s4846/BILLS-119s4846es.htm"
+    },
+    {
       "type": "Reported to Senate",
       "date": "2026-11-12",
       "url": "https://www.congress.gov/119/bills/s4846/BILLS-119s4846rs.htm"
@@ -72,6 +88,6 @@
     }
   ],
   "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4846",
-  "updatedAt": "2026-11-14T05:08:40Z",
+  "updatedAt": "2026-12-19T13:18:21Z",
   "introducedAt": "2026-06-22"
 }
