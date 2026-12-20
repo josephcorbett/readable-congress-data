@@ -1,8 +1,290 @@
 {
-  "generatedAt": "2026-12-19T13:53:15.048Z",
+  "generatedAt": "2026-12-20T14:06:38.916Z",
   "source": "Readable Congress change tracking",
   "mode": "changes",
   "items": [
+    {
+      "id": "evt_2026-12-20T140638916Z_119-hr-2290_bill.action_added_5bcdd1ca00847b0f",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) withdrawn in Senate by Unanimous Consent.",
+      "after": {
+        "date": "2026-12-20",
+        "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) withdrawn in Senate by Unanimous Consent.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-hr-2290_bill.action_added_7d7ebafef6385c83",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.",
+      "after": {
+        "date": "2026-12-20",
+        "text": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-hr-2290_bill.action_added_95b243f067ba9d2c",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Resolving differences -- Senate actions: Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.",
+      "after": {
+        "date": "2026-12-20",
+        "text": "Resolving differences -- Senate actions: Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.",
+        "chamber": "House",
+        "actionCode": "20500"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-hr-2290_bill.action_added_9cf1ecea68af3317",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) withdrawn in Senate.",
+      "after": {
+        "date": "2026-12-20",
+        "text": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) withdrawn in Senate.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-hr-2290_bill.action_added_f4a4253be977bc37",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 withdrawn by unanimous consent in Senate.",
+      "after": {
+        "date": "2026-12-20",
+        "text": "Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 withdrawn by unanimous consent in Senate.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-hr-2290_bill.status_changed",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from inCommittee to introduced",
+      "before": {
+        "status": "inCommittee"
+      },
+      "after": {
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-hr-2400_bill.action_added_854cc85454762143",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2400",
+      "changeType": "bill.action_added",
+      "summary": "New action: Star Print ordered on report 119-147.",
+      "after": {
+        "date": "2026-12-09",
+        "text": "Star Print ordered on report 119-147.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2400",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-hr-2400_bill.status_changed",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2400",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from becameLaw to introduced",
+      "before": {
+        "status": "becameLaw"
+      },
+      "after": {
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2400",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-hr-3383_bill.added",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3383",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-3383: Incentivizing New Ventures and Economic Strength Through Capital Formation Act of 2025",
+      "after": {
+        "title": "Incentivizing New Ventures and Economic Strength Through Capital Formation Act of 2025",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3383",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-hr-3628_bill.added",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3628",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-3628: State Planning for Reliability and Affordability Act",
+      "after": {
+        "title": "State Planning for Reliability and Affordability Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3628",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-hr-3668_bill.added",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3668",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-3668: Improving Interagency Coordination for Pipeline Reviews Act",
+      "after": {
+        "title": "Improving Interagency Coordination for Pipeline Reviews Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3668",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-hr-4285_bill.added",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-hr-4285",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-4285: STARS Act",
+      "after": {
+        "title": "STARS Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4285",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-s-1316_bill.added",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-s-1316",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-1316: Strong Communities Act of 2025",
+      "after": {
+        "title": "Strong Communities Act of 2025",
+        "status": "passedSenate"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1316",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-s-2878_bill.added",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-s-2878",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-2878: Great Lakes Fishery Research Reauthorization Act",
+      "after": {
+        "title": "Great Lakes Fishery Research Reauthorization Act",
+        "status": "becameLaw"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2878",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-s-2950_bill.added",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-s-2950",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-2950: Scam Compound Accountability and Mobilization Act",
+      "after": {
+        "title": "Scam Compound Accountability and Mobilization Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2950",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-s-390_bill.added",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-s-390",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-390: BADGES for Native Communities Act",
+      "after": {
+        "title": "BADGES for Native Communities Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/390",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-s-414_bill.added",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-s-414",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-414: ADS for Mental Health Services Act",
+      "after": {
+        "title": "ADS for Mental Health Services Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/414",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-s-719_bill.added",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-s-719",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-719: Tribal Forest Protection Act Amendments Act of 2025",
+      "after": {
+        "title": "Tribal Forest Protection Act Amendments Act of 2025",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/719",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
+    {
+      "id": "evt_2026-12-20T140638916Z_119-s-872_bill.added",
+      "observedAt": "2026-12-20T14:06:38.916Z",
+      "entityType": "bill",
+      "entityId": "119-s-872",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-872: Stop Secret Spending Act of 2025",
+      "after": {
+        "title": "Stop Secret Spending Act of 2025",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/872",
+      "syncId": "2026-12-20T14:06:38.916Z"
+    },
     {
       "id": "evt_2026-12-19T135315048Z_119-house-2-368_vote.corrected",
       "observedAt": "2026-12-19T13:53:15.048Z",
@@ -1345,286 +1627,6 @@
         "actionCode": "8000"
       },
       "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6685",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-hr-6685_bill.action_added_e82ed24e72d8f021",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-hr-6685",
-      "changeType": "bill.action_added",
-      "summary": "New action: Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
-      "after": {
-        "date": "2026-12-17",
-        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
-        "chamber": "House",
-        "actionCode": "17000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6685",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-hr-6703_bill.added",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-hr-6703",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-6703: America the Beautiful Act",
-      "after": {
-        "title": "America the Beautiful Act",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6703",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-hr-7273_bill.added",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-hr-7273",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-7273: NASA Authorization Act",
-      "after": {
-        "title": "NASA Authorization Act",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-hr-8409_bill.added",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-hr-8409",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-8409: Post-Disaster Protection Act",
-      "after": {
-        "title": "Post-Disaster Protection Act",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8409",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-hr-9342_bill.action_added_1f4f195b31e88e94",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-hr-9342",
-      "changeType": "bill.action_added",
-      "summary": "New action: Passed Senate without amendment by Unanimous Consent.",
-      "after": {
-        "date": "2026-12-17",
-        "text": "Passed Senate without amendment by Unanimous Consent.",
-        "chamber": "House",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9342",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-hr-9342_bill.action_added_2d026de254f50ca3",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-hr-9342",
-      "changeType": "bill.action_added",
-      "summary": "New action: Message on Senate action sent to the House.",
-      "after": {
-        "date": "2026-12-17",
-        "text": "Message on Senate action sent to the House.",
-        "chamber": "House",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9342",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-hr-9342_bill.action_added_b29573208b63868c",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-hr-9342",
-      "changeType": "bill.action_added",
-      "summary": "New action: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5546-5550)",
-      "after": {
-        "date": "2026-09-14",
-        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5546-5550)",
-        "chamber": "House",
-        "actionCode": "H37300"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9342",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-hr-9342_bill.action_added_b5647b7dc188d1f2",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-hr-9342",
-      "changeType": "bill.action_added",
-      "summary": "New action: Considered under suspension of the rules. (consideration: CR H5546-5551)",
-      "after": {
-        "date": "2026-09-14",
-        "text": "Considered under suspension of the rules. (consideration: CR H5546-5551)",
-        "chamber": "House",
-        "actionCode": "H30000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9342",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-hr-9342_bill.action_added_c6ae1f2d56be08ee",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-hr-9342",
-      "changeType": "bill.action_added",
-      "summary": "New action: Received in the Senate, read twice.",
-      "after": {
-        "date": "2026-09-15",
-        "text": "Received in the Senate, read twice.",
-        "chamber": "House",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9342",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-hr-9342_bill.action_added_e82ed24e72d8f021",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-hr-9342",
-      "changeType": "bill.action_added",
-      "summary": "New action: Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
-      "after": {
-        "date": "2026-12-17",
-        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
-        "chamber": "House",
-        "actionCode": "17000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9342",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-s-6046_bill.added",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-s-6046",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-6046: A bill to amend the Federal Food, Drug, and Cosmetic Act to ensure the safety of food and limit the presence of contaminants in infant and toddler food, and for other purpose.",
-      "after": {
-        "title": "A bill to amend the Federal Food, Drug, and Cosmetic Act to ensure the safety of food and limit the presence of contaminants in infant and toddler food, and for other purpose.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6046",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-s-6047_bill.added",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-s-6047",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-6047: A bill to increase and ensure the adequacy of the human blood and blood component supply of the United States.",
-      "after": {
-        "title": "A bill to increase and ensure the adequacy of the human blood and blood component supply of the United States.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6047",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-s-6048_bill.added",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-s-6048",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-6048: A bill to amend chapter 44 of title 18, United States Code, to ensure that all firearms are traceable, and for other purposes.",
-      "after": {
-        "title": "A bill to amend chapter 44 of title 18, United States Code, to ensure that all firearms are traceable, and for other purposes.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6048",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-s-6049_bill.added",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-s-6049",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-6049: A bill to direct the Secretary of Health and Human Services to conduct a study to assess the unintended impacts on the health and safety of people engaged in transactional sex, in connection with the enactment of the Allow States and Victims to Fight Online Sex Trafficking Act of 2017 and the loss of interactive computer services that host information related to sexual exchange, to direct the Attorney General to submit a report on human trafficking investigations and prosecutions in connection with the same, and for other purposes.",
-      "after": {
-        "title": "A bill to direct the Secretary of Health and Human Services to conduct a study to assess the unintended impacts on the health and safety of people engaged in transactional sex, in connection with the enactment of the Allow States and Victims to Fight Online Sex Trafficking Act of 2017 and the loss of interactive computer services that host information related to sexual exchange, to direct the Attorney General to submit a report on human trafficking investigations and prosecutions in connection with the same, and for other purposes.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6049",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-s-6050_bill.added",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-s-6050",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-6050: A bill to expand the authority of the Secretary of Energy to counter threatening unmanned aircraft systems for the protection of critical facilities and assets, and for other purposes.",
-      "after": {
-        "title": "A bill to expand the authority of the Secretary of Energy to counter threatening unmanned aircraft systems for the protection of critical facilities and assets, and for other purposes.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6050",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-s-6051_bill.added",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-s-6051",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-6051: A bill to amend title 38, United States Code, to provide presumptive benefits to nuclear weapons technicians who served in the Armed Forces during the Cold War period, and for other purposes.",
-      "after": {
-        "title": "A bill to amend title 38, United States Code, to provide presumptive benefits to nuclear weapons technicians who served in the Armed Forces during the Cold War period, and for other purposes.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6051",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-s-6052_bill.added",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-s-6052",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-6052: A bill to amend the Public Health Service Act to ensure that pediatric cancer experts are represented in State comprehensive cancer control coalitions, to direct the Secretary of Health and Human Services to establish a pediatric cancer advisory committee, and for other purposes.",
-      "after": {
-        "title": "A bill to amend the Public Health Service Act to ensure that pediatric cancer experts are represented in State comprehensive cancer control coalitions, to direct the Secretary of Health and Human Services to establish a pediatric cancer advisory committee, and for other purposes.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6052",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-s-6053_bill.added",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-s-6053",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-6053: A bill to require the Comptroller General of the United States to conduct a study on deaths in substance use disorder treatment facilities and sober living homes.",
-      "after": {
-        "title": "A bill to require the Comptroller General of the United States to conduct a study on deaths in substance use disorder treatment facilities and sober living homes.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6053",
-      "syncId": "2026-12-18T14:42:25.330Z"
-    },
-    {
-      "id": "evt_2026-12-18T144225330Z_119-s-6054_bill.added",
-      "observedAt": "2026-12-18T14:42:25.330Z",
-      "entityType": "bill",
-      "entityId": "119-s-6054",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-6054: A bill to lower the cost of drugs for all Americans.",
-      "after": {
-        "title": "A bill to lower the cost of drugs for all Americans.",
-        "status": "inCommittee"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6054",
       "syncId": "2026-12-18T14:42:25.330Z"
     }
   ]
