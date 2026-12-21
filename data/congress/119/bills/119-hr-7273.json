@@ -4,7 +4,7 @@
   "billNumber": 7273,
   "congress": 119,
   "title": "NASA Authorization Act",
-  "status": "introduced",
+  "status": "passedSenate",
   "chamber": "House",
   "policyArea": "Science, Technology, Communications",
   "sponsor": {
@@ -17,14 +17,25 @@
   },
   "cosponsorCount": 3,
   "latestAction": {
-    "date": "2026-12-16",
-    "text": "Motion to reconsider laid on the table Agreed to without objection.",
+    "date": "2026-12-18",
+    "text": "Passed Senate without amendment by Unanimous Consent.",
     "chamber": "House"
   },
   "actions": [
     {
+      "date": "2026-12-18",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+      "chamber": "House",
+      "actionCode": "17000"
+    },
+    {
       "date": "2026-12-17",
-      "text": "Received in the Senate.",
+      "text": "Received in the Senate, read twice.",
       "chamber": "House"
     },
     {
@@ -35,7 +46,7 @@
     },
     {
       "date": "2026-12-16",
-      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377).",
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377). (text: CR H7407-7436)",
       "chamber": "House",
       "actionCode": "H37300"
     },
@@ -47,7 +58,7 @@
     },
     {
       "date": "2026-12-16",
-      "text": "Considered as unfinished business.",
+      "text": "Considered as unfinished business. (consideration: CR H7513)",
       "chamber": "House",
       "actionCode": "H30000"
     },
@@ -65,7 +76,7 @@
     },
     {
       "date": "2026-12-16",
-      "text": "Considered under suspension of the rules.",
+      "text": "Considered under suspension of the rules. (consideration: CR H7407-7438)",
       "chamber": "House",
       "actionCode": "H30000"
     },
@@ -146,6 +157,6 @@
   "summary": "NASA Reauthorization Act of 2026 This bill reauthorizes through FY2026 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions. Specifically, the bill requires NASA to submit to Congress a strategy for research and operations in low-Earth orbit. ( Low-Earth orbit generally encompasses an altitude of up to 2,000 kilometers.) With respect to the ISS, which sits in low-Earth orbit, NASA must generally maintain a flight cadence necessary to support productive use of the station through its operational lifetime. The bill provides statutory authority for NASA's acquisition of ISS deorbit capabilities from a commercial entity and specifies that NASA must not, to the greatest extent practicable, reduce or deprioritize ISS activities. (In 2024, NASA contracted with SpaceX for the development of an ISS deorbit vehicle.) Further, NASA must report on the risk to science and technology research posed by lack of access to a low-Earth orbit platform (i.e., after retirement of the ISS). NASA may continue to enter into agreements with U.S. commercial entities for the development of one or more private, low-Earth orbit platforms. Separately, the bill directs NASA to continue efforts to support crewed lunar landings and Mars explorations, including through partnerships with the private sector (i.e., the Moon to Mars and Artemis programs). Finally, NASA must continue researching advanced air mobility, unmanned aircraft systems (i.e., drones), and hypersonic technologies.",
   "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
-  "updatedAt": "2026-12-18T13:33:45Z",
+  "updatedAt": "2026-12-21T16:24:16Z",
   "introducedAt": "2026-01-30"
 }

@@ -3,9 +3,10 @@
   "billType": "hjres",
   "billNumber": 228,
   "congress": 119,
-  "title": "Providing for the reappointment of Denise O'Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
-  "status": "inCommittee",
+  "title": "Providing for the reappointment of Denise O’Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
+  "status": "passedSenate",
   "chamber": "House",
+  "policyArea": "Arts, Culture, Religion",
   "sponsor": {
     "memberId": "S001172",
     "name": "Rep. Smith, Adrian [R-NE-3]",
@@ -16,11 +17,69 @@
   },
   "cosponsorCount": 2,
   "latestAction": {
-    "date": "2026-12-04",
-    "text": "Referred to the House Committee on House Administration.",
+    "date": "2026-12-20",
+    "text": "Passed Senate without amendment by Unanimous Consent.",
     "chamber": "House"
   },
   "actions": [
+    {
+      "date": "2026-12-20",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+      "chamber": "House",
+      "actionCode": "17000"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Received in the Senate, read twice.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "chamber": "House",
+      "actionCode": "H38310"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "On passage Passed without objection. (text: CR H7516)",
+      "chamber": "House",
+      "actionCode": "H37100"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Passed/agreed to in House: On passage Passed without objection.",
+      "chamber": "House",
+      "actionCode": "8000"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Committee on House Administration discharged.",
+      "chamber": "House",
+      "actionCode": "H12300"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Committee on House Administration discharged.",
+      "chamber": "House",
+      "actionCode": "5500"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Mr. Smith (NE) asked unanimous consent to discharge from committee and consider.",
+      "chamber": "House",
+      "actionCode": "H30200"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Considered by unanimous consent. (consideration: CR H7516)",
+      "chamber": "House",
+      "actionCode": "H30000"
+    },
     {
       "date": "2026-12-04",
       "text": "Referred to the House Committee on House Administration.",
@@ -42,12 +101,17 @@
   ],
   "textVersions": [
     {
+      "type": "Engrossed in House",
+      "date": "2026-12-16",
+      "url": "https://www.congress.gov/119/bills/hjres228/BILLS-119hjres228eh.htm"
+    },
+    {
       "type": "Introduced in House",
       "date": "2026-12-04",
       "url": "https://www.congress.gov/119/bills/hjres228/BILLS-119hjres228ih.htm"
     }
   ],
   "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-  "updatedAt": "2026-12-05T09:18:45Z",
+  "updatedAt": "2026-12-21T16:57:44Z",
   "introducedAt": "2026-12-04"
 }

@@ -4,7 +4,7 @@
   "billNumber": 9237,
   "congress": 119,
   "title": "Major Richard Star Take Care of America’s Veterans Act",
-  "status": "passedSenate",
+  "status": "introduced",
   "chamber": "House",
   "policyArea": "Armed Forces and National Security",
   "sponsor": {
@@ -17,11 +17,52 @@
   },
   "cosponsorCount": 30,
   "latestAction": {
-    "date": "2026-12-11",
-    "text": "Passed Senate with an amendment by Voice Vote.",
+    "date": "2026-12-16",
+    "text": "Motion to reconsider laid on the table Agreed to without objection.",
     "chamber": "House"
   },
   "actions": [
+    {
+      "date": "2026-12-16",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "chamber": "House",
+      "actionCode": "H41931"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378). (text: CR H7438-7490)",
+      "chamber": "House",
+      "actionCode": "H41610"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378).",
+      "chamber": "House",
+      "actionCode": "19500"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the chair announced that further proceedings on the motion would be postponed.",
+      "chamber": "House",
+      "actionCode": "H40142"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "DEBATE - The House proceeded with forty minutes of debate on the Senate amendment to H.R. 9237.",
+      "chamber": "House",
+      "actionCode": "H8D000"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Mr. Bost moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H7438-7494, H7513-7514)",
+      "chamber": "House",
+      "actionCode": "H40140"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Message on Senate action sent to the House.",
+      "chamber": "House"
+    },
     {
       "date": "2026-12-11",
       "text": "Passed Senate with an amendment by Voice Vote.",
@@ -35,7 +76,7 @@
     },
     {
       "date": "2026-12-11",
-      "text": "Measure laid before Senate by unanimous consent.",
+      "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6394-6398)",
       "chamber": "House"
     },
     {
@@ -177,6 +218,11 @@
       "url": "https://www.congress.gov/119/bills/hr9237/BILLS-119hr9237eas.htm"
     },
     {
+      "type": "Received in Senate",
+      "date": "2026-11-18",
+      "url": "https://www.congress.gov/119/bills/hr9237/BILLS-119hr9237rds.htm"
+    },
+    {
       "type": "Engrossed in House",
       "date": "2026-11-11",
       "url": "https://www.congress.gov/119/bills/hr9237/BILLS-119hr9237eh.htm"
@@ -192,6 +238,6 @@
   "summary": "Take Care of America's Veterans Act This bill addresses veterans’ benefits, health care, counseling, Department of Veterans Affairs (VA) personnel, VA infrastructure, and the Veterans Community Care Program (VCCP). The bill modifies various compensation programs for veterans, including by (1) allowing concurrent receipt of disability compensation and military retired pay for certain retirees with a combat-related disability, (2) extending entitlement for various benefits and services to remarried surviving spouses, (3) increasing the rate of dependency and indemnity compensation, and (4) establishing a supplemental monthly allowance for certain disabled veterans. The bill also addresses VA education and training benefits, including by (1) modifying which independent study programs are covered under veterans’ educational assistance benefits, (2) requiring Transition Assistance Program counseling to include a presentation about VA benefits, and (3) increasing the housing allowance rate for individuals pursuing apprenticeships. The bill revises health care provisions, including by (1) expanding support and assistance provided to family caregivers, (2) extending the Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program, and (3) expanding the scope of VA mental health research. Among other elements, the bill revises VA disability ratings for sleep apnea and tinnitus; expands eligibility for a memorial headstone or marker for the spouse, surviving spouse, child, or dependent of a veteran or member of the Armed Forces; addresses the administration of the VCCP and codifies the eligibility standards; establishes a standardized screening process for priority or routine admission to certain mental health care programs; and addresses VA personnel, hiring, and infrastructure matters.",
   "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
-  "updatedAt": "2026-12-13T12:08:25Z",
+  "updatedAt": "2026-12-21T16:27:02Z",
   "introducedAt": "2026-06-10"
 }
