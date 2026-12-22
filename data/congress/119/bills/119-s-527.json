@@ -4,7 +4,7 @@
   "billNumber": 527,
   "congress": 119,
   "title": "Prescription Pricing for the People Act of 2025",
-  "status": "passedSenate",
+  "status": "introduced",
   "chamber": "Senate",
   "policyArea": "Commerce",
   "sponsor": {
@@ -16,11 +16,28 @@
   },
   "cosponsorCount": 13,
   "latestAction": {
-    "date": "2026-12-18",
-    "text": "Passed Senate without amendment by Unanimous Consent.",
+    "date": "2026-12-21",
+    "text": "Held at the desk.",
     "chamber": "Senate"
   },
   "actions": [
+    {
+      "date": "2026-12-21",
+      "text": "Held at the desk.",
+      "chamber": "Senate",
+      "actionCode": "H15000"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Received in the House.",
+      "chamber": "Senate",
+      "actionCode": "H14000"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Message on Senate action sent to the House.",
+      "chamber": "Senate"
+    },
     {
       "date": "2026-12-18",
       "text": "Passed Senate without amendment by Unanimous Consent.",
@@ -87,6 +104,6 @@
   "summary": "Prescription Pricing for the People Act of 20 25 This bill requires the Federal Trade Commission (FTC) to report about anticompetitive practices and other trends within the pharmaceutical supply chain that may impact the cost of prescription drugs. The report must address whether pharmacy benefit managers (PBMs) (1) reimburse pharmacies owned by the PBM at a higher price than other pharmacies, and (2) implement formulary designs to increase the market share of higher-cost prescription drugs or depress the market share of lower-cost prescription drugs. The FTC also must provide recommendations to increase transparency in the supply chain, prevent anticompetitive practices, and ensure that consumers benefit from cost savings or efficiencies that result from mergers and consolidations. Additionally, the FTC must report the number and nature of complaints the FTC receives relating to an allegation of anticompetitive conduct by a manufacturer of a sole-source drug.",
   "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/527",
-  "updatedAt": "2026-12-21T15:50:34Z",
+  "updatedAt": "2026-12-22T14:50:34Z",
   "introducedAt": "2025-02-11"
 }

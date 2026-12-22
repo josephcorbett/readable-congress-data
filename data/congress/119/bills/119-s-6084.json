@@ -15,11 +15,28 @@
   },
   "cosponsorCount": 0,
   "latestAction": {
-    "date": "2026-12-18",
-    "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+    "date": "2026-12-21",
+    "text": "Held at the desk.",
     "chamber": "Senate"
   },
   "actions": [
+    {
+      "date": "2026-12-21",
+      "text": "Held at the desk.",
+      "chamber": "Senate",
+      "actionCode": "H15000"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Received in the House.",
+      "chamber": "Senate",
+      "actionCode": "H14000"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Message on Senate action sent to the House.",
+      "chamber": "Senate"
+    },
     {
       "date": "2026-12-18",
       "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
@@ -43,9 +60,14 @@
       "type": "Engrossed in Senate",
       "date": "2026-12-18",
       "url": "https://www.congress.gov/119/bills/s6084/BILLS-119s6084es.htm"
+    },
+    {
+      "type": "Considered and Passed Senate",
+      "date": "2026-12-18",
+      "url": "https://www.congress.gov/119/bills/s6084/BILLS-119s6084cps.htm"
     }
   ],
   "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6084",
-  "updatedAt": "2026-12-19T12:48:27Z",
+  "updatedAt": "2026-12-22T12:34:33Z",
   "introducedAt": "2026-12-18"
 }

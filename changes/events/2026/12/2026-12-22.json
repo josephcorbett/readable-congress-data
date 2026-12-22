@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T15:36:04.884Z",
+  "items": [
+    {
+      "id": "evt_2026-12-22T153604884Z_119-house-2-377_vote.corrected",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-377",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass, as Amended",
+      "before": {
+        "result": "Passed",
+        "yea": 413,
+        "nay": 10,
+        "present": 0,
+        "notVoting": 9,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "NASA Authorization Act (HR 7273)",
+        "date": "2026-12-16",
+        "associatedBillId": "119-hr-7273"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 413,
+        "nay": 10,
+        "present": 0,
+        "notVoting": 9,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "On Motion to Suspend the Rules and Pass, as Amended",
+        "date": "2026-12-16",
+        "associatedBillId": "119-hr-7273"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll377.xml",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-house-2-378_vote.corrected",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-378",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Concur in the Senate Amendment",
+      "before": {
+        "result": "Passed",
+        "yea": 372,
+        "nay": 51,
+        "present": 0,
+        "notVoting": 9,
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+        "description": "Major Richard Star Take Care of America’s Veterans Act (HR 9237)",
+        "date": "2026-12-16",
+        "associatedBillId": "119-hr-9237"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 372,
+        "nay": 51,
+        "present": 0,
+        "notVoting": 9,
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+        "description": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+        "date": "2026-12-16",
+        "associatedBillId": "119-hr-9237"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll378.xml",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-house-2-381_vote.added",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-381",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Suspend the Rules and Pass (Failed)",
+      "after": {
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "result": "Failed",
+        "yea": 159,
+        "nay": 173
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll381.xml",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-house-2-382_vote.added",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-382",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Suspend the Rules and Pass (Passed)",
+      "after": {
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Pass",
+        "result": "Passed",
+        "yea": 331,
+        "nay": 0
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll382.xml",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-house-2-383_vote.added",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-383",
+      "changeType": "vote.added",
+      "summary": "New House vote: On Motion to Suspend the Rules and Concur in the Senate Amendments (Failed)",
+      "after": {
+        "date": "2026-12-21",
+        "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+        "result": "Failed",
+        "yea": 182,
+        "nay": 150
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll383.xml",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-hr-11391_bill.title_changed",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11391",
+      "changeType": "bill.title_changed",
+      "summary": "Title updated",
+      "before": {
+        "title": "To authorize the Secretary of the Interior to establish a program to inventory, evaluate, document, and assist efforts to preserve surviving United States Life-Saving Service stations, and for other purposes."
+      },
+      "after": {
+        "title": "United States Life-Saving Service Heritage Act"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11391",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-hr-11392_bill.title_changed",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-hr-11392",
+      "changeType": "bill.title_changed",
+      "summary": "Title updated",
+      "before": {
+        "title": "To amend the DNA Analysis Backlog Elimination Act of 2000 to improve accountability, reduce sexual assault kit backlogs, and increase transparency regarding the testing of sexual assault kits."
+      },
+      "after": {
+        "title": "Sexual Assault Kit Accountability and Backlog Reduction Act of 2026"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11392",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-hr-2290_bill.action_added_0be0e988ed5c19cb",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate. (CR S6639)",
+      "after": {
+        "date": "2026-12-17",
+        "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate. (CR S6639)",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-hr-2290_bill.action_added_29dffa32578da4e6",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) made in Senate. (CR S6638)",
+      "after": {
+        "date": "2026-12-17",
+        "text": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) made in Senate. (CR S6638)",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-hr-2290_bill.action_added_2e693ff262f40eaf",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 made in Senate. (CR S6638)",
+      "after": {
+        "date": "2026-12-17",
+        "text": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 made in Senate. (CR S6638)",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-hr-2290_bill.action_added_4491fdd473b4b768",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Measure laid before Senate by unanimous consent. (consideration: CR S6638-6639)",
+      "after": {
+        "date": "2026-12-17",
+        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6638-6639)",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-hr-2290_bill.action_added_ba6b581a6938987d",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 presented in Senate. (CR S6638)",
+      "after": {
+        "date": "2026-12-17",
+        "text": "Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 presented in Senate. (CR S6638)",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-hr-2290_bill.action_added_e73135b930944a78",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Message on Senate action sent to the House.",
+      "after": {
+        "date": "2026-12-21",
+        "text": "Message on Senate action sent to the House.",
+        "chamber": "House",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-hr-8831_bill.added",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-hr-8831",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-8831: Protecting Our Democracy Act",
+      "after": {
+        "title": "Protecting Our Democracy Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8831",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-hres-1697_bill.added",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-hres-1697",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hres-1697: Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments.",
+      "after": {
+        "title": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments.",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1697",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-hres-1703_bill.added",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-hres-1703",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hres-1703: Providing for the concurrence by the House in the Senate amendment to H.R. 2317, with an amendment.",
+      "after": {
+        "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 2317, with an amendment.",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1703",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-hres-1705_bill.added",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-hres-1705",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hres-1705: Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.",
+      "after": {
+        "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1705",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-1316_bill.action_added_190fe113ea4242bc",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-1316",
+      "changeType": "bill.action_added",
+      "summary": "New action: Received in the House.",
+      "after": {
+        "date": "2026-12-21",
+        "text": "Received in the House.",
+        "chamber": "Senate",
+        "actionCode": "H14000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1316",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-1316_bill.action_added_95c893e7b0c04cbe",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-1316",
+      "changeType": "bill.action_added",
+      "summary": "New action: Held at the desk.",
+      "after": {
+        "date": "2026-12-21",
+        "text": "Held at the desk.",
+        "chamber": "Senate",
+        "actionCode": "H15000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1316",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-1316_bill.action_added_e73135b930944a78",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-1316",
+      "changeType": "bill.action_added",
+      "summary": "New action: Message on Senate action sent to the House.",
+      "after": {
+        "date": "2026-12-21",
+        "text": "Message on Senate action sent to the House.",
+        "chamber": "Senate",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1316",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-1316_bill.status_changed",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-1316",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from passedSenate to introduced",
+      "before": {
+        "status": "passedSenate"
+      },
+      "after": {
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1316",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-282_bill.added",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-282",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-282: Katahdin Woods and Waters National Monument Access Act",
+      "after": {
+        "title": "Katahdin Woods and Waters National Monument Access Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/282",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-5103_bill.added",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-5103",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-5103: Stop MUSK Act",
+      "after": {
+        "title": "Stop MUSK Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5103",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-527_bill.action_added_190fe113ea4242bc",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-527",
+      "changeType": "bill.action_added",
+      "summary": "New action: Received in the House.",
+      "after": {
+        "date": "2026-12-21",
+        "text": "Received in the House.",
+        "chamber": "Senate",
+        "actionCode": "H14000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/527",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-527_bill.action_added_95c893e7b0c04cbe",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-527",
+      "changeType": "bill.action_added",
+      "summary": "New action: Held at the desk.",
+      "after": {
+        "date": "2026-12-21",
+        "text": "Held at the desk.",
+        "chamber": "Senate",
+        "actionCode": "H15000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/527",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-527_bill.action_added_e73135b930944a78",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-527",
+      "changeType": "bill.action_added",
+      "summary": "New action: Message on Senate action sent to the House.",
+      "after": {
+        "date": "2026-12-21",
+        "text": "Message on Senate action sent to the House.",
+        "chamber": "Senate",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/527",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-527_bill.status_changed",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-527",
+      "changeType": "bill.status_changed",
+      "summary": "Status changed from passedSenate to introduced",
+      "before": {
+        "status": "passedSenate"
+      },
+      "after": {
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/527",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-5879_bill.added",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-5879",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-5879: United States Life-Saving Service Heritage Act",
+      "after": {
+        "title": "United States Life-Saving Service Heritage Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5879",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-6084_bill.action_added_190fe113ea4242bc",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-6084",
+      "changeType": "bill.action_added",
+      "summary": "New action: Received in the House.",
+      "after": {
+        "date": "2026-12-21",
+        "text": "Received in the House.",
+        "chamber": "Senate",
+        "actionCode": "H14000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6084",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-6084_bill.action_added_95c893e7b0c04cbe",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-6084",
+      "changeType": "bill.action_added",
+      "summary": "New action: Held at the desk.",
+      "after": {
+        "date": "2026-12-21",
+        "text": "Held at the desk.",
+        "chamber": "Senate",
+        "actionCode": "H15000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6084",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    },
+    {
+      "id": "evt_2026-12-22T153604884Z_119-s-6084_bill.action_added_e73135b930944a78",
+      "observedAt": "2026-12-22T15:36:04.884Z",
+      "entityType": "bill",
+      "entityId": "119-s-6084",
+      "changeType": "bill.action_added",
+      "summary": "New action: Message on Senate action sent to the House.",
+      "after": {
+        "date": "2026-12-21",
+        "text": "Message on Senate action sent to the House.",
+        "chamber": "Senate",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6084",
+      "syncId": "2026-12-22T15:36:04.884Z"
+    }
+  ]
+}
