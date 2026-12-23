@@ -1,8 +1,180 @@
 {
-  "generatedAt": "2026-12-22T15:36:04.884Z",
+  "generatedAt": "2026-12-23T15:34:50.229Z",
   "source": "Readable Congress change tracking",
   "mode": "changes",
   "items": [
+    {
+      "id": "evt_2026-12-23T153450229Z_119-house-2-376_vote.corrected",
+      "observedAt": "2026-12-23T15:34:50.229Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-376",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Agree",
+      "before": {
+        "result": "Passed",
+        "yea": 408,
+        "nay": 15,
+        "present": 0,
+        "notVoting": 8,
+        "question": "On Motion to Suspend the Rules and Agree",
+        "description": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments. (HRES 1704)",
+        "date": "2026-12-16",
+        "associatedBillId": "119-hres-1704"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 408,
+        "nay": 15,
+        "present": 0,
+        "notVoting": 8,
+        "question": "On Motion to Suspend the Rules and Agree",
+        "description": "On Motion to Suspend the Rules and Agree",
+        "date": "2026-12-16",
+        "associatedBillId": "119-hres-1704"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll376.xml",
+      "syncId": "2026-12-23T15:34:50.229Z"
+    },
+    {
+      "id": "evt_2026-12-23T153450229Z_119-hr-2290_bill.action_added_9d01785ad81c292b",
+      "observedAt": "2026-12-23T15:34:50.229Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Presented to President.",
+      "after": {
+        "date": "2026-12-22",
+        "text": "Presented to President.",
+        "chamber": "House",
+        "actionCode": "E20000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-23T15:34:50.229Z"
+    },
+    {
+      "id": "evt_2026-12-23T153450229Z_119-hr-2290_bill.action_added_e783df0358957b18",
+      "observedAt": "2026-12-23T15:34:50.229Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5082)",
+      "after": {
+        "date": "2025-12-09",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5082)",
+        "chamber": "House",
+        "actionCode": "8000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-23T15:34:50.229Z"
+    },
+    {
+      "id": "evt_2026-12-23T153450229Z_119-hr-2290_bill.action_added_f47285138d0b5895",
+      "observedAt": "2026-12-23T15:34:50.229Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2290",
+      "changeType": "bill.action_added",
+      "summary": "New action: Presented to President.",
+      "after": {
+        "date": "2026-12-22",
+        "text": "Presented to President.",
+        "chamber": "House",
+        "actionCode": "28000"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "syncId": "2026-12-23T15:34:50.229Z"
+    },
+    {
+      "id": "evt_2026-12-23T153450229Z_119-hr-3187_bill.added",
+      "observedAt": "2026-12-23T15:34:50.229Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3187",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-3187: To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
+      "after": {
+        "title": "To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3187",
+      "syncId": "2026-12-23T15:34:50.229Z"
+    },
+    {
+      "id": "evt_2026-12-23T153450229Z_119-s-1981_bill.action_added_d41a4bf9e9b41bd5",
+      "observedAt": "2026-12-23T15:34:50.229Z",
+      "entityType": "bill",
+      "entityId": "119-s-1981",
+      "changeType": "bill.action_added",
+      "summary": "New action: Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 119-305.",
+      "after": {
+        "date": "2026-02-12",
+        "text": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 119-305.",
+        "chamber": "Senate",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1981",
+      "syncId": "2026-12-23T15:34:50.229Z"
+    },
+    {
+      "id": "evt_2026-12-23T153450229Z_119-s-1981_bill.summary_changed",
+      "observedAt": "2026-12-23T15:34:50.229Z",
+      "entityType": "bill",
+      "entityId": "119-s-1981",
+      "changeType": "bill.summary_changed",
+      "summary": "Official summary added",
+      "before": {
+        "summary": null,
+        "summaryFormat": null
+      },
+      "after": {
+        "summary": "Strategic Grazing to Reduce Risk of Wildfire Act This bill directs the Department of Agriculture and the Department of the Interior to develop and post online a strategy to utilize livestock grazing as a wildfire risk reduction tool.",
+        "summaryFormat": "html"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1981",
+      "syncId": "2026-12-23T15:34:50.229Z"
+    },
+    {
+      "id": "evt_2026-12-23T153450229Z_119-s-2801_bill.added",
+      "observedAt": "2026-12-23T15:34:50.229Z",
+      "entityType": "bill",
+      "entityId": "119-s-2801",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-2801: Canterbury Shaker Village National Heritage Area Study Authorization Act",
+      "after": {
+        "title": "Canterbury Shaker Village National Heritage Area Study Authorization Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2801",
+      "syncId": "2026-12-23T15:34:50.229Z"
+    },
+    {
+      "id": "evt_2026-12-23T153450229Z_119-s-3194_bill.added",
+      "observedAt": "2026-12-23T15:34:50.229Z",
+      "entityType": "bill",
+      "entityId": "119-s-3194",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-3194: Monterey Bay National Heritage Area Study Act",
+      "after": {
+        "title": "Monterey Bay National Heritage Area Study Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3194",
+      "syncId": "2026-12-23T15:34:50.229Z"
+    },
+    {
+      "id": "evt_2026-12-23T153450229Z_119-s-855_bill.action_added_968a01c27eb7e91b",
+      "observedAt": "2026-12-23T15:34:50.229Z",
+      "entityType": "bill",
+      "entityId": "119-s-855",
+      "changeType": "bill.action_added",
+      "summary": "New action: Measure laid before Senate by unanimous consent. (consideration: CR S6601-6602)",
+      "after": {
+        "date": "2026-12-16",
+        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6601-6602)",
+        "chamber": "Senate",
+        "actionCode": null
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/855",
+      "syncId": "2026-12-23T15:34:50.229Z"
+    },
     {
       "id": "evt_2026-12-22T153604884Z_119-house-2-377_vote.corrected",
       "observedAt": "2026-12-22T15:36:04.884Z",
@@ -1462,198 +1634,6 @@
         "actionCode": null
       },
       "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-228_bill.action_added_1e6b6f4ee9246ce8",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.action_added",
-      "summary": "New action: Committee on House Administration discharged.",
-      "after": {
-        "date": "2026-12-16",
-        "text": "Committee on House Administration discharged.",
-        "chamber": "House",
-        "actionCode": "H12300"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-228_bill.action_added_22fe764c38f7cbe4",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.action_added",
-      "summary": "New action: Motion to reconsider laid on the table Agreed to without objection.",
-      "after": {
-        "date": "2026-12-16",
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "chamber": "House",
-        "actionCode": "H38310"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-228_bill.action_added_2cea5ba892a6c8ca",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.action_added",
-      "summary": "New action: Passed Senate: Passed Senate without amendment by Unanimous Consent.",
-      "after": {
-        "date": "2026-12-20",
-        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
-        "chamber": "House",
-        "actionCode": "17000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-228_bill.action_added_77a7da5846839523",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.action_added",
-      "summary": "New action: On passage Passed without objection. (text: CR H7516)",
-      "after": {
-        "date": "2026-12-16",
-        "text": "On passage Passed without objection. (text: CR H7516)",
-        "chamber": "House",
-        "actionCode": "H37100"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-228_bill.action_added_bc0a31f781badacf",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.action_added",
-      "summary": "New action: Passed Senate without amendment by Unanimous Consent.",
-      "after": {
-        "date": "2026-12-20",
-        "text": "Passed Senate without amendment by Unanimous Consent.",
-        "chamber": "House",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-228_bill.action_added_c716edd146efe808",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.action_added",
-      "summary": "New action: Mr. Smith (NE) asked unanimous consent to discharge from committee and consider.",
-      "after": {
-        "date": "2026-12-16",
-        "text": "Mr. Smith (NE) asked unanimous consent to discharge from committee and consider.",
-        "chamber": "House",
-        "actionCode": "H30200"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-228_bill.status_changed",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.status_changed",
-      "summary": "Status changed from inCommittee to passedSenate",
-      "before": {
-        "status": "inCommittee"
-      },
-      "after": {
-        "status": "passedSenate"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-228_bill.title_changed",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.title_changed",
-      "summary": "Title updated",
-      "before": {
-        "title": "Providing for the reappointment of Denise O'Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution."
-      },
-      "after": {
-        "title": "Providing for the reappointment of Denise O’Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution."
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-house-2-376_vote.corrected",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "vote",
-      "entityId": "119-house-2-376",
-      "changeType": "vote.corrected",
-      "summary": "Vote record corrected: On Motion to Suspend the Rules and Agree",
-      "before": {
-        "result": "Passed",
-        "yea": 408,
-        "nay": 15,
-        "present": 0,
-        "notVoting": 8,
-        "question": "On Motion to Suspend the Rules and Agree",
-        "description": "On Motion to Suspend the Rules and Agree",
-        "date": "2026-12-16",
-        "associatedBillId": "119-hres-1704"
-      },
-      "after": {
-        "result": "Passed",
-        "yea": 408,
-        "nay": 15,
-        "present": 0,
-        "notVoting": 8,
-        "question": "On Motion to Suspend the Rules and Agree",
-        "description": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments. (HRES 1704)",
-        "date": "2026-12-16",
-        "associatedBillId": "119-hres-1704"
-      },
-      "officialUrl": "https://clerk.house.gov/evs/2026/roll376.xml",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-house-2-377_vote.corrected",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "vote",
-      "entityId": "119-house-2-377",
-      "changeType": "vote.corrected",
-      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass, as Amended",
-      "before": {
-        "result": "Passed",
-        "yea": 413,
-        "nay": 10,
-        "present": 0,
-        "notVoting": 9,
-        "question": "On Motion to Suspend the Rules and Pass, as Amended",
-        "description": "On Motion to Suspend the Rules and Pass, as Amended",
-        "date": "2026-12-16",
-        "associatedBillId": "119-hr-7273"
-      },
-      "after": {
-        "result": "Passed",
-        "yea": 413,
-        "nay": 10,
-        "present": 0,
-        "notVoting": 9,
-        "question": "On Motion to Suspend the Rules and Pass, as Amended",
-        "description": "NASA Authorization Act (HR 7273)",
-        "date": "2026-12-16",
-        "associatedBillId": "119-hr-7273"
-      },
-      "officialUrl": "https://clerk.house.gov/evs/2026/roll377.xml",
       "syncId": "2026-12-21T17:37:14.718Z"
     }
   ]

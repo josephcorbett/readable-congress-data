@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:36:04.884Z",
+  "generatedAt": "2026-12-23T15:34:50.229Z",
   "source": "Congress.gov API",
   "mode": "recent",
   "items": [
@@ -315,9 +315,7 @@
         "district": "2",
         "startYear": 2025
       },
-      "sponsoredBillIds": [
-        "119-hres-1703"
-      ],
+      "sponsoredBillIds": [],
       "cosponsoredBillIds": [],
       "recentVoteIds": [
         "119-house-2-383",
@@ -1331,6 +1329,30 @@
       "officialUrl": "https://comer.house.gov/"
     },
     {
+      "id": "C001113",
+      "bioguideId": "C001113",
+      "name": "Catherine Cortez Masto",
+      "firstName": "Catherine",
+      "lastName": "Cortez Masto",
+      "party": "D",
+      "chamber": "Senate",
+      "state": "Nevada",
+      "stateCode": "NV",
+      "currentTerm": {
+        "congress": 119,
+        "chamber": "Senate",
+        "state": "Nevada",
+        "startYear": 2025
+      },
+      "sponsoredBillIds": [
+        "119-s-1981",
+        "119-s-390"
+      ],
+      "cosponsoredBillIds": [],
+      "recentVoteIds": [],
+      "officialUrl": "https://www.cortezmasto.senate.gov"
+    },
+    {
       "id": "D000624",
       "bioguideId": "D000624",
       "name": "Debbie Dingell",
@@ -1454,6 +1476,57 @@
       "cosponsoredBillIds": [],
       "recentVoteIds": [],
       "officialUrl": "https://www.ernst.senate.gov"
+    },
+    {
+      "id": "E000300",
+      "bioguideId": "E000300",
+      "name": "Gabe Evans",
+      "firstName": "Gabe",
+      "lastName": "Evans",
+      "party": "R",
+      "chamber": "House",
+      "state": "Colorado",
+      "stateCode": "CO",
+      "district": "8",
+      "currentTerm": {
+        "congress": 119,
+        "chamber": "House",
+        "state": "Colorado",
+        "district": "8",
+        "startYear": 2025
+      },
+      "sponsoredBillIds": [
+        "119-hr-3628"
+      ],
+      "cosponsoredBillIds": [],
+      "recentVoteIds": [
+        "119-house-2-383",
+        "119-house-2-382",
+        "119-house-2-381",
+        "119-house-2-380",
+        "119-house-2-379",
+        "119-house-2-378",
+        "119-house-2-377",
+        "119-house-2-376",
+        "119-house-2-375",
+        "119-house-2-374",
+        "119-house-2-373",
+        "119-house-2-372",
+        "119-house-2-371",
+        "119-house-2-370",
+        "119-house-2-369",
+        "119-house-2-368",
+        "119-house-2-367",
+        "119-house-2-366",
+        "119-house-2-365",
+        "119-house-2-364",
+        "119-house-2-363",
+        "119-house-2-362",
+        "119-house-2-361",
+        "119-house-2-360",
+        "119-house-2-359"
+      ],
+      "officialUrl": "https://gabeevans.house.gov/"
     },
     {
       "id": "F000475",
@@ -1581,25 +1654,48 @@
       "officialUrl": "https://morgangriffith.house.gov/"
     },
     {
-      "id": "G000558",
-      "bioguideId": "G000558",
-      "name": "Brett Guthrie",
-      "firstName": "Brett",
-      "lastName": "Guthrie",
+      "id": "H001076",
+      "bioguideId": "H001076",
+      "name": "Margaret Wood Hassan",
+      "firstName": "Maggie",
+      "lastName": "Hassan",
+      "party": "D",
+      "chamber": "Senate",
+      "state": "New Hampshire",
+      "stateCode": "NH",
+      "currentTerm": {
+        "congress": 119,
+        "chamber": "Senate",
+        "state": "New Hampshire",
+        "startYear": 2025
+      },
+      "sponsoredBillIds": [
+        "119-s-2801"
+      ],
+      "cosponsoredBillIds": [],
+      "recentVoteIds": [],
+      "officialUrl": "https://www.hassan.senate.gov"
+    },
+    {
+      "id": "H001072",
+      "bioguideId": "H001072",
+      "name": "J. French Hill",
+      "firstName": "J.",
+      "lastName": "Hill",
       "party": "R",
       "chamber": "House",
-      "state": "Kentucky",
-      "stateCode": "KY",
+      "state": "Arkansas",
+      "stateCode": "AR",
       "district": "2",
       "currentTerm": {
         "congress": 119,
         "chamber": "House",
-        "state": "Kentucky",
+        "state": "Arkansas",
         "district": "2",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hres-1697"
+        "119-hr-3187"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [
@@ -1629,7 +1725,7 @@
         "119-house-2-360",
         "119-house-2-359"
       ],
-      "officialUrl": "https://guthrie.house.gov/"
+      "officialUrl": "https://hill.house.gov/"
     },
     {
       "id": "H001067",
@@ -1734,48 +1830,50 @@
       "officialUrl": "https://hurd.house.gov/"
     },
     {
-      "id": "K000383",
-      "bioguideId": "K000383",
-      "name": "Angus S. King Jr.",
-      "firstName": "Angus",
-      "lastName": "King",
-      "party": "I",
-      "chamber": "Senate",
-      "state": "Maine",
-      "stateCode": "ME",
-      "currentTerm": {
-        "congress": 119,
-        "chamber": "Senate",
-        "state": "Maine",
-        "startYear": 2025
-      },
-      "sponsoredBillIds": [
-        "119-s-282"
-      ],
-      "cosponsoredBillIds": [],
-      "recentVoteIds": [],
-      "officialUrl": "https://www.king.senate.gov/"
-    },
-    {
-      "id": "K000391",
-      "bioguideId": "K000391",
-      "name": "Raja Krishnamoorthi",
-      "firstName": "Raja",
-      "lastName": "Krishnamoorthi",
-      "party": "D",
+      "id": "L000578",
+      "bioguideId": "L000578",
+      "name": "Doug LaMalfa",
+      "firstName": "Doug",
+      "lastName": "LaMalfa",
+      "party": "R",
       "chamber": "House",
-      "state": "Illinois",
-      "stateCode": "IL",
-      "district": "8",
+      "state": "California",
+      "stateCode": "CA",
+      "district": "1",
       "currentTerm": {
         "congress": 119,
         "chamber": "House",
-        "state": "Illinois",
-        "district": "8",
+        "state": "California",
+        "district": "1",
+        "startYear": 2025,
+        "endYear": 2026
+      },
+      "sponsoredBillIds": [
+        "119-hr-2400"
+      ],
+      "cosponsoredBillIds": [],
+      "recentVoteIds": []
+    },
+    {
+      "id": "M001228",
+      "bioguideId": "M001228",
+      "name": "Celeste Maloy",
+      "firstName": "Celeste",
+      "lastName": "Maloy",
+      "party": "R",
+      "chamber": "House",
+      "state": "Utah",
+      "stateCode": "UT",
+      "district": "2",
+      "currentTerm": {
+        "congress": 119,
+        "chamber": "House",
+        "state": "Utah",
+        "district": "2",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hres-1705"
+        "119-hr-4285"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [
@@ -1805,7 +1903,7 @@
         "119-house-2-360",
         "119-house-2-359"
       ],
-      "officialUrl": "https://krishnamoorthi.house.gov"
+      "officialUrl": "https://maloy.house.gov"
     },
     {
       "id": "M001198",
@@ -1831,78 +1929,73 @@
       "officialUrl": "https://www.marshall.senate.gov"
     },
     {
-      "id": "M001244",
-      "bioguideId": "M001244",
-      "name": "Ashley Moody",
-      "firstName": "Ashley",
-      "lastName": "Moody",
+      "id": "M001153",
+      "bioguideId": "M001153",
+      "name": "Lisa Murkowski",
+      "firstName": "Lisa",
+      "lastName": "Murkowski",
       "party": "R",
       "chamber": "Senate",
-      "state": "Florida",
-      "stateCode": "FL",
+      "state": "Alaska",
+      "stateCode": "AK",
       "currentTerm": {
         "congress": 119,
         "chamber": "Senate",
-        "state": "Florida",
+        "state": "Alaska",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-s-6084"
+        "119-s-719"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [],
-      "officialUrl": "https://www.moody.senate.gov"
+      "officialUrl": "https://www.murkowski.senate.gov/"
     },
     {
-      "id": "P000034",
-      "bioguideId": "P000034",
-      "name": "Frank Pallone, Jr.",
-      "firstName": "Frank",
-      "lastName": "Pallone",
+      "id": "P000145",
+      "bioguideId": "P000145",
+      "name": "Alex Padilla",
+      "firstName": "Alex",
+      "lastName": "Padilla",
       "party": "D",
-      "chamber": "House",
-      "state": "New Jersey",
-      "stateCode": "NJ",
-      "district": "6",
+      "chamber": "Senate",
+      "state": "California",
+      "stateCode": "CA",
       "currentTerm": {
         "congress": 119,
-        "chamber": "House",
-        "state": "New Jersey",
-        "district": "6",
+        "chamber": "Senate",
+        "state": "California",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hr-11391"
+        "119-s-3194"
       ],
       "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-383",
-        "119-house-2-382",
-        "119-house-2-381",
-        "119-house-2-380",
-        "119-house-2-379",
-        "119-house-2-378",
-        "119-house-2-377",
-        "119-house-2-376",
-        "119-house-2-375",
-        "119-house-2-374",
-        "119-house-2-373",
-        "119-house-2-372",
-        "119-house-2-371",
-        "119-house-2-370",
-        "119-house-2-369",
-        "119-house-2-368",
-        "119-house-2-367",
-        "119-house-2-366",
-        "119-house-2-365",
-        "119-house-2-364",
-        "119-house-2-363",
-        "119-house-2-362",
-        "119-house-2-361",
-        "119-house-2-360",
-        "119-house-2-359"
+      "recentVoteIds": [],
+      "officialUrl": "https://www.padilla.senate.gov"
+    },
+    {
+      "id": "P000603",
+      "bioguideId": "P000603",
+      "name": "Rand Paul",
+      "firstName": "Rand",
+      "lastName": "Paul",
+      "party": "R",
+      "chamber": "Senate",
+      "state": "Kentucky",
+      "stateCode": "KY",
+      "currentTerm": {
+        "congress": 119,
+        "chamber": "Senate",
+        "state": "Kentucky",
+        "startYear": 2025
+      },
+      "sponsoredBillIds": [
+        "119-s-855"
       ],
-      "officialUrl": "https://pallone.house.gov"
+      "cosponsoredBillIds": [],
+      "recentVoteIds": [],
+      "officialUrl": "https://www.paul.senate.gov"
     },
     {
       "id": "P000595",
@@ -1979,57 +2072,6 @@
       "officialUrl": "https://randall.house.gov/"
     },
     {
-      "id": "R000606",
-      "bioguideId": "R000606",
-      "name": "Jamie Raskin",
-      "firstName": "Jamie",
-      "lastName": "Raskin",
-      "party": "D",
-      "chamber": "House",
-      "state": "Maryland",
-      "stateCode": "MD",
-      "district": "8",
-      "currentTerm": {
-        "congress": 119,
-        "chamber": "House",
-        "state": "Maryland",
-        "district": "8",
-        "startYear": 2025
-      },
-      "sponsoredBillIds": [
-        "119-hr-8831"
-      ],
-      "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-383",
-        "119-house-2-382",
-        "119-house-2-381",
-        "119-house-2-380",
-        "119-house-2-379",
-        "119-house-2-378",
-        "119-house-2-377",
-        "119-house-2-376",
-        "119-house-2-375",
-        "119-house-2-374",
-        "119-house-2-373",
-        "119-house-2-372",
-        "119-house-2-371",
-        "119-house-2-370",
-        "119-house-2-369",
-        "119-house-2-368",
-        "119-house-2-367",
-        "119-house-2-366",
-        "119-house-2-365",
-        "119-house-2-364",
-        "119-house-2-363",
-        "119-house-2-362",
-        "119-house-2-361",
-        "119-house-2-360",
-        "119-house-2-359"
-      ],
-      "officialUrl": "https://raskin.house.gov"
-    },
-    {
       "id": "R000619",
       "bioguideId": "R000619",
       "name": "Michael A. Rulli",
@@ -2081,122 +2123,25 @@
       "officialUrl": "https://rulli.house.gov"
     },
     {
-      "id": "S001150",
-      "bioguideId": "S001150",
-      "name": "Adam B. Schiff",
-      "firstName": "Adam",
-      "lastName": "Schiff",
-      "party": "D",
-      "chamber": "Senate",
-      "state": "California",
-      "stateCode": "CA",
-      "currentTerm": {
-        "congress": 119,
-        "chamber": "Senate",
-        "state": "California",
-        "startYear": 2025
-      },
-      "sponsoredBillIds": [
-        "119-s-5103"
-      ],
-      "cosponsoredBillIds": [],
-      "recentVoteIds": [],
-      "officialUrl": "https://www.schiff.senate.gov"
-    },
-    {
-      "id": "S001181",
-      "bioguideId": "S001181",
-      "name": "Jeanne Shaheen",
-      "firstName": "Jeanne",
-      "lastName": "Shaheen",
-      "party": "D",
-      "chamber": "Senate",
-      "state": "New Hampshire",
-      "stateCode": "NH",
-      "currentTerm": {
-        "congress": 119,
-        "chamber": "Senate",
-        "state": "New Hampshire",
-        "startYear": 2025
-      },
-      "sponsoredBillIds": [
-        "119-s-5879"
-      ],
-      "cosponsoredBillIds": [],
-      "recentVoteIds": [],
-      "officialUrl": "https://www.shaheen.senate.gov"
-    },
-    {
-      "id": "T000488",
-      "bioguideId": "T000488",
-      "name": "Shri Thanedar",
-      "firstName": "Shri",
-      "lastName": "Thanedar",
-      "party": "D",
-      "chamber": "House",
-      "state": "Michigan",
-      "stateCode": "MI",
-      "district": "13",
-      "currentTerm": {
-        "congress": 119,
-        "chamber": "House",
-        "state": "Michigan",
-        "district": "13",
-        "startYear": 2025
-      },
-      "sponsoredBillIds": [
-        "119-hr-11392"
-      ],
-      "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-383",
-        "119-house-2-382",
-        "119-house-2-381",
-        "119-house-2-380",
-        "119-house-2-379",
-        "119-house-2-378",
-        "119-house-2-377",
-        "119-house-2-376",
-        "119-house-2-375",
-        "119-house-2-374",
-        "119-house-2-373",
-        "119-house-2-372",
-        "119-house-2-371",
-        "119-house-2-370",
-        "119-house-2-369",
-        "119-house-2-368",
-        "119-house-2-367",
-        "119-house-2-366",
-        "119-house-2-365",
-        "119-house-2-364",
-        "119-house-2-363",
-        "119-house-2-362",
-        "119-house-2-361",
-        "119-house-2-360",
-        "119-house-2-359"
-      ],
-      "officialUrl": "https://thanedar.house.gov"
-    },
-    {
-      "id": "W000821",
-      "bioguideId": "W000821",
-      "name": "Bruce Westerman",
-      "firstName": "Bruce",
-      "lastName": "Westerman",
+      "id": "W000812",
+      "bioguideId": "W000812",
+      "name": "Ann Wagner",
+      "firstName": "Ann",
+      "lastName": "Wagner",
       "party": "R",
       "chamber": "House",
-      "state": "Arkansas",
-      "stateCode": "AR",
-      "district": "4",
+      "state": "Missouri",
+      "stateCode": "MO",
+      "district": "2",
       "currentTerm": {
         "congress": 119,
         "chamber": "House",
-        "state": "Arkansas",
-        "district": "4",
+        "state": "Missouri",
+        "district": "2",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hres-1704"
+        "119-hr-3383"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [
@@ -2226,7 +2171,7 @@
         "119-house-2-360",
         "119-house-2-359"
       ],
-      "officialUrl": "https://westerman.house.gov/"
+      "officialUrl": "https://wagner.house.gov"
     },
     {
       "id": "W000816",
