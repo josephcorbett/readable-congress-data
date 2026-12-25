@@ -1,8 +1,80 @@
 {
-  "generatedAt": "2026-12-24T15:27:40.997Z",
+  "generatedAt": "2026-12-25T15:30:07.529Z",
   "source": "Readable Congress change tracking",
   "mode": "changes",
   "items": [
+    {
+      "id": "evt_2026-12-25T153007529Z_119-hr-2493_bill.added",
+      "observedAt": "2026-12-25T15:30:07.529Z",
+      "entityType": "bill",
+      "entityId": "119-hr-2493",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-2493: Improving Care in Rural America Reauthorization Act of 2025",
+      "after": {
+        "title": "Improving Care in Rural America Reauthorization Act of 2025",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2493",
+      "syncId": "2026-12-25T15:30:07.529Z"
+    },
+    {
+      "id": "evt_2026-12-25T153007529Z_119-hr-5184_bill.added",
+      "observedAt": "2026-12-25T15:30:07.529Z",
+      "entityType": "bill",
+      "entityId": "119-hr-5184",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-5184: Affordable HOMES Act",
+      "after": {
+        "title": "Affordable HOMES Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5184",
+      "syncId": "2026-12-25T15:30:07.529Z"
+    },
+    {
+      "id": "evt_2026-12-25T153007529Z_119-hr-5788_bill.added",
+      "observedAt": "2026-12-25T15:30:07.529Z",
+      "entityType": "bill",
+      "entityId": "119-hr-5788",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-5788: 504 Program Risk Oversight Act",
+      "after": {
+        "title": "504 Program Risk Oversight Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5788",
+      "syncId": "2026-12-25T15:30:07.529Z"
+    },
+    {
+      "id": "evt_2026-12-25T153007529Z_119-s-1744_bill.added",
+      "observedAt": "2026-12-25T15:30:07.529Z",
+      "entityType": "bill",
+      "entityId": "119-s-1744",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-1744: PORCUPINE Act",
+      "after": {
+        "title": "PORCUPINE Act",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
+      "syncId": "2026-12-25T15:30:07.529Z"
+    },
+    {
+      "id": "evt_2026-12-25T153007529Z_C001103_member.added",
+      "observedAt": "2026-12-25T15:30:07.529Z",
+      "entityType": "member",
+      "entityId": "C001103",
+      "changeType": "member.added",
+      "summary": "Started tracking Earl L. \"Buddy\" Carter",
+      "after": {
+        "name": "Earl L. \"Buddy\" Carter",
+        "party": "R",
+        "chamber": "House",
+        "state": "GA"
+      },
+      "officialUrl": "https://buddycarter.house.gov/",
+      "syncId": "2026-12-25T15:30:07.529Z"
+    },
     {
       "id": "evt_2026-12-23T153450229Z_119-house-2-376_vote.corrected",
       "observedAt": "2026-12-23T15:34:50.229Z",
@@ -1554,86 +1626,6 @@
         "actionCode": "H30200"
       },
       "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/227",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-227_bill.status_changed",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-227",
-      "changeType": "bill.status_changed",
-      "summary": "Status changed from inCommittee to passedSenate",
-      "before": {
-        "status": "inCommittee"
-      },
-      "after": {
-        "status": "passedSenate"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/227",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-228_bill.action_added_02d7af216d93767b",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.action_added",
-      "summary": "New action: Considered by unanimous consent. (consideration: CR H7516)",
-      "after": {
-        "date": "2026-12-16",
-        "text": "Considered by unanimous consent. (consideration: CR H7516)",
-        "chamber": "House",
-        "actionCode": "H30000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-228_bill.action_added_053a22e47582c526",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.action_added",
-      "summary": "New action: Committee on House Administration discharged.",
-      "after": {
-        "date": "2026-12-16",
-        "text": "Committee on House Administration discharged.",
-        "chamber": "House",
-        "actionCode": "5500"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-228_bill.action_added_0b449f18b43b8509",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.action_added",
-      "summary": "New action: Passed/agreed to in House: On passage Passed without objection.",
-      "after": {
-        "date": "2026-12-16",
-        "text": "Passed/agreed to in House: On passage Passed without objection.",
-        "chamber": "House",
-        "actionCode": "8000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "syncId": "2026-12-21T17:37:14.718Z"
-    },
-    {
-      "id": "evt_2026-12-21T173714718Z_119-hjres-228_bill.action_added_1dfe0bfde3973d42",
-      "observedAt": "2026-12-21T17:37:14.718Z",
-      "entityType": "bill",
-      "entityId": "119-hjres-228",
-      "changeType": "bill.action_added",
-      "summary": "New action: Received in the Senate, read twice.",
-      "after": {
-        "date": "2026-12-17",
-        "text": "Received in the Senate, read twice.",
-        "chamber": "House",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
       "syncId": "2026-12-21T17:37:14.718Z"
     }
   ]
