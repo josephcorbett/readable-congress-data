@@ -17,14 +17,42 @@
   },
   "cosponsorCount": 3,
   "latestAction": {
-    "date": "2026-12-17",
-    "text": "Received in the Senate.",
+    "date": "2026-12-22",
+    "text": "Presented to President.",
     "chamber": "House"
   },
   "actions": [
     {
+      "date": "2026-12-22",
+      "text": "Presented to President.",
+      "chamber": "House",
+      "actionCode": "E20000"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Presented to President.",
+      "chamber": "House",
+      "actionCode": "28000"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Message on Senate action sent to the House.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6806)",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+      "chamber": "House",
+      "actionCode": "17000"
+    },
+    {
       "date": "2026-12-17",
-      "text": "Received in the Senate.",
+      "text": "Received in the Senate, read twice.",
       "chamber": "House"
     },
     {
@@ -35,19 +63,19 @@
     },
     {
       "date": "2026-12-16",
-      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 416 - 4 (Roll no. 368).",
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 416 - 4 (Roll no. 368). (text: CR H7327-7390)",
       "chamber": "House",
       "actionCode": "H37300"
     },
     {
       "date": "2026-12-16",
-      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 416 - 4 (Roll no. 368).",
+      "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 416 - 4 (Roll no. 368). (text: CR H7327-7390)",
       "chamber": "House",
       "actionCode": "8000"
     },
     {
       "date": "2026-12-16",
-      "text": "Considered as unfinished business.",
+      "text": "Considered as unfinished business. (consideration: CR H7507)",
       "chamber": "House",
       "actionCode": "H30000"
     },
@@ -65,7 +93,7 @@
     },
     {
       "date": "2026-12-16",
-      "text": "Considered under suspension of the rules.",
+      "text": "Considered under suspension of the rules. (consideration: CR H7327-7395)",
       "chamber": "House",
       "actionCode": "H30000"
     },
@@ -108,6 +136,16 @@
   ],
   "textVersions": [
     {
+      "type": "Enrolled Bill",
+      "date": "1970-01-01",
+      "url": "https://www.congress.gov/119/bills/hr11424/BILLS-119hr11424enr.htm"
+    },
+    {
+      "type": "Received in Senate",
+      "date": "2026-12-17",
+      "url": "https://www.congress.gov/119/bills/hr11424/BILLS-119hr11424rds.htm"
+    },
+    {
       "type": "Engrossed in House",
       "date": "2026-12-16",
       "url": "https://www.congress.gov/119/bills/hr11424/BILLS-119hr11424eh.htm"
@@ -123,6 +161,6 @@
   "summary": "Sam Graves Water Resources Development Act of 2026 This bill authorizes or modifies certain water resource infrastructure projects and programs of the U.S. Army Corps of Engineers and a variety of programs of the Environmental Protection Agency (EPA). It also addresses oversight of public buildings. The bill authorizes or modifies various water resources feasibility studies and projects of the Corps of Engineers, such as studies or projects to maintain harbors, make certain waterways more navigable, reduce flood and storm damage, support water supply and storage projects, support dam safety, restore ecosystems and conserve fish and wildlife, address harmful algal blooms, or support other water resources infrastructure. The bill also reauthorizes through FY2030 and modifies several drinking water and wastewater infrastructure programs of the EPA, including the clean water and drinking water state revolving funds. It also provides for recycling infrastructure programs and related programs of the EPA.",
   "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11424",
-  "updatedAt": "2026-12-18T14:18:29Z",
+  "updatedAt": "2026-12-28T17:50:39Z",
   "introducedAt": "2026-12-15"
 }

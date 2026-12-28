@@ -4,7 +4,7 @@
   "billNumber": 11270,
   "congress": 119,
   "title": "Farm, Food, and National Security Act of 2026",
-  "status": "inCommittee",
+  "status": "becameLaw",
   "chamber": "House",
   "policyArea": "Agriculture and Food",
   "sponsor": {
@@ -17,11 +17,56 @@
   },
   "cosponsorCount": 1,
   "latestAction": {
-    "date": "2026-12-17",
-    "text": "Motion by Senator Thune to commit to Senate Committee on Agriculture, Nutrition, and Forestry with instructions to report back forthwith with the following amendment (SA 7097) fell when cloture was invoked on the measure in Senate.",
+    "date": "2026-12-23",
+    "text": "Signed by President.",
     "chamber": "House"
   },
   "actions": [
+    {
+      "date": "2026-12-23",
+      "text": "Signed by President.",
+      "chamber": "House",
+      "actionCode": "E30000"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Signed by President.",
+      "chamber": "House",
+      "actionCode": "36000"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Presented to President.",
+      "chamber": "House",
+      "actionCode": "E20000"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Presented to President.",
+      "chamber": "House",
+      "actionCode": "28000"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Message on Senate action sent to the House.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate without amendment by Yea-Nay Vote. 88 - 9. Record Vote Number: 317.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate: Passed Senate without amendment by Yea-Nay Vote. 88 - 9. Record Vote Number: 317.",
+      "chamber": "House",
+      "actionCode": "17000"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Considered by Senate. (consideration: CR S6701-6702)",
+      "chamber": "House"
+    },
     {
       "date": "2026-12-17",
       "text": "Motion by Senator Thune to commit to Senate Committee on Agriculture, Nutrition, and Forestry with instructions to report back forthwith with the following amendment (SA 7097) fell when cloture was invoked on the measure in Senate.",
@@ -29,12 +74,12 @@
     },
     {
       "date": "2026-12-17",
-      "text": "Cloture invoked in Senate by Yea-Nay Vote. 92 - 7. Record Vote Number: 315.",
+      "text": "Cloture invoked in Senate by Yea-Nay Vote. 92 - 7. Record Vote Number: 315. (CR S6641)",
       "chamber": "House"
     },
     {
       "date": "2026-12-17",
-      "text": "Considered by Senate (Message from the House considered).",
+      "text": "Considered by Senate. (consideration: CR S6637)",
       "chamber": "House"
     },
     {
@@ -101,7 +146,7 @@
     },
     {
       "date": "2026-12-11",
-      "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355).",
+      "text": "Passed House: On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355). (text: CR H6875-7012)",
       "chamber": "House",
       "actionCode": "8000"
     },
@@ -168,6 +213,11 @@
   ],
   "textVersions": [
     {
+      "type": "Enrolled Bill",
+      "date": "1970-01-01",
+      "url": "https://www.congress.gov/119/bills/hr11270/BILLS-119hr11270enr.htm"
+    },
+    {
       "type": "Engrossed in House",
       "date": "2026-12-11",
       "url": "https://www.congress.gov/119/bills/hr11270/BILLS-119hr11270eh.htm"
@@ -188,6 +238,6 @@
   "summary": "Farm, Food, and National Security Act of 2026 This bill (commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop insurance, livestock and other animals, and foreign investments in U.S. agricultural land. The bill also delays by two years the Supplemental Nutrition Assistance Program (SNAP) requirement that states contribute a set percentage of SNAP benefit costs based on their payment error rate, allows for the year-round sale of E15 (an ethanol and gasoline fuel blend) and modifies the Renewable Fuel Standard, and reinstates mandatory country-of-origin labeling (COOL) for certain beef sold in U.S. retail stores.",
   "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
-  "updatedAt": "2026-12-18T13:44:05Z",
+  "updatedAt": "2026-12-28T15:20:29Z",
   "introducedAt": "2026-12-09"
 }

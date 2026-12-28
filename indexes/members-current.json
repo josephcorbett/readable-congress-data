@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:05:51.305Z",
+  "generatedAt": "2026-12-28T18:35:53.363Z",
   "source": "Congress.gov API",
   "mode": "recent",
   "items": [
@@ -543,6 +543,55 @@
       "officialUrl": "https://babin.house.gov"
     },
     {
+      "id": "B001298",
+      "bioguideId": "B001298",
+      "name": "Don Bacon",
+      "firstName": "Don",
+      "lastName": "Bacon",
+      "party": "R",
+      "chamber": "House",
+      "state": "Nebraska",
+      "stateCode": "NE",
+      "district": "2",
+      "currentTerm": {
+        "congress": 119,
+        "chamber": "House",
+        "state": "Nebraska",
+        "district": "2",
+        "startYear": 2025
+      },
+      "sponsoredBillIds": [],
+      "cosponsoredBillIds": [],
+      "recentVoteIds": [
+        "119-house-2-383",
+        "119-house-2-382",
+        "119-house-2-381",
+        "119-house-2-380",
+        "119-house-2-379",
+        "119-house-2-378",
+        "119-house-2-377",
+        "119-house-2-376",
+        "119-house-2-375",
+        "119-house-2-374",
+        "119-house-2-373",
+        "119-house-2-372",
+        "119-house-2-371",
+        "119-house-2-370",
+        "119-house-2-369",
+        "119-house-2-368",
+        "119-house-2-367",
+        "119-house-2-366",
+        "119-house-2-365",
+        "119-house-2-364",
+        "119-house-2-363",
+        "119-house-2-362",
+        "119-house-2-361",
+        "119-house-2-360",
+        "119-house-2-359"
+      ],
+      "officialUrl": "https://bacon.house.gov"
+    },
+    {
       "id": "B001282",
       "bioguideId": "B001282",
       "name": "Andy Barr",
@@ -950,7 +999,8 @@
         "chamber": "House",
         "state": "Colorado",
         "district": "4",
-        "startYear": 2025
+        "startYear": 2025,
+        "endYear": 2026
       },
       "sponsoredBillIds": [],
       "cosponsoredBillIds": [],
@@ -980,8 +1030,7 @@
         "119-house-2-361",
         "119-house-2-360",
         "119-house-2-359"
-      ],
-      "officialUrl": "https://boebert.house.gov"
+      ]
     },
     {
       "id": "B001278",
@@ -1229,62 +1278,34 @@
       "officialUrl": "https://buchanan.house.gov/"
     },
     {
-      "id": "C001108",
-      "bioguideId": "C001108",
-      "name": "James Comer",
-      "firstName": "James",
-      "lastName": "Comer",
+      "id": "C001095",
+      "bioguideId": "C001095",
+      "name": "Tom Cotton",
+      "firstName": "Tom",
+      "lastName": "Cotton",
       "party": "R",
-      "chamber": "House",
-      "state": "Kentucky",
-      "stateCode": "KY",
-      "district": "1",
+      "chamber": "Senate",
+      "state": "Arkansas",
+      "stateCode": "AR",
       "currentTerm": {
         "congress": 119,
-        "chamber": "House",
-        "state": "Kentucky",
-        "district": "1",
+        "chamber": "Senate",
+        "state": "Arkansas",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hr-1276"
+        "119-s-6088"
       ],
       "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-383",
-        "119-house-2-382",
-        "119-house-2-381",
-        "119-house-2-380",
-        "119-house-2-379",
-        "119-house-2-378",
-        "119-house-2-377",
-        "119-house-2-376",
-        "119-house-2-375",
-        "119-house-2-374",
-        "119-house-2-373",
-        "119-house-2-372",
-        "119-house-2-371",
-        "119-house-2-370",
-        "119-house-2-369",
-        "119-house-2-368",
-        "119-house-2-367",
-        "119-house-2-366",
-        "119-house-2-365",
-        "119-house-2-364",
-        "119-house-2-363",
-        "119-house-2-362",
-        "119-house-2-361",
-        "119-house-2-360",
-        "119-house-2-359"
-      ],
-      "officialUrl": "https://comer.house.gov/"
+      "recentVoteIds": [],
+      "officialUrl": "https://www.cotton.senate.gov"
     },
     {
-      "id": "C001056",
-      "bioguideId": "C001056",
-      "name": "John Cornyn",
-      "firstName": "John",
-      "lastName": "Cornyn",
+      "id": "C001098",
+      "bioguideId": "C001098",
+      "name": "Ted Cruz",
+      "firstName": "Ted",
+      "lastName": "Cruz",
       "party": "R",
       "chamber": "Senate",
       "state": "Texas",
@@ -1296,34 +1317,34 @@
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-s-2950"
+        "119-s-4668"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [],
-      "officialUrl": "https://www.cornyn.senate.gov/"
+      "officialUrl": "https://www.cruz.senate.gov"
     },
     {
-      "id": "C001113",
-      "bioguideId": "C001113",
-      "name": "Catherine Cortez Masto",
-      "firstName": "Catherine",
-      "lastName": "Cortez Masto",
-      "party": "D",
+      "id": "C001114",
+      "bioguideId": "C001114",
+      "name": "John R. Curtis",
+      "firstName": "John",
+      "lastName": "Curtis",
+      "party": "R",
       "chamber": "Senate",
-      "state": "Nevada",
-      "stateCode": "NV",
+      "state": "Utah",
+      "stateCode": "UT",
       "currentTerm": {
         "congress": 119,
         "chamber": "Senate",
-        "state": "Nevada",
+        "state": "Utah",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-s-390"
+        "119-sres-1012"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [],
-      "officialUrl": "https://www.cortezmasto.senate.gov"
+      "officialUrl": "https://www.curtis.senate.gov/"
     },
     {
       "id": "D000624",
@@ -1375,6 +1396,29 @@
         "119-house-2-359"
       ],
       "officialUrl": "https://debbiedingell.house.gov/"
+    },
+    {
+      "id": "D000563",
+      "bioguideId": "D000563",
+      "name": "Richard J. Durbin",
+      "firstName": "Richard",
+      "lastName": "Durbin",
+      "party": "D",
+      "chamber": "Senate",
+      "state": "Illinois",
+      "stateCode": "IL",
+      "currentTerm": {
+        "congress": 119,
+        "chamber": "Senate",
+        "state": "Illinois",
+        "startYear": 2025
+      },
+      "sponsoredBillIds": [
+        "119-sres-1010"
+      ],
+      "cosponsoredBillIds": [],
+      "recentVoteIds": [],
+      "officialUrl": "https://www.durbin.senate.gov"
     },
     {
       "id": "E000294",
@@ -1451,108 +1495,6 @@
       "officialUrl": "https://www.ernst.senate.gov"
     },
     {
-      "id": "E000300",
-      "bioguideId": "E000300",
-      "name": "Gabe Evans",
-      "firstName": "Gabe",
-      "lastName": "Evans",
-      "party": "R",
-      "chamber": "House",
-      "state": "Colorado",
-      "stateCode": "CO",
-      "district": "8",
-      "currentTerm": {
-        "congress": 119,
-        "chamber": "House",
-        "state": "Colorado",
-        "district": "8",
-        "startYear": 2025
-      },
-      "sponsoredBillIds": [
-        "119-hr-3628"
-      ],
-      "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-383",
-        "119-house-2-382",
-        "119-house-2-381",
-        "119-house-2-380",
-        "119-house-2-379",
-        "119-house-2-378",
-        "119-house-2-377",
-        "119-house-2-376",
-        "119-house-2-375",
-        "119-house-2-374",
-        "119-house-2-373",
-        "119-house-2-372",
-        "119-house-2-371",
-        "119-house-2-370",
-        "119-house-2-369",
-        "119-house-2-368",
-        "119-house-2-367",
-        "119-house-2-366",
-        "119-house-2-365",
-        "119-house-2-364",
-        "119-house-2-363",
-        "119-house-2-362",
-        "119-house-2-361",
-        "119-house-2-360",
-        "119-house-2-359"
-      ],
-      "officialUrl": "https://gabeevans.house.gov/"
-    },
-    {
-      "id": "E000235",
-      "bioguideId": "E000235",
-      "name": "Mike Ezell",
-      "firstName": "Mike",
-      "lastName": "Ezell",
-      "party": "R",
-      "chamber": "House",
-      "state": "Mississippi",
-      "stateCode": "MS",
-      "district": "4",
-      "currentTerm": {
-        "congress": 119,
-        "chamber": "House",
-        "state": "Mississippi",
-        "district": "4",
-        "startYear": 2025
-      },
-      "sponsoredBillIds": [
-        "119-hr-2293"
-      ],
-      "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-383",
-        "119-house-2-382",
-        "119-house-2-381",
-        "119-house-2-380",
-        "119-house-2-379",
-        "119-house-2-378",
-        "119-house-2-377",
-        "119-house-2-376",
-        "119-house-2-375",
-        "119-house-2-374",
-        "119-house-2-373",
-        "119-house-2-372",
-        "119-house-2-371",
-        "119-house-2-370",
-        "119-house-2-369",
-        "119-house-2-368",
-        "119-house-2-367",
-        "119-house-2-366",
-        "119-house-2-365",
-        "119-house-2-364",
-        "119-house-2-363",
-        "119-house-2-362",
-        "119-house-2-361",
-        "119-house-2-360",
-        "119-house-2-359"
-      ],
-      "officialUrl": "https://ezell.house.gov"
-    },
-    {
       "id": "F000475",
       "bioguideId": "F000475",
       "name": "Brad Finstad",
@@ -1627,25 +1569,25 @@
       "officialUrl": "https://www.grassley.senate.gov"
     },
     {
-      "id": "G000568",
-      "bioguideId": "G000568",
-      "name": "H. Morgan Griffith",
-      "firstName": "H.",
-      "lastName": "Griffith",
+      "id": "G000546",
+      "bioguideId": "G000546",
+      "name": "Sam Graves",
+      "firstName": "Sam",
+      "lastName": "Graves",
       "party": "R",
       "chamber": "House",
-      "state": "Virginia",
-      "stateCode": "VA",
-      "district": "9",
+      "state": "Missouri",
+      "stateCode": "MO",
+      "district": "6",
       "currentTerm": {
         "congress": 119,
         "chamber": "House",
-        "state": "Virginia",
-        "district": "9",
+        "state": "Missouri",
+        "district": "6",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hr-3632"
+        "119-hr-11424"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [
@@ -1675,109 +1617,30 @@
         "119-house-2-360",
         "119-house-2-359"
       ],
-      "officialUrl": "https://morgangriffith.house.gov/"
+      "officialUrl": "https://graves.house.gov/"
     },
     {
-      "id": "H001072",
-      "bioguideId": "H001072",
-      "name": "J. French Hill",
-      "firstName": "J.",
-      "lastName": "Hill",
+      "id": "H001089",
+      "bioguideId": "H001089",
+      "name": "Josh Hawley",
+      "firstName": "Josh",
+      "lastName": "Hawley",
       "party": "R",
-      "chamber": "House",
-      "state": "Arkansas",
-      "stateCode": "AR",
-      "district": "2",
+      "chamber": "Senate",
+      "state": "Missouri",
+      "stateCode": "MO",
       "currentTerm": {
         "congress": 119,
-        "chamber": "House",
-        "state": "Arkansas",
-        "district": "2",
+        "chamber": "Senate",
+        "state": "Missouri",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hr-3187"
+        "119-sres-1009"
       ],
       "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-383",
-        "119-house-2-382",
-        "119-house-2-381",
-        "119-house-2-380",
-        "119-house-2-379",
-        "119-house-2-378",
-        "119-house-2-377",
-        "119-house-2-376",
-        "119-house-2-375",
-        "119-house-2-374",
-        "119-house-2-373",
-        "119-house-2-372",
-        "119-house-2-371",
-        "119-house-2-370",
-        "119-house-2-369",
-        "119-house-2-368",
-        "119-house-2-367",
-        "119-house-2-366",
-        "119-house-2-365",
-        "119-house-2-364",
-        "119-house-2-363",
-        "119-house-2-362",
-        "119-house-2-361",
-        "119-house-2-360",
-        "119-house-2-359"
-      ],
-      "officialUrl": "https://hill.house.gov/"
-    },
-    {
-      "id": "H001067",
-      "bioguideId": "H001067",
-      "name": "Richard Hudson",
-      "firstName": "Richard",
-      "lastName": "Hudson",
-      "party": "R",
-      "chamber": "House",
-      "state": "North Carolina",
-      "stateCode": "NC",
-      "district": "9",
-      "currentTerm": {
-        "congress": 119,
-        "chamber": "House",
-        "state": "North Carolina",
-        "district": "9",
-        "startYear": 2025
-      },
-      "sponsoredBillIds": [
-        "119-hr-3668"
-      ],
-      "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-383",
-        "119-house-2-382",
-        "119-house-2-381",
-        "119-house-2-380",
-        "119-house-2-379",
-        "119-house-2-378",
-        "119-house-2-377",
-        "119-house-2-376",
-        "119-house-2-375",
-        "119-house-2-374",
-        "119-house-2-373",
-        "119-house-2-372",
-        "119-house-2-371",
-        "119-house-2-370",
-        "119-house-2-369",
-        "119-house-2-368",
-        "119-house-2-367",
-        "119-house-2-366",
-        "119-house-2-365",
-        "119-house-2-364",
-        "119-house-2-363",
-        "119-house-2-362",
-        "119-house-2-361",
-        "119-house-2-360",
-        "119-house-2-359"
-      ],
-      "officialUrl": "https://hudson.house.gov"
+      "recentVoteIds": [],
+      "officialUrl": "https://www.hawley.senate.gov"
     },
     {
       "id": "H001100",
@@ -1831,50 +1694,25 @@
       "officialUrl": "https://hurd.house.gov/"
     },
     {
-      "id": "L000578",
-      "bioguideId": "L000578",
-      "name": "Doug LaMalfa",
-      "firstName": "Doug",
-      "lastName": "LaMalfa",
-      "party": "R",
+      "id": "K000009",
+      "bioguideId": "K000009",
+      "name": "Marcy Kaptur",
+      "firstName": "Marcy",
+      "lastName": "Kaptur",
+      "party": "D",
       "chamber": "House",
-      "state": "California",
-      "stateCode": "CA",
-      "district": "1",
+      "state": "Ohio",
+      "stateCode": "OH",
+      "district": "9",
       "currentTerm": {
         "congress": 119,
         "chamber": "House",
-        "state": "California",
-        "district": "1",
-        "startYear": 2025,
-        "endYear": 2026
-      },
-      "sponsoredBillIds": [
-        "119-hr-2400"
-      ],
-      "cosponsoredBillIds": [],
-      "recentVoteIds": []
-    },
-    {
-      "id": "M001228",
-      "bioguideId": "M001228",
-      "name": "Celeste Maloy",
-      "firstName": "Celeste",
-      "lastName": "Maloy",
-      "party": "R",
-      "chamber": "House",
-      "state": "Utah",
-      "stateCode": "UT",
-      "district": "2",
-      "currentTerm": {
-        "congress": 119,
-        "chamber": "House",
-        "state": "Utah",
-        "district": "2",
+        "state": "Ohio",
+        "district": "9",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hr-4285"
+        "119-hr-10384"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [
@@ -1904,30 +1742,77 @@
         "119-house-2-360",
         "119-house-2-359"
       ],
-      "officialUrl": "https://maloy.house.gov"
+      "officialUrl": "https://kaptur.house.gov/"
     },
     {
-      "id": "M001198",
-      "bioguideId": "M001198",
-      "name": "Roger Marshall",
-      "firstName": "Roger",
-      "lastName": "Marshall",
-      "party": "R",
+      "id": "M000133",
+      "bioguideId": "M000133",
+      "name": "Edward J. Markey",
+      "firstName": "Edward",
+      "lastName": "Markey",
+      "party": "D",
       "chamber": "Senate",
-      "state": "Kansas",
-      "stateCode": "KS",
+      "state": "Massachusetts",
+      "stateCode": "MA",
       "currentTerm": {
         "congress": 119,
         "chamber": "Senate",
-        "state": "Kansas",
+        "state": "Massachusetts",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-s-222"
+        "119-sres-1004"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [],
-      "officialUrl": "https://www.marshall.senate.gov"
+      "officialUrl": "https://www.markey.senate.gov"
+    },
+    {
+      "id": "M001176",
+      "bioguideId": "M001176",
+      "name": "Jeff Merkley",
+      "firstName": "Jeff",
+      "lastName": "Merkley",
+      "party": "D",
+      "chamber": "Senate",
+      "state": "Oregon",
+      "stateCode": "OR",
+      "currentTerm": {
+        "congress": 119,
+        "chamber": "Senate",
+        "state": "Oregon",
+        "startYear": 2025
+      },
+      "sponsoredBillIds": [
+        "119-sres-1008",
+        "119-sres-1007"
+      ],
+      "cosponsoredBillIds": [],
+      "recentVoteIds": [],
+      "officialUrl": "https://www.merkley.senate.gov"
+    },
+    {
+      "id": "M001244",
+      "bioguideId": "M001244",
+      "name": "Ashley Moody",
+      "firstName": "Ashley",
+      "lastName": "Moody",
+      "party": "R",
+      "chamber": "Senate",
+      "state": "Florida",
+      "stateCode": "FL",
+      "currentTerm": {
+        "congress": 119,
+        "chamber": "Senate",
+        "state": "Florida",
+        "startYear": 2025
+      },
+      "sponsoredBillIds": [
+        "119-s-6069"
+      ],
+      "cosponsoredBillIds": [],
+      "recentVoteIds": [],
+      "officialUrl": "https://www.moody.senate.gov"
     },
     {
       "id": "M001153",
@@ -1946,7 +1831,7 @@
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-s-719"
+        "119-sres-763"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [],
@@ -1999,25 +1884,25 @@
       "officialUrl": "https://www.peters.senate.gov"
     },
     {
-      "id": "R000621",
-      "bioguideId": "R000621",
-      "name": "Emily Randall",
-      "firstName": "Emily",
-      "lastName": "Randall",
+      "id": "R000606",
+      "bioguideId": "R000606",
+      "name": "Jamie Raskin",
+      "firstName": "Jamie",
+      "lastName": "Raskin",
       "party": "D",
       "chamber": "House",
-      "state": "Washington",
-      "stateCode": "WA",
-      "district": "6",
+      "state": "Maryland",
+      "stateCode": "MD",
+      "district": "8",
       "currentTerm": {
         "congress": 119,
         "chamber": "House",
-        "state": "Washington",
-        "district": "6",
+        "state": "Maryland",
+        "district": "8",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hr-2388"
+        "119-hr-9600"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [
@@ -2047,7 +1932,7 @@
         "119-house-2-360",
         "119-house-2-359"
       ],
-      "officialUrl": "https://randall.house.gov/"
+      "officialUrl": "https://raskin.house.gov"
     },
     {
       "id": "R000619",
@@ -2101,48 +1986,48 @@
       "officialUrl": "https://rulli.house.gov"
     },
     {
-      "id": "S001198",
-      "bioguideId": "S001198",
-      "name": "Dan Sullivan",
-      "firstName": "Dan",
-      "lastName": "Sullivan",
+      "id": "S001184",
+      "bioguideId": "S001184",
+      "name": "Tim Scott",
+      "firstName": "Tim",
+      "lastName": "Scott",
       "party": "R",
       "chamber": "Senate",
-      "state": "Alaska",
-      "stateCode": "AK",
+      "state": "South Carolina",
+      "stateCode": "SC",
       "currentTerm": {
         "congress": 119,
         "chamber": "Senate",
-        "state": "Alaska",
+        "state": "South Carolina",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-s-414"
+        "119-sres-1013"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [],
-      "officialUrl": "https://www.sullivan.senate.gov"
+      "officialUrl": "https://www.scott.senate.gov/"
     },
     {
-      "id": "W000812",
-      "bioguideId": "W000812",
-      "name": "Ann Wagner",
-      "firstName": "Ann",
-      "lastName": "Wagner",
+      "id": "T000467",
+      "bioguideId": "T000467",
+      "name": "Glenn Thompson",
+      "firstName": "Glenn",
+      "lastName": "Thompson",
       "party": "R",
       "chamber": "House",
-      "state": "Missouri",
-      "stateCode": "MO",
-      "district": "2",
+      "state": "Pennsylvania",
+      "stateCode": "PA",
+      "district": "15",
       "currentTerm": {
         "congress": 119,
         "chamber": "House",
-        "state": "Missouri",
-        "district": "2",
+        "state": "Pennsylvania",
+        "district": "15",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hr-3383"
+        "119-hr-11270"
       ],
       "cosponsoredBillIds": [],
       "recentVoteIds": [
@@ -2172,58 +2057,30 @@
         "119-house-2-360",
         "119-house-2-359"
       ],
-      "officialUrl": "https://wagner.house.gov"
+      "officialUrl": "https://thompson.house.gov"
     },
     {
-      "id": "W000816",
-      "bioguideId": "W000816",
-      "name": "Roger Williams",
+      "id": "W000437",
+      "bioguideId": "W000437",
+      "name": "Roger F. Wicker",
       "firstName": "Roger",
-      "lastName": "Williams",
+      "lastName": "Wicker",
       "party": "R",
-      "chamber": "House",
-      "state": "Texas",
-      "stateCode": "TX",
-      "district": "25",
+      "chamber": "Senate",
+      "state": "Mississippi",
+      "stateCode": "MS",
       "currentTerm": {
         "congress": 119,
-        "chamber": "House",
-        "state": "Texas",
-        "district": "25",
+        "chamber": "Senate",
+        "state": "Mississippi",
         "startYear": 2025
       },
       "sponsoredBillIds": [
-        "119-hr-3174"
+        "119-s-4784"
       ],
       "cosponsoredBillIds": [],
-      "recentVoteIds": [
-        "119-house-2-383",
-        "119-house-2-382",
-        "119-house-2-381",
-        "119-house-2-380",
-        "119-house-2-379",
-        "119-house-2-378",
-        "119-house-2-377",
-        "119-house-2-376",
-        "119-house-2-375",
-        "119-house-2-374",
-        "119-house-2-373",
-        "119-house-2-372",
-        "119-house-2-371",
-        "119-house-2-370",
-        "119-house-2-369",
-        "119-house-2-368",
-        "119-house-2-367",
-        "119-house-2-366",
-        "119-house-2-365",
-        "119-house-2-364",
-        "119-house-2-363",
-        "119-house-2-362",
-        "119-house-2-361",
-        "119-house-2-360",
-        "119-house-2-359"
-      ],
-      "officialUrl": "https://williams.house.gov"
+      "recentVoteIds": [],
+      "officialUrl": "https://www.wicker.senate.gov"
     }
   ]
 }
