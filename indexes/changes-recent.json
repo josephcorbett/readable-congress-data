@@ -1,8 +1,166 @@
 {
-  "generatedAt": "2026-12-28T18:35:53.363Z",
+  "generatedAt": "2026-12-29T16:14:46.026Z",
   "source": "Readable Congress change tracking",
   "mode": "changes",
   "items": [
+    {
+      "id": "evt_2026-12-29T161446026Z_119-house-2-363_vote.corrected",
+      "observedAt": "2026-12-29T16:14:46.026Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-363",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Commit",
+      "before": {
+        "result": "Failed",
+        "yea": 208,
+        "nay": 209,
+        "present": 0,
+        "notVoting": 14,
+        "question": "On Motion to Commit",
+        "description": "Protect College Sports Act of 2026 (S 4668)",
+        "date": "2026-12-15",
+        "associatedBillId": "119-s-4668"
+      },
+      "after": {
+        "result": "Failed",
+        "yea": 208,
+        "nay": 209,
+        "present": 0,
+        "notVoting": 14,
+        "question": "On Motion to Commit",
+        "description": "On Motion to Commit",
+        "date": "2026-12-15",
+        "associatedBillId": "119-s-4668"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll363.xml",
+      "syncId": "2026-12-29T16:14:46.026Z"
+    },
+    {
+      "id": "evt_2026-12-29T161446026Z_119-house-2-364_vote.corrected",
+      "observedAt": "2026-12-29T16:14:46.026Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-364",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Passage",
+      "before": {
+        "result": "Passed",
+        "yea": 218,
+        "nay": 205,
+        "present": 0,
+        "notVoting": 9,
+        "question": "On Passage",
+        "description": "Protect College Sports Act of 2026 (S 4668)",
+        "date": "2026-12-15",
+        "associatedBillId": "119-s-4668"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 218,
+        "nay": 205,
+        "present": 0,
+        "notVoting": 9,
+        "question": "On Passage",
+        "description": "On Passage",
+        "date": "2026-12-15",
+        "associatedBillId": "119-s-4668"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll364.xml",
+      "syncId": "2026-12-29T16:14:46.026Z"
+    },
+    {
+      "id": "evt_2026-12-29T161446026Z_119-house-2-368_vote.corrected",
+      "observedAt": "2026-12-29T16:14:46.026Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-368",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass, as Amended",
+      "before": {
+        "result": "Passed",
+        "yea": 416,
+        "nay": 4,
+        "present": 0,
+        "notVoting": 12,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "Sam Graves Water Resources Development Act of 2026 (HR 11424)",
+        "date": "2026-12-16",
+        "associatedBillId": "119-hr-11424"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 416,
+        "nay": 4,
+        "present": 0,
+        "notVoting": 12,
+        "question": "On Motion to Suspend the Rules and Pass, as Amended",
+        "description": "On Motion to Suspend the Rules and Pass, as Amended",
+        "date": "2026-12-16",
+        "associatedBillId": "119-hr-11424"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll368.xml",
+      "syncId": "2026-12-29T16:14:46.026Z"
+    },
+    {
+      "id": "evt_2026-12-29T161446026Z_119-house-2-382_vote.corrected",
+      "observedAt": "2026-12-29T16:14:46.026Z",
+      "entityType": "vote",
+      "entityId": "119-house-2-382",
+      "changeType": "vote.corrected",
+      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass",
+      "before": {
+        "result": "Passed",
+        "yea": 331,
+        "nay": 0,
+        "present": 0,
+        "notVoting": 101,
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "Export Controls Modernization Act of 2026 (S 6088)",
+        "date": "2026-12-21",
+        "associatedBillId": "119-s-6088"
+      },
+      "after": {
+        "result": "Passed",
+        "yea": 331,
+        "nay": 0,
+        "present": 0,
+        "notVoting": 101,
+        "question": "On Motion to Suspend the Rules and Pass",
+        "description": "On Motion to Suspend the Rules and Pass",
+        "date": "2026-12-21",
+        "associatedBillId": "119-s-6088"
+      },
+      "officialUrl": "https://clerk.house.gov/evs/2026/roll382.xml",
+      "syncId": "2026-12-29T16:14:46.026Z"
+    },
+    {
+      "id": "evt_2026-12-29T161446026Z_119-hr-3190_bill.added",
+      "observedAt": "2026-12-29T16:14:46.026Z",
+      "entityType": "bill",
+      "entityId": "119-hr-3190",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-hr-3190: BRAVE Burma Act",
+      "after": {
+        "title": "BRAVE Burma Act",
+        "status": "inCommittee"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3190",
+      "syncId": "2026-12-29T16:14:46.026Z"
+    },
+    {
+      "id": "evt_2026-12-29T161446026Z_H001058_member.added",
+      "observedAt": "2026-12-29T16:14:46.026Z",
+      "entityType": "member",
+      "entityId": "H001058",
+      "changeType": "member.added",
+      "summary": "Started tracking Bill Huizenga",
+      "after": {
+        "name": "Bill Huizenga",
+        "party": "R",
+        "chamber": "House",
+        "state": "MI"
+      },
+      "officialUrl": "https://huizenga.house.gov/",
+      "syncId": "2026-12-29T16:14:46.026Z"
+    },
     {
       "id": "evt_2026-12-28T183553363Z_119-house-2-363_vote.corrected",
       "observedAt": "2026-12-28T18:35:53.363Z",
@@ -1552,116 +1710,6 @@
       },
       "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3187",
       "syncId": "2026-12-23T15:34:50.229Z"
-    },
-    {
-      "id": "evt_2026-12-23T153450229Z_119-s-1981_bill.action_added_d41a4bf9e9b41bd5",
-      "observedAt": "2026-12-23T15:34:50.229Z",
-      "entityType": "bill",
-      "entityId": "119-s-1981",
-      "changeType": "bill.action_added",
-      "summary": "New action: Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 119-305.",
-      "after": {
-        "date": "2026-02-12",
-        "text": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 119-305.",
-        "chamber": "Senate",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1981",
-      "syncId": "2026-12-23T15:34:50.229Z"
-    },
-    {
-      "id": "evt_2026-12-23T153450229Z_119-s-1981_bill.summary_changed",
-      "observedAt": "2026-12-23T15:34:50.229Z",
-      "entityType": "bill",
-      "entityId": "119-s-1981",
-      "changeType": "bill.summary_changed",
-      "summary": "Official summary added",
-      "before": {
-        "summary": null,
-        "summaryFormat": null
-      },
-      "after": {
-        "summary": "Strategic Grazing to Reduce Risk of Wildfire Act This bill directs the Department of Agriculture and the Department of the Interior to develop and post online a strategy to utilize livestock grazing as a wildfire risk reduction tool.",
-        "summaryFormat": "html"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1981",
-      "syncId": "2026-12-23T15:34:50.229Z"
-    },
-    {
-      "id": "evt_2026-12-23T153450229Z_119-s-2801_bill.added",
-      "observedAt": "2026-12-23T15:34:50.229Z",
-      "entityType": "bill",
-      "entityId": "119-s-2801",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-2801: Canterbury Shaker Village National Heritage Area Study Authorization Act",
-      "after": {
-        "title": "Canterbury Shaker Village National Heritage Area Study Authorization Act",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2801",
-      "syncId": "2026-12-23T15:34:50.229Z"
-    },
-    {
-      "id": "evt_2026-12-23T153450229Z_119-s-3194_bill.added",
-      "observedAt": "2026-12-23T15:34:50.229Z",
-      "entityType": "bill",
-      "entityId": "119-s-3194",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-s-3194: Monterey Bay National Heritage Area Study Act",
-      "after": {
-        "title": "Monterey Bay National Heritage Area Study Act",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3194",
-      "syncId": "2026-12-23T15:34:50.229Z"
-    },
-    {
-      "id": "evt_2026-12-23T153450229Z_119-s-855_bill.action_added_968a01c27eb7e91b",
-      "observedAt": "2026-12-23T15:34:50.229Z",
-      "entityType": "bill",
-      "entityId": "119-s-855",
-      "changeType": "bill.action_added",
-      "summary": "New action: Measure laid before Senate by unanimous consent. (consideration: CR S6601-6602)",
-      "after": {
-        "date": "2026-12-16",
-        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6601-6602)",
-        "chamber": "Senate",
-        "actionCode": null
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/855",
-      "syncId": "2026-12-23T15:34:50.229Z"
-    },
-    {
-      "id": "evt_2026-12-22T153604884Z_119-house-2-377_vote.corrected",
-      "observedAt": "2026-12-22T15:36:04.884Z",
-      "entityType": "vote",
-      "entityId": "119-house-2-377",
-      "changeType": "vote.corrected",
-      "summary": "Vote record corrected: On Motion to Suspend the Rules and Pass, as Amended",
-      "before": {
-        "result": "Passed",
-        "yea": 413,
-        "nay": 10,
-        "present": 0,
-        "notVoting": 9,
-        "question": "On Motion to Suspend the Rules and Pass, as Amended",
-        "description": "NASA Authorization Act (HR 7273)",
-        "date": "2026-12-16",
-        "associatedBillId": "119-hr-7273"
-      },
-      "after": {
-        "result": "Passed",
-        "yea": 413,
-        "nay": 10,
-        "present": 0,
-        "notVoting": 9,
-        "question": "On Motion to Suspend the Rules and Pass, as Amended",
-        "description": "On Motion to Suspend the Rules and Pass, as Amended",
-        "date": "2026-12-16",
-        "associatedBillId": "119-hr-7273"
-      },
-      "officialUrl": "https://clerk.house.gov/evs/2026/roll377.xml",
-      "syncId": "2026-12-22T15:36:04.884Z"
     }
   ]
 }
