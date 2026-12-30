@@ -1,8 +1,36 @@
 {
-  "generatedAt": "2026-12-29T16:14:46.026Z",
+  "generatedAt": "2026-12-30T16:04:22.334Z",
   "source": "Readable Congress change tracking",
   "mode": "changes",
   "items": [
+    {
+      "id": "evt_2026-12-30T160422334Z_119-s-1116_bill.added",
+      "observedAt": "2026-12-30T16:04:22.334Z",
+      "entityType": "bill",
+      "entityId": "119-s-1116",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-1116: Ensuring Veterans’ Final Resting Place Act of 2026",
+      "after": {
+        "title": "Ensuring Veterans’ Final Resting Place Act of 2026",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1116",
+      "syncId": "2026-12-30T16:04:22.334Z"
+    },
+    {
+      "id": "evt_2026-12-30T160422334Z_119-s-2807_bill.added",
+      "observedAt": "2026-12-30T16:04:22.334Z",
+      "entityType": "bill",
+      "entityId": "119-s-2807",
+      "changeType": "bill.added",
+      "summary": "Started tracking 119-s-2807: RESPECT Act of 2026",
+      "after": {
+        "title": "RESPECT Act of 2026",
+        "status": "introduced"
+      },
+      "officialUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2807",
+      "syncId": "2026-12-30T16:04:22.334Z"
+    },
     {
       "id": "evt_2026-12-29T161446026Z_119-house-2-363_vote.corrected",
       "observedAt": "2026-12-29T16:14:46.026Z",
@@ -1679,36 +1707,6 @@
         "actionCode": "8000"
       },
       "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
-      "syncId": "2026-12-23T15:34:50.229Z"
-    },
-    {
-      "id": "evt_2026-12-23T153450229Z_119-hr-2290_bill.action_added_f47285138d0b5895",
-      "observedAt": "2026-12-23T15:34:50.229Z",
-      "entityType": "bill",
-      "entityId": "119-hr-2290",
-      "changeType": "bill.action_added",
-      "summary": "New action: Presented to President.",
-      "after": {
-        "date": "2026-12-22",
-        "text": "Presented to President.",
-        "chamber": "House",
-        "actionCode": "28000"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
-      "syncId": "2026-12-23T15:34:50.229Z"
-    },
-    {
-      "id": "evt_2026-12-23T153450229Z_119-hr-3187_bill.added",
-      "observedAt": "2026-12-23T15:34:50.229Z",
-      "entityType": "bill",
-      "entityId": "119-hr-3187",
-      "changeType": "bill.added",
-      "summary": "Started tracking 119-hr-3187: To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
-      "after": {
-        "title": "To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
-        "status": "introduced"
-      },
-      "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3187",
       "syncId": "2026-12-23T15:34:50.229Z"
     }
   ]
