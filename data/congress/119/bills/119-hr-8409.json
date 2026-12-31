@@ -17,11 +17,23 @@
   },
   "cosponsorCount": 17,
   "latestAction": {
-    "date": "2026-12-17",
-    "text": "Message on Senate action sent to the House.",
+    "date": "2026-12-22",
+    "text": "Presented to President.",
     "chamber": "House"
   },
   "actions": [
+    {
+      "date": "2026-12-22",
+      "text": "Presented to President.",
+      "chamber": "House",
+      "actionCode": "E20000"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Presented to President.",
+      "chamber": "House",
+      "actionCode": "28000"
+    },
     {
       "date": "2026-12-17",
       "text": "Message on Senate action sent to the House.",
@@ -29,7 +41,7 @@
     },
     {
       "date": "2026-12-17",
-      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6634)",
       "chamber": "House"
     },
     {
@@ -68,7 +80,7 @@
     },
     {
       "date": "2026-12-09",
-      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "text": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6699)",
       "chamber": "House",
       "actionCode": "8000"
     },
@@ -153,6 +165,16 @@
   ],
   "textVersions": [
     {
+      "type": "Enrolled Bill",
+      "date": "1970-01-01",
+      "url": "https://www.congress.gov/119/bills/hr8409/BILLS-119hr8409enr.htm"
+    },
+    {
+      "type": "Referred in Senate",
+      "date": "2026-12-10",
+      "url": "https://www.congress.gov/119/bills/hr8409/BILLS-119hr8409rfs.htm"
+    },
+    {
       "type": "Engrossed in House",
       "date": "2026-12-09",
       "url": "https://www.congress.gov/119/bills/hr8409/BILLS-119hr8409eh.htm"
@@ -173,6 +195,6 @@
   "summary": "Post-Disaster Protection Act This bill extends from 60 days to 90 days the period during which an applicant for federal disaster assistance may appeal a decision relating to such assistance (e.g., eligibility or funding amounts). The period begins on the day the applicant receives notice of the decision. This administrative appeals process generally applies to public entities, individuals, households, and certain eligible nonprofits that apply for assistance from the Federal Emergency Management Agency (FEMA) pursuant to a major disaster or emergency declaration.",
   "summarySource": "official",
   "officialUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8409",
-  "updatedAt": "2026-12-18T13:44:07Z",
+  "updatedAt": "2026-12-31T15:21:18Z",
   "introducedAt": "2026-04-21"
 }
